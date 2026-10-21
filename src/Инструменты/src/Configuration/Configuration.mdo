@@ -54,7 +54,56 @@
   <commonPictures>CommonPicture.УИ_КоллекцияПиктограммФайлов48</commonPictures>
   <commonPictures>CommonPicture.УИ_МакроКолонка</commonPictures>
   <commonPictures>CommonPicture.УИ_Массив</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеHTTPСервис</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеWebSocketКлиент</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеWebСервис</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеWSСсылка</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеБизнесПроцесс</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеБот</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеВнешнийИсточникДанных</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеГруппаКоманд</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеДокумент</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеЖурналДокументов</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеЗадача</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеКонстанта</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеКонфигурация</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеКритерийОтбора</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеНумераторДокументов</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеОбработка</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеОбщаяКартинка</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеОбщаяКоманда</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеОбщаяФорма</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеОбщие</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеОбщийМакет</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеОбщийМодуль</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеОбщийРеквизит</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеОпределяемыйТип</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеОтчет</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеПакетXDTO</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеПараметрСеанса</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеПараметрФункциональныхОпций</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеПеречисление</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеПланВидовРасчета</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеПланВидовХарактеристик</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеПланОбмена</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеПланСчетов</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеПодпискаНаСобытие</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеПодсистема</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеПоследовательность</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеРегистрБухгалтерии</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеРегистрНакопления</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеРегистрРасчета</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеРегистрСведений</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеРегламентноеЗадание</commonPictures>
   <commonPictures>CommonPicture.УИ_МетаданныеРоль</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеСервисИнтеграции</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеСправочник</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеСтиль</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеФункциональнаяОпция</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеХранилищеНастроек</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеЦветПалитры</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеЭлементСтиля</commonPictures>
+  <commonPictures>CommonPicture.УИ_МетаданныеЯзык</commonPictures>
   <commonPictures>CommonPicture.УИ_Метод</commonPictures>
   <commonPictures>CommonPicture.УИ_МоментВремени</commonPictures>
   <commonPictures>CommonPicture.УИ_НаборДанныхСКДЗапрос</commonPictures>
