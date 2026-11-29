@@ -242,6 +242,7 @@
             <autoFill>true</autoFill>
           </contextMenu>
           <representation>Tree</representation>
+          <readOnly>true</readOnly>
           <width>25</width>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -324,7 +325,6 @@
           <headerHorizontalAlign>Left</headerHorizontalAlign>
           <showInFooter>true</showInFooter>
           <extInfo xsi:type="form:InputFieldExtInfo">
-            <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <wrap>true</wrap>
             <choiceListButton>true</choiceListButton>
@@ -887,6 +887,10 @@
     <event>OnOpen</event>
     <name>ПриОткрытии</name>
   </handlers>
+  <handlers>
+    <event>OnCreateAtServer</event>
+    <name>ПриСозданииНаСервере</name>
+  </handlers>
   <width>110</width>
   <height>25</height>
   <autoUrl>true</autoUrl>
@@ -1105,6 +1109,41 @@
         <common>true</common>
       </edit>
     </columns>
+  </attributes>
+  <attributes>
+    <name>РаботаНаСервере</name>
+    <title>
+      <key>ru</key>
+      <value>Работа на сервере</value>
+    </title>
+    <id>18</id>
+    <valueType>
+      <types>Boolean</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>АдресХранилищаСтатейВоВременномХранилище</name>
+    <title>
+      <key>ru</key>
+      <value>Адрес хранилища статей во временном хранилище</value>
+    </title>
+    <id>20</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
   </attributes>
   <formCommands>
     <name>ОткрытьФайлСправки</name>
