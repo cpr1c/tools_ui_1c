@@ -751,15 +751,15 @@
       </items>
       <items xsi:type="form:Button">
         <name>Вперед</name>
-        <id>143</id>
+        <id>203</id>
         <visible>true</visible>
         <enabled>true</enabled>
         <userVisible>
           <common>true</common>
         </userVisible>
         <extendedTooltip>
-          <name>ВпередРасширеннаяПодсказка</name>
-          <id>146</id>
+          <name>ФормаВпередРасширеннаяПодсказка</name>
+          <id>204</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -1181,27 +1181,6 @@
     <currentRowUse>Auto</currentRowUse>
   </formCommands>
   <formCommands>
-    <name>Вперед</name>
-    <title>
-      <key>ru</key>
-      <value>Вперед</value>
-    </title>
-    <id>3</id>
-    <use>
-      <common>true</common>
-    </use>
-    <picture xsi:type="core:PictureRef">
-      <picture>StdPicture.MoveRight</picture>
-    </picture>
-    <action xsi:type="form:FormCommandHandlerContainer">
-      <handler>
-        <name>Вперёд</name>
-      </handler>
-    </action>
-    <representation>TextPicture</representation>
-    <currentRowUse>Auto</currentRowUse>
-  </formCommands>
-  <formCommands>
     <name>Вышестоящий</name>
     <title>
       <key>ru</key>
@@ -1275,6 +1254,26 @@
     </action>
     <representation>Picture</representation>
     <currentRowUse>Auto</currentRowUse>
+  </formCommands>
+  <formCommands>
+    <name>Вперед</name>
+    <title>
+      <key>ru</key>
+      <value>Вперед</value>
+    </title>
+    <id>7</id>
+    <use>
+      <common>true</common>
+    </use>
+    <picture xsi:type="core:PictureRef">
+      <picture>StdPicture.MoveRight</picture>
+    </picture>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>Вперед</name>
+      </handler>
+    </action>
+    <representation>TextPicture</representation>
   </formCommands>
   <commandInterface>
     <navigationPanel/>
