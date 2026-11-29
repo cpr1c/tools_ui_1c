@@ -12,10 +12,6 @@
   <defaultForm>DataProcessor.УИ_СинтаксисПомощник.Form.Форма</defaultForm>
   <forms uuid="a4cb8ae1-63c0-4fb7-be95-82d496a74938">
     <name>Форма</name>
-    <synonym>
-      <key>ru</key>
-      <value>Справка 1С</value>
-    </synonym>
     <usePurposes>PersonalComputer</usePurposes>
   </forms>
   <commands uuid="0d6ce6f4-0667-4065-b910-4b29906a72db">
