@@ -16,7 +16,12 @@
                 "allowedMethodNames": "НСтр,NStr,ПредопределенноеЗначение,PredefinedValue,ВРег,НРег,СокрЛП,Сред,СтрДлина,РеквизитФормы,СтрШаблон"
             },
             "LatinAndCyrillicSymbolInWord": {
-                "allowTrailingPartsInAnotherLanguage": true
+                "allowTrailingPartsInAnotherLanguage": true,
+                "excludeWords": "ЧтениеXML, ЧтениеJSON, ЗаписьXML, ЗаписьJSON, ComОбъект, ФабрикаXDTO, ОбъектXDTO, СоединениеFTP, HTTPСоединение, HTTPЗапрос, HTTPСервисОтвет, SMSСообщение, WSПрокси, RAS"
+            },
+            "Typo": {
+                "userWordsToIgnore": "Модифицированность",
+                "caseInsensitive": true
             },
             "FunctionNameStartsWithGet": true,
             "FunctionOutParameter": true
