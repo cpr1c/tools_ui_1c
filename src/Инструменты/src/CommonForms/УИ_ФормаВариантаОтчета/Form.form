@@ -24,7 +24,7 @@
     </autoCommandBar>
     <handlers>
       <event>OnChange</event>
-      <name>НастройкиПриИзменении</name>
+      <name>КомпоновщикНастроекНастройкиПриИзменении</name>
     </handlers>
     <searchStringAddition>
       <name>КомпоновщикНастроекНастройкиСтрокаПоиска</name>
@@ -167,7 +167,7 @@
         </autoCommandBar>
         <handlers>
           <event>OnChange</event>
-          <name>НастройкиПриИзменении</name>
+          <name>ПараметрыДанныхПриИзменении</name>
         </handlers>
         <searchStringAddition>
           <name>ПараметрыДанныхСтрокаПоиска</name>
@@ -330,7 +330,7 @@
         </autoCommandBar>
         <handlers>
           <event>OnChange</event>
-          <name>НастройкиПриИзменении</name>
+          <name>ВыбранныеПоляПриИзменении</name>
         </handlers>
         <searchStringAddition>
           <name>ВыбранныеПоляСтрокаПоиска</name>
@@ -495,7 +495,7 @@
         </autoCommandBar>
         <handlers>
           <event>OnChange</event>
-          <name>НастройкиПриИзменении</name>
+          <name>ОтборПриИзменении</name>
         </handlers>
         <searchStringAddition>
           <name>ОтборСтрокаПоиска</name>
@@ -662,7 +662,7 @@
         </autoCommandBar>
         <handlers>
           <event>OnChange</event>
-          <name>НастройкиПриИзменении</name>
+          <name>ПорядокПриИзменении</name>
         </handlers>
         <searchStringAddition>
           <name>ПорядокСтрокаПоиска</name>
@@ -825,7 +825,7 @@
         </autoCommandBar>
         <handlers>
           <event>OnChange</event>
-          <name>НастройкиПриИзменении</name>
+          <name>ПоляГруппировкиПриИзменении</name>
         </handlers>
         <searchStringAddition>
           <name>ПоляГруппировкиСтрокаПоиска</name>
@@ -988,7 +988,7 @@
         </autoCommandBar>
         <handlers>
           <event>OnChange</event>
-          <name>НастройкиПриИзменении</name>
+          <name>УсловноеОформлениеПриИзменении</name>
         </handlers>
         <searchStringAddition>
           <name>УсловноеОформлениеСтрокаПоиска</name>
@@ -1151,7 +1151,7 @@
         </autoCommandBar>
         <handlers>
           <event>OnChange</event>
-          <name>НастройкиПриИзменении</name>
+          <name>ПараметрыВыводаПриИзменении</name>
         </handlers>
         <searchStringAddition>
           <name>ПараметрыВыводаСтрокаПоиска</name>
@@ -1314,7 +1314,7 @@
         </autoCommandBar>
         <handlers>
           <event>OnChange</event>
-          <name>НастройкиПриИзменении</name>
+          <name>ПользовательскиеПоляПриИзменении</name>
         </handlers>
         <searchStringAddition>
           <name>ПользовательскиеПоляСтрокаПоиска</name>
