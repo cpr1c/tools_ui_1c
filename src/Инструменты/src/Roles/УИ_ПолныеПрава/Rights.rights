@@ -407,6 +407,13 @@
 		</right>
 	</object>
 	<object>
+		<name>DataProcessor.УИ_СервисныеФункции.Command.СервисныеФункции</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>DataProcessor.УИ_ФайловыйМенеджер</name>
 		<right>
 			<name>Use</name>
@@ -606,6 +613,17 @@
 	</object>
 	<object>
 		<name>CommonForm.УИ_ФормаСпецЗначения</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>DataProcessor.УИ_СервисныеФункции</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
 		<right>
 			<name>View</name>
 			<value>true</value>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7e5f94a8-d1fb-46e2-823a-f16f37f49c48">
+  <producedTypes>
+    <objectType typeId="0d159cd9-1673-4555-bc18-c35a4c83706a" valueTypeId="920593d3-7a3e-4d6e-864b-7fa53c224cb6"/>
+    <managerType typeId="7cffaf2b-92ac-4c0e-bc81-167b9932466d" valueTypeId="a97f3432-dcfa-44a4-b1e5-62b181590d9e"/>
+  </producedTypes>
+  <name>УИ_СервисныеФункции</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сервисные функции [УИ]</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.УИ_СервисныеФункции.Form.Форма</defaultForm>
+  <forms uuid="80c51879-c3c1-4902-b6df-78fbfc357a19">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сервисные функции</value>
+    </synonym>
+  </forms>
+  <forms uuid="cc045070-880a-4a62-ae84-d97ad0eaa0db">
+    <name>ФормаМасштабаОтображения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Масштаб отображения форм</value>
+    </synonym>
+  </forms>
+  <commands uuid="550da273-2225-4c4c-969d-46e682b60a06">
+    <name>СервисныеФункции</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сервисные функции [УИ]</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:DataProcessor>
