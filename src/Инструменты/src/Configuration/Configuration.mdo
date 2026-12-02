@@ -177,9 +177,11 @@
   <commonForms>CommonForm.УИ_РедакторУникальногоИдентификатора</commonForms>
   <commonForms>CommonForm.УИ_РедакторХранилищаЗначения</commonForms>
   <commonForms>CommonForm.УИ_СравнениеТабличныхДокументов</commonForms>
+  <commonForms>CommonForm.УИ_ФормаВариантаОтчета</commonForms>
   <commonForms>CommonForm.УИ_ФормаВыбораЗначенияПеречисления</commonForms>
   <commonForms>CommonForm.УИ_ФормаВыбораТипаОбъекта</commonForms>
   <commonForms>CommonForm.УИ_ФормаКода</commonForms>
+  <commonForms>CommonForm.УИ_ФормаНастроекОтчета</commonForms>
   <commonForms>CommonForm.УИ_ФормаРедактированияСпискаЗначений</commonForms>
   <commonForms>CommonForm.УИ_ФормаРедактированияТекста</commonForms>
   <commonForms>CommonForm.УИ_ФормаСпецЗначения</commonForms>
