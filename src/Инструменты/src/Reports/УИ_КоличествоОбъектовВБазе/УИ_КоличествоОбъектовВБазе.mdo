@@ -11,6 +11,8 @@
   </synonym>
   <defaultForm>Report.УИ_КоличествоОбъектовВБазе.Form.ФормаОтчета</defaultForm>
   <mainDataCompositionSchema>Report.УИ_КоличествоОбъектовВБазе.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <defaultSettingsForm>CommonForm.УИ_ФормаНастроекОтчета</defaultSettingsForm>
+  <defaultVariantForm>CommonForm.УИ_ФормаВариантаОтчета</defaultVariantForm>
   <forms uuid="db0edccf-904f-49c1-a03b-1863d9afff7e">
     <name>ФормаОтчета</name>
     <synonym>
