@@ -21,11 +21,6 @@
           <extendedTooltip>
             <name>УдалитьВыбранныеНастройкиРасширеннаяПодсказка</name>
             <id>271</id>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -56,11 +51,6 @@
           <extendedTooltip>
             <name>СкопироватьВыбранныеНастройкиРасширеннаяПодсказка</name>
             <id>276</id>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -97,11 +87,6 @@
         <extendedTooltip>
           <name>ГруппаДействияРасширеннаяПодсказка</name>
           <id>269</id>
-          <visible>true</visible>
-          <enabled>true</enabled>
-          <userVisible>
-            <common>true</common>
-          </userVisible>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -151,11 +136,6 @@
               <extendedTooltip>
                 <name>ВладелецНастроекРасширеннаяПодсказка</name>
                 <id>3</id>
-                <visible>true</visible>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -166,11 +146,6 @@
               <contextMenu>
                 <name>ВладелецНастроекКонтекстноеМеню</name>
                 <id>2</id>
-                <visible>true</visible>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
                 <autoFill>true</autoFill>
               </contextMenu>
               <type>InputField</type>
@@ -212,11 +187,6 @@
               <extendedTooltip>
                 <name>ТекстОтбораПоХранилищамНастроекРасширеннаяПодсказка</name>
                 <id>274</id>
-                <visible>true</visible>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -227,11 +197,6 @@
               <contextMenu>
                 <name>ТекстОтбораПоХранилищамНастроекКонтекстноеМеню</name>
                 <id>273</id>
-                <visible>true</visible>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
                 <autoFill>true</autoFill>
               </contextMenu>
               <type>InputField</type>
@@ -273,11 +238,6 @@
               <extendedTooltip>
                 <name>ОбновитьНастройкиВладельцаРасширеннаяПодсказка</name>
                 <id>281</id>
-                <visible>true</visible>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -309,11 +269,6 @@
             <extendedTooltip>
               <name>ГруппаВладелецНастроекРасширеннаяПодсказка</name>
               <id>23</id>
-              <visible>true</visible>
-              <enabled>true</enabled>
-              <userVisible>
-                <common>true</common>
-              </userVisible>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -388,11 +343,6 @@
                       <extendedTooltip>
                         <name>ДеревоКонфигурацииПометкаРасширеннаяПодсказка</name>
                         <id>72</id>
-                        <visible>true</visible>
-                        <enabled>true</enabled>
-                        <userVisible>
-                          <common>true</common>
-                        </userVisible>
                         <type>Label</type>
                         <autoMaxWidth>true</autoMaxWidth>
                         <autoMaxHeight>true</autoMaxHeight>
@@ -403,11 +353,6 @@
                       <contextMenu>
                         <name>ДеревоКонфигурацииПометкаКонтекстноеМеню</name>
                         <id>71</id>
-                        <visible>true</visible>
-                        <enabled>true</enabled>
-                        <userVisible>
-                          <common>true</common>
-                        </userVisible>
                         <autoFill>true</autoFill>
                       </contextMenu>
                       <type>CheckBoxField</type>
@@ -432,11 +377,6 @@
                       <extendedTooltip>
                         <name>ДеревоКонфигурацииКартинкаРасширеннаяПодсказка</name>
                         <id>140</id>
-                        <visible>true</visible>
-                        <enabled>true</enabled>
-                        <userVisible>
-                          <common>true</common>
-                        </userVisible>
                         <type>Label</type>
                         <autoMaxWidth>true</autoMaxWidth>
                         <autoMaxHeight>true</autoMaxHeight>
@@ -447,11 +387,6 @@
                       <contextMenu>
                         <name>ДеревоКонфигурацииКартинкаКонтекстноеМеню</name>
                         <id>139</id>
-                        <visible>true</visible>
-                        <enabled>true</enabled>
-                        <userVisible>
-                          <common>true</common>
-                        </userVisible>
                         <autoFill>true</autoFill>
                       </contextMenu>
                       <type>PictureField</type>
@@ -482,11 +417,6 @@
                       <extendedTooltip>
                         <name>ДеревоКонфигурацииПредставлениеИмяРасширеннаяПодсказка</name>
                         <id>21</id>
-                        <visible>true</visible>
-                        <enabled>true</enabled>
-                        <userVisible>
-                          <common>true</common>
-                        </userVisible>
                         <type>Label</type>
                         <autoMaxWidth>true</autoMaxWidth>
                         <autoMaxHeight>true</autoMaxHeight>
@@ -497,11 +427,6 @@
                       <contextMenu>
                         <name>ДеревоКонфигурацииПредставлениеИмяКонтекстноеМеню</name>
                         <id>20</id>
-                        <visible>true</visible>
-                        <enabled>true</enabled>
-                        <userVisible>
-                          <common>true</common>
-                        </userVisible>
                         <autoFill>true</autoFill>
                       </contextMenu>
                       <type>InputField</type>
@@ -533,11 +458,6 @@
                       <extendedTooltip>
                         <name>ДеревоКонфигурацииКоличествоНастроекРасширеннаяПодсказка</name>
                         <id>264</id>
-                        <visible>true</visible>
-                        <enabled>true</enabled>
-                        <userVisible>
-                          <common>true</common>
-                        </userVisible>
                         <type>Label</type>
                         <autoMaxWidth>true</autoMaxWidth>
                         <autoMaxHeight>true</autoMaxHeight>
@@ -548,11 +468,6 @@
                       <contextMenu>
                         <name>ДеревоКонфигурацииКоличествоНастроекКонтекстноеМеню</name>
                         <id>263</id>
-                        <visible>true</visible>
-                        <enabled>true</enabled>
-                        <userVisible>
-                          <common>true</common>
-                        </userVisible>
                         <autoFill>true</autoFill>
                       </contextMenu>
                       <type>InputField</type>
@@ -585,11 +500,6 @@
                     <extendedTooltip>
                       <name>ДеревоКонфигурацииПоИмениРасширеннаяПодсказка</name>
                       <id>67</id>
-                      <visible>true</visible>
-                      <enabled>true</enabled>
-                      <userVisible>
-                        <common>true</common>
-                      </userVisible>
                       <type>Label</type>
                       <autoMaxWidth>true</autoMaxWidth>
                       <autoMaxHeight>true</autoMaxHeight>
@@ -624,11 +534,6 @@
                       <extendedTooltip>
                         <name>ДеревоКонфигурацииПометка1РасширеннаяПодсказка</name>
                         <id>75</id>
-                        <visible>true</visible>
-                        <enabled>true</enabled>
-                        <userVisible>
-                          <common>true</common>
-                        </userVisible>
                         <type>Label</type>
                         <autoMaxWidth>true</autoMaxWidth>
                         <autoMaxHeight>true</autoMaxHeight>
@@ -639,11 +544,6 @@
                       <contextMenu>
                         <name>ДеревоКонфигурацииПометка1КонтекстноеМеню</name>
                         <id>74</id>
-                        <visible>true</visible>
-                        <enabled>true</enabled>
-                        <userVisible>
-                          <common>true</common>
-                        </userVisible>
                         <autoFill>true</autoFill>
                       </contextMenu>
                       <type>CheckBoxField</type>
@@ -668,11 +568,6 @@
                       <extendedTooltip>
                         <name>ДеревоКонфигурацииКартинка1РасширеннаяПодсказка</name>
                         <id>143</id>
-                        <visible>true</visible>
-                        <enabled>true</enabled>
-                        <userVisible>
-                          <common>true</common>
-                        </userVisible>
                         <type>Label</type>
                         <autoMaxWidth>true</autoMaxWidth>
                         <autoMaxHeight>true</autoMaxHeight>
@@ -683,11 +578,6 @@
                       <contextMenu>
                         <name>ДеревоКонфигурацииКартинка1КонтекстноеМеню</name>
                         <id>142</id>
-                        <visible>true</visible>
-                        <enabled>true</enabled>
-                        <userVisible>
-                          <common>true</common>
-                        </userVisible>
                         <autoFill>true</autoFill>
                       </contextMenu>
                       <type>PictureField</type>
@@ -718,11 +608,6 @@
                       <extendedTooltip>
                         <name>ДеревоКонфигурацииПредставлениеСинонимРасширеннаяПодсказка</name>
                         <id>62</id>
-                        <visible>true</visible>
-                        <enabled>true</enabled>
-                        <userVisible>
-                          <common>true</common>
-                        </userVisible>
                         <type>Label</type>
                         <autoMaxWidth>true</autoMaxWidth>
                         <autoMaxHeight>true</autoMaxHeight>
@@ -733,11 +618,6 @@
                       <contextMenu>
                         <name>ДеревоКонфигурацииПредставлениеСинонимКонтекстноеМеню</name>
                         <id>61</id>
-                        <visible>true</visible>
-                        <enabled>true</enabled>
-                        <userVisible>
-                          <common>true</common>
-                        </userVisible>
                         <autoFill>true</autoFill>
                       </contextMenu>
                       <type>InputField</type>
@@ -769,11 +649,6 @@
                       <extendedTooltip>
                         <name>ДеревоКонфигурацииКоличествоНастроек1РасширеннаяПодсказка</name>
                         <id>267</id>
-                        <visible>true</visible>
-                        <enabled>true</enabled>
-                        <userVisible>
-                          <common>true</common>
-                        </userVisible>
                         <type>Label</type>
                         <autoMaxWidth>true</autoMaxWidth>
                         <autoMaxHeight>true</autoMaxHeight>
@@ -784,11 +659,6 @@
                       <contextMenu>
                         <name>ДеревоКонфигурацииКоличествоНастроек1КонтекстноеМеню</name>
                         <id>266</id>
-                        <visible>true</visible>
-                        <enabled>true</enabled>
-                        <userVisible>
-                          <common>true</common>
-                        </userVisible>
                         <autoFill>true</autoFill>
                       </contextMenu>
                       <type>InputField</type>
@@ -820,11 +690,6 @@
                     <extendedTooltip>
                       <name>ДеревоКонфигурацииПоСинонимуРасширеннаяПодсказка</name>
                       <id>69</id>
-                      <visible>true</visible>
-                      <enabled>true</enabled>
-                      <userVisible>
-                        <common>true</common>
-                      </userVisible>
                       <type>Label</type>
                       <autoMaxWidth>true</autoMaxWidth>
                       <autoMaxHeight>true</autoMaxHeight>
@@ -852,11 +717,6 @@
                       <extendedTooltip>
                         <name>ДеревоКонфигурацииПоказатьВыбранныеНастройкиРасширеннаяПодсказка</name>
                         <id>256</id>
-                        <visible>true</visible>
-                        <enabled>true</enabled>
-                        <userVisible>
-                          <common>true</common>
-                        </userVisible>
                         <type>Label</type>
                         <autoMaxWidth>true</autoMaxWidth>
                         <autoMaxHeight>true</autoMaxHeight>
@@ -871,11 +731,6 @@
                       <placementArea>UserCmds</placementArea>
                       <representationInContextMenu>Auto</representationInContextMenu>
                     </items>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <horizontalAlign>Left</horizontalAlign>
                     <autoFill>true</autoFill>
                   </autoCommandBar>
@@ -884,21 +739,11 @@
                     <name>ДеревоКонфигурацииПриАктивизацииСтроки</name>
                   </handlers>
                   <searchStringAddition>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <name>ДеревоКонфигурацииСтрокаПоиска</name>
                     <id>10</id>
                     <extendedTooltip>
                       <name>ДеревоКонфигурацииСтрокаПоискаРасширеннаяПодсказка</name>
                       <id>12</id>
-                      <visible>true</visible>
-                      <enabled>true</enabled>
-                      <userVisible>
-                        <common>true</common>
-                      </userVisible>
                       <type>Label</type>
                       <autoMaxWidth>true</autoMaxWidth>
                       <autoMaxHeight>true</autoMaxHeight>
@@ -909,11 +754,6 @@
                     <contextMenu>
                       <name>ДеревоКонфигурацииСтрокаПоискаКонтекстноеМеню</name>
                       <id>11</id>
-                      <visible>true</visible>
-                      <enabled>true</enabled>
-                      <userVisible>
-                        <common>true</common>
-                      </userVisible>
                       <autoFill>true</autoFill>
                     </contextMenu>
                     <extInfo xsi:type="form:SearchStringAdditionExtInfo">
@@ -921,21 +761,11 @@
                     </extInfo>
                   </searchStringAddition>
                   <viewStatusAddition>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <name>ДеревоКонфигурацииСостояниеПросмотра</name>
                     <id>13</id>
                     <extendedTooltip>
                       <name>ДеревоКонфигурацииСостояниеПросмотраРасширеннаяПодсказка</name>
                       <id>15</id>
-                      <visible>true</visible>
-                      <enabled>true</enabled>
-                      <userVisible>
-                        <common>true</common>
-                      </userVisible>
                       <type>Label</type>
                       <autoMaxWidth>true</autoMaxWidth>
                       <autoMaxHeight>true</autoMaxHeight>
@@ -946,11 +776,6 @@
                     <contextMenu>
                       <name>ДеревоКонфигурацииСостояниеПросмотраКонтекстноеМеню</name>
                       <id>14</id>
-                      <visible>true</visible>
-                      <enabled>true</enabled>
-                      <userVisible>
-                        <common>true</common>
-                      </userVisible>
                       <autoFill>true</autoFill>
                     </contextMenu>
                     <type>ViewStatusAddition</type>
@@ -960,21 +785,11 @@
                     </extInfo>
                   </viewStatusAddition>
                   <searchControlAddition>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <name>ДеревоКонфигурацииУправлениеПоиском</name>
                     <id>16</id>
                     <extendedTooltip>
                       <name>ДеревоКонфигурацииУправлениеПоискомРасширеннаяПодсказка</name>
                       <id>18</id>
-                      <visible>true</visible>
-                      <enabled>true</enabled>
-                      <userVisible>
-                        <common>true</common>
-                      </userVisible>
                       <type>Label</type>
                       <autoMaxWidth>true</autoMaxWidth>
                       <autoMaxHeight>true</autoMaxHeight>
@@ -985,11 +800,6 @@
                     <contextMenu>
                       <name>ДеревоКонфигурацииУправлениеПоискомКонтекстноеМеню</name>
                       <id>17</id>
-                      <visible>true</visible>
-                      <enabled>true</enabled>
-                      <userVisible>
-                        <common>true</common>
-                      </userVisible>
                       <autoFill>true</autoFill>
                     </contextMenu>
                     <type>SearchControlAddition</type>
@@ -1000,11 +810,6 @@
                   <extendedTooltip>
                     <name>ДеревоКонфигурацииРасширеннаяПодсказка</name>
                     <id>9</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <type>Label</type>
                     <autoMaxWidth>true</autoMaxWidth>
                     <autoMaxHeight>true</autoMaxHeight>
@@ -1015,11 +820,6 @@
                   <contextMenu>
                     <name>ДеревоКонфигурацииКонтекстноеМеню</name>
                     <id>7</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <autoFill>true</autoFill>
                   </contextMenu>
                   <representation>Tree</representation>
@@ -1056,11 +856,6 @@
                 <extendedTooltip>
                   <name>ГруппаКонфигурацияРасширеннаяПодсказка</name>
                   <id>242</id>
-                  <visible>true</visible>
-                  <enabled>true</enabled>
-                  <userVisible>
-                    <common>true</common>
-                  </userVisible>
                   <type>Label</type>
                   <autoMaxWidth>true</autoMaxWidth>
                   <autoMaxHeight>true</autoMaxHeight>
@@ -1124,11 +919,6 @@
                     <extendedTooltip>
                       <name>ТаблицаВыбранныхНастроекКлючОбъектаРасширеннаяПодсказка</name>
                       <id>227</id>
-                      <visible>true</visible>
-                      <enabled>true</enabled>
-                      <userVisible>
-                        <common>true</common>
-                      </userVisible>
                       <type>Label</type>
                       <autoMaxWidth>true</autoMaxWidth>
                       <autoMaxHeight>true</autoMaxHeight>
@@ -1139,11 +929,6 @@
                     <contextMenu>
                       <name>ТаблицаВыбранныхНастроекКлючОбъектаКонтекстноеМеню</name>
                       <id>226</id>
-                      <visible>true</visible>
-                      <enabled>true</enabled>
-                      <userVisible>
-                        <common>true</common>
-                      </userVisible>
                       <autoFill>true</autoFill>
                     </contextMenu>
                     <type>InputField</type>
@@ -1178,11 +963,6 @@
                       <extendedTooltip>
                         <name>ТаблицаВыбранныхНастроекОтменитьВыборНастройкиРасширеннаяПодсказка</name>
                         <id>248</id>
-                        <visible>true</visible>
-                        <enabled>true</enabled>
-                        <userVisible>
-                          <common>true</common>
-                        </userVisible>
                         <type>Label</type>
                         <autoMaxWidth>true</autoMaxWidth>
                         <autoMaxHeight>true</autoMaxHeight>
@@ -1197,30 +977,15 @@
                       <placementArea>UserCmds</placementArea>
                       <representationInContextMenu>Auto</representationInContextMenu>
                     </items>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <horizontalAlign>Left</horizontalAlign>
                     <autoFill>true</autoFill>
                   </autoCommandBar>
                   <searchStringAddition>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <name>ТаблицаВыбранныхНастроекСтрокаПоиска</name>
                     <id>211</id>
                     <extendedTooltip>
                       <name>ТаблицаВыбранныхНастроекСтрокаПоискаРасширеннаяПодсказка</name>
                       <id>213</id>
-                      <visible>true</visible>
-                      <enabled>true</enabled>
-                      <userVisible>
-                        <common>true</common>
-                      </userVisible>
                       <type>Label</type>
                       <autoMaxWidth>true</autoMaxWidth>
                       <autoMaxHeight>true</autoMaxHeight>
@@ -1231,11 +996,6 @@
                     <contextMenu>
                       <name>ТаблицаВыбранныхНастроекСтрокаПоискаКонтекстноеМеню</name>
                       <id>212</id>
-                      <visible>true</visible>
-                      <enabled>true</enabled>
-                      <userVisible>
-                        <common>true</common>
-                      </userVisible>
                       <autoFill>true</autoFill>
                     </contextMenu>
                     <extInfo xsi:type="form:SearchStringAdditionExtInfo">
@@ -1243,21 +1003,11 @@
                     </extInfo>
                   </searchStringAddition>
                   <viewStatusAddition>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <name>ТаблицаВыбранныхНастроекСостояниеПросмотра</name>
                     <id>214</id>
                     <extendedTooltip>
                       <name>ТаблицаВыбранныхНастроекСостояниеПросмотраРасширеннаяПодсказка</name>
                       <id>216</id>
-                      <visible>true</visible>
-                      <enabled>true</enabled>
-                      <userVisible>
-                        <common>true</common>
-                      </userVisible>
                       <type>Label</type>
                       <autoMaxWidth>true</autoMaxWidth>
                       <autoMaxHeight>true</autoMaxHeight>
@@ -1268,11 +1018,6 @@
                     <contextMenu>
                       <name>ТаблицаВыбранныхНастроекСостояниеПросмотраКонтекстноеМеню</name>
                       <id>215</id>
-                      <visible>true</visible>
-                      <enabled>true</enabled>
-                      <userVisible>
-                        <common>true</common>
-                      </userVisible>
                       <autoFill>true</autoFill>
                     </contextMenu>
                     <type>ViewStatusAddition</type>
@@ -1282,21 +1027,11 @@
                     </extInfo>
                   </viewStatusAddition>
                   <searchControlAddition>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <name>ТаблицаВыбранныхНастроекУправлениеПоиском</name>
                     <id>217</id>
                     <extendedTooltip>
                       <name>ТаблицаВыбранныхНастроекУправлениеПоискомРасширеннаяПодсказка</name>
                       <id>219</id>
-                      <visible>true</visible>
-                      <enabled>true</enabled>
-                      <userVisible>
-                        <common>true</common>
-                      </userVisible>
                       <type>Label</type>
                       <autoMaxWidth>true</autoMaxWidth>
                       <autoMaxHeight>true</autoMaxHeight>
@@ -1307,11 +1042,6 @@
                     <contextMenu>
                       <name>ТаблицаВыбранныхНастроекУправлениеПоискомКонтекстноеМеню</name>
                       <id>218</id>
-                      <visible>true</visible>
-                      <enabled>true</enabled>
-                      <userVisible>
-                        <common>true</common>
-                      </userVisible>
                       <autoFill>true</autoFill>
                     </contextMenu>
                     <type>SearchControlAddition</type>
@@ -1322,11 +1052,6 @@
                   <extendedTooltip>
                     <name>ТаблицаВыбранныхНастроекРасширеннаяПодсказка</name>
                     <id>210</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <type>Label</type>
                     <autoMaxWidth>true</autoMaxWidth>
                     <autoMaxHeight>true</autoMaxHeight>
@@ -1337,11 +1062,6 @@
                   <contextMenu>
                     <name>ТаблицаВыбранныхНастроекКонтекстноеМеню</name>
                     <id>208</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <autoFill>true</autoFill>
                   </contextMenu>
                   <autoMaxWidth>true</autoMaxWidth>
@@ -1379,11 +1099,6 @@
                 <extendedTooltip>
                   <name>ГруппаВыбранныеНастройкиРасширеннаяПодсказка</name>
                   <id>244</id>
-                  <visible>true</visible>
-                  <enabled>true</enabled>
-                  <userVisible>
-                    <common>true</common>
-                  </userVisible>
                   <type>Label</type>
                   <autoMaxWidth>true</autoMaxWidth>
                   <autoMaxHeight>true</autoMaxHeight>
@@ -1418,11 +1133,6 @@
               <extendedTooltip>
                 <name>Строка3РасширеннаяПодсказка</name>
                 <id>240</id>
-                <visible>true</visible>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -1488,11 +1198,6 @@
                   <extendedTooltip>
                     <name>ТаблицаНастроекПометкаРасширеннаяПодсказка</name>
                     <id>171</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <type>Label</type>
                     <autoMaxWidth>true</autoMaxWidth>
                     <autoMaxHeight>true</autoMaxHeight>
@@ -1503,11 +1208,6 @@
                   <contextMenu>
                     <name>ТаблицаНастроекПометкаКонтекстноеМеню</name>
                     <id>170</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <autoFill>true</autoFill>
                   </contextMenu>
                   <type>CheckBoxField</type>
@@ -1535,11 +1235,6 @@
                   <extendedTooltip>
                     <name>ТаблицаНастроекИмяХранилищаНастроекРасширеннаяПодсказка</name>
                     <id>279</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <type>Label</type>
                     <autoMaxWidth>true</autoMaxWidth>
                     <autoMaxHeight>true</autoMaxHeight>
@@ -1550,11 +1245,6 @@
                   <contextMenu>
                     <name>ТаблицаНастроекИмяХранилищаНастроекКонтекстноеМеню</name>
                     <id>278</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <autoFill>true</autoFill>
                   </contextMenu>
                   <type>InputField</type>
@@ -1587,11 +1277,6 @@
                   <extendedTooltip>
                     <name>ТаблицаНастроекКлючОбъектаРасширеннаяПодсказка</name>
                     <id>159</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <type>Label</type>
                     <autoMaxWidth>true</autoMaxWidth>
                     <autoMaxHeight>true</autoMaxHeight>
@@ -1602,11 +1287,6 @@
                   <contextMenu>
                     <name>ТаблицаНастроекКлючОбъектаКонтекстноеМеню</name>
                     <id>158</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <autoFill>true</autoFill>
                   </contextMenu>
                   <type>InputField</type>
@@ -1638,11 +1318,6 @@
                   <extendedTooltip>
                     <name>ТаблицаНастроекКлючНастроекРасширеннаяПодсказка</name>
                     <id>162</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <type>Label</type>
                     <autoMaxWidth>true</autoMaxWidth>
                     <autoMaxHeight>true</autoMaxHeight>
@@ -1653,11 +1328,6 @@
                   <contextMenu>
                     <name>ТаблицаНастроекКлючНастроекКонтекстноеМеню</name>
                     <id>161</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <autoFill>true</autoFill>
                   </contextMenu>
                   <type>InputField</type>
@@ -1689,11 +1359,6 @@
                   <extendedTooltip>
                     <name>ТаблицаНастроекПредставлениеРасширеннаяПодсказка</name>
                     <id>165</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <type>Label</type>
                     <autoMaxWidth>true</autoMaxWidth>
                     <autoMaxHeight>true</autoMaxHeight>
@@ -1704,11 +1369,6 @@
                   <contextMenu>
                     <name>ТаблицаНастроекПредставлениеКонтекстноеМеню</name>
                     <id>164</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <autoFill>true</autoFill>
                   </contextMenu>
                   <type>InputField</type>
@@ -1744,11 +1404,6 @@
                   <extendedTooltip>
                     <name>ТаблицаНастроекНастройкиПрРасширеннаяПодсказка</name>
                     <id>168</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <type>Label</type>
                     <autoMaxWidth>true</autoMaxWidth>
                     <autoMaxHeight>true</autoMaxHeight>
@@ -1759,11 +1414,6 @@
                   <contextMenu>
                     <name>ТаблицаНастроекНастройкиПрКонтекстноеМеню</name>
                     <id>167</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <autoFill>true</autoFill>
                   </contextMenu>
                   <type>InputField</type>
@@ -1792,30 +1442,15 @@
                 <autoCommandBar>
                   <name>ТаблицаНастроекКоманднаяПанель</name>
                   <id>146</id>
-                  <visible>true</visible>
-                  <enabled>true</enabled>
-                  <userVisible>
-                    <common>true</common>
-                  </userVisible>
                   <horizontalAlign>Left</horizontalAlign>
                   <autoFill>true</autoFill>
                 </autoCommandBar>
                 <searchStringAddition>
-                  <visible>true</visible>
-                  <enabled>true</enabled>
-                  <userVisible>
-                    <common>true</common>
-                  </userVisible>
                   <name>ТаблицаНастроекСтрокаПоиска</name>
                   <id>148</id>
                   <extendedTooltip>
                     <name>ТаблицаНастроекСтрокаПоискаРасширеннаяПодсказка</name>
                     <id>150</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <type>Label</type>
                     <autoMaxWidth>true</autoMaxWidth>
                     <autoMaxHeight>true</autoMaxHeight>
@@ -1826,11 +1461,6 @@
                   <contextMenu>
                     <name>ТаблицаНастроекСтрокаПоискаКонтекстноеМеню</name>
                     <id>149</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <autoFill>true</autoFill>
                   </contextMenu>
                   <extInfo xsi:type="form:SearchStringAdditionExtInfo">
@@ -1838,21 +1468,11 @@
                   </extInfo>
                 </searchStringAddition>
                 <viewStatusAddition>
-                  <visible>true</visible>
-                  <enabled>true</enabled>
-                  <userVisible>
-                    <common>true</common>
-                  </userVisible>
                   <name>ТаблицаНастроекСостояниеПросмотра</name>
                   <id>151</id>
                   <extendedTooltip>
                     <name>ТаблицаНастроекСостояниеПросмотраРасширеннаяПодсказка</name>
                     <id>153</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <type>Label</type>
                     <autoMaxWidth>true</autoMaxWidth>
                     <autoMaxHeight>true</autoMaxHeight>
@@ -1863,11 +1483,6 @@
                   <contextMenu>
                     <name>ТаблицаНастроекСостояниеПросмотраКонтекстноеМеню</name>
                     <id>152</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <autoFill>true</autoFill>
                   </contextMenu>
                   <type>ViewStatusAddition</type>
@@ -1877,21 +1492,11 @@
                   </extInfo>
                 </viewStatusAddition>
                 <searchControlAddition>
-                  <visible>true</visible>
-                  <enabled>true</enabled>
-                  <userVisible>
-                    <common>true</common>
-                  </userVisible>
                   <name>ТаблицаНастроекУправлениеПоиском</name>
                   <id>154</id>
                   <extendedTooltip>
                     <name>ТаблицаНастроекУправлениеПоискомРасширеннаяПодсказка</name>
                     <id>156</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <type>Label</type>
                     <autoMaxWidth>true</autoMaxWidth>
                     <autoMaxHeight>true</autoMaxHeight>
@@ -1902,11 +1507,6 @@
                   <contextMenu>
                     <name>ТаблицаНастроекУправлениеПоискомКонтекстноеМеню</name>
                     <id>155</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <autoFill>true</autoFill>
                   </contextMenu>
                   <type>SearchControlAddition</type>
@@ -1917,11 +1517,6 @@
                 <extendedTooltip>
                   <name>ТаблицаНастроекРасширеннаяПодсказка</name>
                   <id>147</id>
-                  <visible>true</visible>
-                  <enabled>true</enabled>
-                  <userVisible>
-                    <common>true</common>
-                  </userVisible>
                   <type>Label</type>
                   <autoMaxWidth>true</autoMaxWidth>
                   <autoMaxHeight>true</autoMaxHeight>
@@ -1932,11 +1527,6 @@
                 <contextMenu>
                   <name>ТаблицаНастроекКонтекстноеМеню</name>
                   <id>145</id>
-                  <visible>true</visible>
-                  <enabled>true</enabled>
-                  <userVisible>
-                    <common>true</common>
-                  </userVisible>
                   <autoFill>true</autoFill>
                 </contextMenu>
                 <autoMaxWidth>true</autoMaxWidth>
@@ -1975,11 +1565,6 @@
               <extendedTooltip>
                 <name>Колонка6РасширеннаяПодсказка</name>
                 <id>246</id>
-                <visible>true</visible>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -2010,11 +1595,6 @@
             <extendedTooltip>
               <name>ГруппаНастройкиРасширеннаяПодсказка</name>
               <id>5</id>
-              <visible>true</visible>
-              <enabled>true</enabled>
-              <userVisible>
-                <common>true</common>
-              </userVisible>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -2047,11 +1627,6 @@
           <extendedTooltip>
             <name>Колонка1РасширеннаяПодсказка</name>
             <id>82</id>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -2120,11 +1695,6 @@
                   <extendedTooltip>
                     <name>ТаблицаПользователиПометкаРасширеннаяПодсказка</name>
                     <id>100</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <type>Label</type>
                     <autoMaxWidth>true</autoMaxWidth>
                     <autoMaxHeight>true</autoMaxHeight>
@@ -2135,11 +1705,6 @@
                   <contextMenu>
                     <name>ТаблицаПользователиПометкаКонтекстноеМеню</name>
                     <id>99</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <autoFill>true</autoFill>
                   </contextMenu>
                   <type>CheckBoxField</type>
@@ -2163,11 +1728,6 @@
                   <extendedTooltip>
                     <name>ТаблицаПользователиКартинкаРасширеннаяПодсказка</name>
                     <id>259</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <type>Label</type>
                     <autoMaxWidth>true</autoMaxWidth>
                     <autoMaxHeight>true</autoMaxHeight>
@@ -2178,11 +1738,6 @@
                   <contextMenu>
                     <name>ТаблицаПользователиКартинкаКонтекстноеМеню</name>
                     <id>258</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <autoFill>true</autoFill>
                   </contextMenu>
                   <type>PictureField</type>
@@ -2211,11 +1766,6 @@
                   <extendedTooltip>
                     <name>ТаблицаПользователиПользовательРасширеннаяПодсказка</name>
                     <id>103</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <type>Label</type>
                     <autoMaxWidth>true</autoMaxWidth>
                     <autoMaxHeight>true</autoMaxHeight>
@@ -2226,11 +1776,6 @@
                   <contextMenu>
                     <name>ТаблицаПользователиПользовательКонтекстноеМеню</name>
                     <id>102</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <autoFill>true</autoFill>
                   </contextMenu>
                   <type>InputField</type>
@@ -2256,11 +1801,6 @@
                 <extendedTooltip>
                   <name>ТаблицаПользователиГруппа1РасширеннаяПодсказка</name>
                   <id>105</id>
-                  <visible>true</visible>
-                  <enabled>true</enabled>
-                  <userVisible>
-                    <common>true</common>
-                  </userVisible>
                   <type>Label</type>
                   <autoMaxWidth>true</autoMaxWidth>
                   <autoMaxHeight>true</autoMaxHeight>
@@ -2288,11 +1828,6 @@
                   <extendedTooltip>
                     <name>ТаблицаПользователиПоказатьВыбранныхПользователейРасширеннаяПодсказка</name>
                     <id>261</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <type>Label</type>
                     <autoMaxWidth>true</autoMaxWidth>
                     <autoMaxHeight>true</autoMaxHeight>
@@ -2318,11 +1853,6 @@
                   <extendedTooltip>
                     <name>ТаблицаПользователиНайтиРасширеннаяПодсказка</name>
                     <id>283</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <type>Label</type>
                     <autoMaxWidth>true</autoMaxWidth>
                     <autoMaxHeight>true</autoMaxHeight>
@@ -2349,11 +1879,6 @@
                   <extendedTooltip>
                     <name>ТаблицаПользователиОтменитьПоискРасширеннаяПодсказка</name>
                     <id>285</id>
-                    <visible>true</visible>
-                    <enabled>true</enabled>
-                    <userVisible>
-                      <common>true</common>
-                    </userVisible>
                     <type>Label</type>
                     <autoMaxWidth>true</autoMaxWidth>
                     <autoMaxHeight>true</autoMaxHeight>
@@ -2369,30 +1894,15 @@
                   <placementArea>UserCmds</placementArea>
                   <representationInContextMenu>Auto</representationInContextMenu>
                 </items>
-                <visible>true</visible>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
                 <horizontalAlign>Left</horizontalAlign>
                 <autoFill>true</autoFill>
               </autoCommandBar>
               <searchStringAddition>
-                <visible>true</visible>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
                 <name>ТаблицаПользователиСтрокаПоиска</name>
                 <id>89</id>
                 <extendedTooltip>
                   <name>ТаблицаПользователиСтрокаПоискаРасширеннаяПодсказка</name>
                   <id>91</id>
-                  <visible>true</visible>
-                  <enabled>true</enabled>
-                  <userVisible>
-                    <common>true</common>
-                  </userVisible>
                   <type>Label</type>
                   <autoMaxWidth>true</autoMaxWidth>
                   <autoMaxHeight>true</autoMaxHeight>
@@ -2403,11 +1913,6 @@
                 <contextMenu>
                   <name>ТаблицаПользователиСтрокаПоискаКонтекстноеМеню</name>
                   <id>90</id>
-                  <visible>true</visible>
-                  <enabled>true</enabled>
-                  <userVisible>
-                    <common>true</common>
-                  </userVisible>
                   <autoFill>true</autoFill>
                 </contextMenu>
                 <extInfo xsi:type="form:SearchStringAdditionExtInfo">
@@ -2415,21 +1920,11 @@
                 </extInfo>
               </searchStringAddition>
               <viewStatusAddition>
-                <visible>true</visible>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
                 <name>ТаблицаПользователиСостояниеПросмотра</name>
                 <id>92</id>
                 <extendedTooltip>
                   <name>ТаблицаПользователиСостояниеПросмотраРасширеннаяПодсказка</name>
                   <id>94</id>
-                  <visible>true</visible>
-                  <enabled>true</enabled>
-                  <userVisible>
-                    <common>true</common>
-                  </userVisible>
                   <type>Label</type>
                   <autoMaxWidth>true</autoMaxWidth>
                   <autoMaxHeight>true</autoMaxHeight>
@@ -2440,11 +1935,6 @@
                 <contextMenu>
                   <name>ТаблицаПользователиСостояниеПросмотраКонтекстноеМеню</name>
                   <id>93</id>
-                  <visible>true</visible>
-                  <enabled>true</enabled>
-                  <userVisible>
-                    <common>true</common>
-                  </userVisible>
                   <autoFill>true</autoFill>
                 </contextMenu>
                 <type>ViewStatusAddition</type>
@@ -2454,21 +1944,11 @@
                 </extInfo>
               </viewStatusAddition>
               <searchControlAddition>
-                <visible>true</visible>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
                 <name>ТаблицаПользователиУправлениеПоиском</name>
                 <id>95</id>
                 <extendedTooltip>
                   <name>ТаблицаПользователиУправлениеПоискомРасширеннаяПодсказка</name>
                   <id>97</id>
-                  <visible>true</visible>
-                  <enabled>true</enabled>
-                  <userVisible>
-                    <common>true</common>
-                  </userVisible>
                   <type>Label</type>
                   <autoMaxWidth>true</autoMaxWidth>
                   <autoMaxHeight>true</autoMaxHeight>
@@ -2479,11 +1959,6 @@
                 <contextMenu>
                   <name>ТаблицаПользователиУправлениеПоискомКонтекстноеМеню</name>
                   <id>96</id>
-                  <visible>true</visible>
-                  <enabled>true</enabled>
-                  <userVisible>
-                    <common>true</common>
-                  </userVisible>
                   <autoFill>true</autoFill>
                 </contextMenu>
                 <type>SearchControlAddition</type>
@@ -2494,11 +1969,6 @@
               <extendedTooltip>
                 <name>ТаблицаПользователиРасширеннаяПодсказка</name>
                 <id>88</id>
-                <visible>true</visible>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -2509,11 +1979,6 @@
               <contextMenu>
                 <name>ТаблицаПользователиКонтекстноеМеню</name>
                 <id>86</id>
-                <visible>true</visible>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
                 <autoFill>true</autoFill>
               </contextMenu>
               <width>30</width>
@@ -2552,11 +2017,6 @@
             <extendedTooltip>
               <name>ГруппаПользователиРасширеннаяПодсказка</name>
               <id>107</id>
-              <visible>true</visible>
-              <enabled>true</enabled>
-              <userVisible>
-                <common>true</common>
-              </userVisible>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -2591,11 +2051,6 @@
           <extendedTooltip>
             <name>Колонка2РасширеннаяПодсказка</name>
             <id>84</id>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -2628,11 +2083,6 @@
         <extendedTooltip>
           <name>Строка1РасширеннаяПодсказка</name>
           <id>80</id>
-          <visible>true</visible>
-          <enabled>true</enabled>
-          <userVisible>
-            <common>true</common>
-          </userVisible>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -2664,11 +2114,6 @@
       <extendedTooltip>
         <name>СтраницаОсновноеРасширеннаяПодсказка</name>
         <id>252</id>
-        <visible>true</visible>
-        <enabled>true</enabled>
-        <userVisible>
-          <common>true</common>
-        </userVisible>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -2703,11 +2148,6 @@
         <extendedTooltip>
           <name>ВариантПредставленияОбъектовКонфигурацииРасширеннаяПодсказка</name>
           <id>59</id>
-          <visible>true</visible>
-          <enabled>true</enabled>
-          <userVisible>
-            <common>true</common>
-          </userVisible>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -2718,11 +2158,6 @@
         <contextMenu>
           <name>ВариантПредставленияОбъектовКонфигурацииКонтекстноеМеню</name>
           <id>58</id>
-          <visible>true</visible>
-          <enabled>true</enabled>
-          <userVisible>
-            <common>true</common>
-          </userVisible>
           <autoFill>true</autoFill>
         </contextMenu>
         <type>RadioButtonField</type>
@@ -2768,11 +2203,6 @@
       <extendedTooltip>
         <name>СтраницаДополнительноРасширеннаяПодсказка</name>
         <id>254</id>
-        <visible>true</visible>
-        <enabled>true</enabled>
-        <userVisible>
-          <common>true</common>
-        </userVisible>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -2801,11 +2231,6 @@
     <extendedTooltip>
       <name>СтраницыРасширеннаяПодсказка</name>
       <id>250</id>
-      <visible>true</visible>
-      <enabled>true</enabled>
-      <userVisible>
-        <common>true</common>
-      </userVisible>
       <type>Label</type>
       <autoMaxWidth>true</autoMaxWidth>
       <autoMaxHeight>true</autoMaxHeight>
@@ -2857,11 +2282,6 @@
               <extendedTooltip>
                 <name>ПользователиПометкаРасширеннаяПодсказка</name>
                 <id>320</id>
-                <visible>true</visible>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -2872,11 +2292,6 @@
               <contextMenu>
                 <name>ПользователиПометкаКонтекстноеМеню</name>
                 <id>319</id>
-                <visible>true</visible>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
                 <autoFill>true</autoFill>
               </contextMenu>
               <type>CheckBoxField</type>
@@ -2898,11 +2313,6 @@
               <extendedTooltip>
                 <name>ПользователиПолноеИмяРасширеннаяПодсказка</name>
                 <id>329</id>
-                <visible>true</visible>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -2913,11 +2323,6 @@
               <contextMenu>
                 <name>ПользователиПолноеИмяКонтекстноеМеню</name>
                 <id>328</id>
-                <visible>true</visible>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
                 <autoFill>true</autoFill>
               </contextMenu>
               <type>InputField</type>
@@ -2946,11 +2351,6 @@
             <extendedTooltip>
               <name>ПользователиГруппаКолонокПользователиРасширеннаяПодсказка</name>
               <id>334</id>
-              <visible>true</visible>
-              <enabled>true</enabled>
-              <userVisible>
-                <common>true</common>
-              </userVisible>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -2967,29 +2367,14 @@
           <autoCommandBar>
             <name>ПользователиКоманднаяПанель</name>
             <id>306</id>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
             <horizontalAlign>Left</horizontalAlign>
           </autoCommandBar>
           <searchStringAddition>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
             <name>ПользователиСтрокаПоиска</name>
             <id>309</id>
             <extendedTooltip>
               <name>ПользователиСтрокаПоискаРасширеннаяПодсказка</name>
               <id>311</id>
-              <visible>true</visible>
-              <enabled>true</enabled>
-              <userVisible>
-                <common>true</common>
-              </userVisible>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -3000,11 +2385,6 @@
             <contextMenu>
               <name>ПользователиСтрокаПоискаКонтекстноеМеню</name>
               <id>310</id>
-              <visible>true</visible>
-              <enabled>true</enabled>
-              <userVisible>
-                <common>true</common>
-              </userVisible>
               <autoFill>true</autoFill>
             </contextMenu>
             <extInfo xsi:type="form:SearchStringAdditionExtInfo">
@@ -3012,21 +2392,11 @@
             </extInfo>
           </searchStringAddition>
           <viewStatusAddition>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
             <name>ПользователиСостояниеПросмотра</name>
             <id>315</id>
             <extendedTooltip>
               <name>ПользователиСостояниеПросмотраРасширеннаяПодсказка</name>
               <id>317</id>
-              <visible>true</visible>
-              <enabled>true</enabled>
-              <userVisible>
-                <common>true</common>
-              </userVisible>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -3037,11 +2407,6 @@
             <contextMenu>
               <name>ПользователиСостояниеПросмотраКонтекстноеМеню</name>
               <id>316</id>
-              <visible>true</visible>
-              <enabled>true</enabled>
-              <userVisible>
-                <common>true</common>
-              </userVisible>
               <autoFill>true</autoFill>
             </contextMenu>
             <type>ViewStatusAddition</type>
@@ -3051,21 +2416,11 @@
             </extInfo>
           </viewStatusAddition>
           <searchControlAddition>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
             <name>ПользователиУправлениеПоиском</name>
             <id>312</id>
             <extendedTooltip>
               <name>ПользователиУправлениеПоискомРасширеннаяПодсказка</name>
               <id>314</id>
-              <visible>true</visible>
-              <enabled>true</enabled>
-              <userVisible>
-                <common>true</common>
-              </userVisible>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -3076,11 +2431,6 @@
             <contextMenu>
               <name>ПользователиУправлениеПоискомКонтекстноеМеню</name>
               <id>313</id>
-              <visible>true</visible>
-              <enabled>true</enabled>
-              <userVisible>
-                <common>true</common>
-              </userVisible>
               <autoFill>true</autoFill>
             </contextMenu>
             <type>SearchControlAddition</type>
@@ -3091,11 +2441,6 @@
           <extendedTooltip>
             <name>ПользователиРасширеннаяПодсказка</name>
             <id>308</id>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -3106,11 +2451,6 @@
           <contextMenu>
             <name>ПользователиКонтекстноеМеню</name>
             <id>307</id>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
             <autoFill>true</autoFill>
           </contextMenu>
           <autoMaxWidth>true</autoMaxWidth>
@@ -3141,11 +2481,6 @@
         <extendedTooltip>
           <name>СтраницаПользователиРасширеннаяПодсказка</name>
           <id>291</id>
-          <visible>true</visible>
-          <enabled>true</enabled>
-          <userVisible>
-            <common>true</common>
-          </userVisible>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -3171,11 +2506,6 @@
       <extendedTooltip>
         <name>СтраницыФильтрыРасширеннаяПодсказка</name>
         <id>289</id>
-        <visible>true</visible>
-        <enabled>true</enabled>
-        <userVisible>
-          <common>true</common>
-        </userVisible>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -3197,11 +2527,6 @@
     <extendedTooltip>
       <name>ГруппаОсновноеРасширеннаяПодсказка</name>
       <id>287</id>
-      <visible>true</visible>
-      <enabled>true</enabled>
-      <userVisible>
-        <common>true</common>
-      </userVisible>
       <type>Label</type>
       <autoMaxWidth>true</autoMaxWidth>
       <autoMaxHeight>true</autoMaxHeight>
@@ -3222,11 +2547,6 @@
   <autoCommandBar>
     <name>ФормаКоманднаяПанель</name>
     <id>-1</id>
-    <visible>true</visible>
-    <enabled>true</enabled>
-    <userVisible>
-      <common>true</common>
-    </userVisible>
     <horizontalAlign>Left</horizontalAlign>
     <autoFill>true</autoFill>
   </autoCommandBar>
