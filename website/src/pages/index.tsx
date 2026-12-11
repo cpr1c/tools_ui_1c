@@ -66,7 +66,7 @@ const toolCategories = [
       "Редактор JSON",
     ],
     total: 12,
-    link: "/docs/tools/development-tools/code-console",
+    link: "/docs/tools/development-tools/",
   },
   {
     icon: "📦",
@@ -78,7 +78,7 @@ const toolCategories = [
       "Сравнение объектов",
     ],
     total: 9,
-    link: "/docs/tools/data-tools/batch-processing",
+    link: "/docs/tools/data-tools",
   },
   {
     icon: "⚙️",
@@ -91,7 +91,7 @@ const toolCategories = [
       "Лицензии",
     ],
     total: 7,
-    link: "/docs/tools/administration-tools/jobs-console",
+    link: "/docs/tools/administration-tools",
   },
   {
     icon: "🔄",
@@ -102,7 +102,7 @@ const toolCategories = [
       "Регистрация изменений",
     ],
     total: 4,
-    link: "/docs/tools/exchange-tools/xml-upload-download",
+    link: "/docs/tools/exchange-tools",
   },
   {
     icon: "🔍",
@@ -114,7 +114,7 @@ const toolCategories = [
       "Временное хранилище",
     ],
     total: 4,
-    link: "/docs/tools/debugging-tools/debug-data",
+    link: "/docs/tools/debugging-tools",
   },
 ];
 

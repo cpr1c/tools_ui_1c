@@ -4,6 +4,7 @@
   "link": {
     "type": "generated-index",
     "title": "Инструменты разработки",
-    "description": "Инструменты для повседневной работы программиста 1С"
+    "description": "Инструменты для повседневной работы программиста 1С",
+    "slug": "tools/development-tools"
   }
 }
