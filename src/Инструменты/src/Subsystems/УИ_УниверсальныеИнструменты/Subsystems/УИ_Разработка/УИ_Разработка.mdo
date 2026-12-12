@@ -23,6 +23,5 @@
   <content>DataProcessor.УИ_НавигаторПоМетаданным</content>
   <content>DataProcessor.УИ_КонсольВебСервисов</content>
   <content>DataProcessor.УИ_СинтаксисПомощник</content>
-  <content>DataProcessor.Удалить_УИ_НавигаторПоМетаданным</content>
   <parentSubsystem>Subsystem.УИ_УниверсальныеИнструменты</parentSubsystem>
 </mdclass:Subsystem>
