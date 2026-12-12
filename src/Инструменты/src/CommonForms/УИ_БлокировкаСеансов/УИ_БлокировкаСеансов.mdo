@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="89610c74-22a0-4921-8982-fb605236f18d">
+  <name>УИ_БлокировкаСеансов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Блокировка сеансов</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

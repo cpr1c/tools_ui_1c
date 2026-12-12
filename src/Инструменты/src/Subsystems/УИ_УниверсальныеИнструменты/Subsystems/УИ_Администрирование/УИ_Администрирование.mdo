@@ -16,5 +16,6 @@
   <content>DataProcessor.УИ_УдалениеПомеченныхОбъектов</content>
   <content>DataProcessor.УИ_КоманднаяСтрокаСервера</content>
   <content>DataProcessor.УИ_ПользователиИСеансы</content>
+  <content>DataProcessor.УИ_СервисныеФункции</content>
   <parentSubsystem>Subsystem.УИ_УниверсальныеИнструменты</parentSubsystem>
 </mdclass:Subsystem>
