@@ -83,6 +83,8 @@
   <content>CommonForm.УИ_ОжиданиеВходаПользователя</content>
   <content>CommonForm.УИ_ГенераторПаролей</content>
   <content>CommonForm.УИ_БлокировкаСеансов</content>
+  <content>CommonForm.УИ_ФормаВариантаОтчета</content>
+  <content>CommonForm.УИ_ФормаНастроекОтчета</content>
   <subsystems>УИ_Администрирование</subsystems>
   <subsystems>УИ_Обмен</subsystems>
   <subsystems>УИ_Отладка</subsystems>

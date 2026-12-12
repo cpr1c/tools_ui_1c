@@ -47,6 +47,13 @@
 		</right>
 	</object>
 	<object>
+		<name>CommonForm.УИ_ФормаВариантаОтчета</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>DataProcessor.УИ_СтруктураХраненияБазыДанных</name>
 		<right>
 			<name>Use</name>
@@ -1218,6 +1225,13 @@
 	</object>
 	<object>
 		<name>CommonForm.УИ_НастройкаИмпорта</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>CommonForm.УИ_ФормаНастроекОтчета</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
