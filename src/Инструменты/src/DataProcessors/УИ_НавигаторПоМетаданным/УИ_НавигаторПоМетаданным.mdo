@@ -23,148 +23,42 @@
     <key>ru</key>
     <value>Просмотр свойств метаданных конфигурации</value>
   </explanation>
-  <forms uuid="ceb4300a-a0eb-47ca-93be-bccb3cff667b">
+  <forms uuid="e0d9ab38-fdd2-4b5a-a49b-e11aaadb9193">
     <name>Форма</name>
     <synonym>
       <key>ru</key>
-      <value>Навигатор по метаданным (Все функции)</value>
+      <value>Навигатор по метаданным</value>
     </synonym>
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>
   </forms>
-  <forms uuid="4cdcd6b0-9745-4987-b944-76a19997ab72">
-    <name>ФормаБлокировкиСеансов</name>
+  <forms uuid="8f398d2a-1c9b-459f-849f-4b03480835d8">
+    <name>ФормаОтбораКонфигураций</name>
     <synonym>
       <key>ru</key>
-      <value>Форма блокировки сеансов</value>
+      <value>Отбор конфигураций</value>
     </synonym>
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>
   </forms>
-  <forms uuid="7a3a02af-c88c-4e04-a294-616eb6017dc4">
-    <name>ФормаВнешнийИсточникДанных</name>
+  <forms uuid="7fa424ab-d4ee-4d85-bac5-fe6deba716c3">
+    <name>ФормаОтборПоПодсистемам</name>
     <synonym>
       <key>ru</key>
-      <value>Форма внешний источник данных</value>
+      <value>Отбор по подсистемам</value>
     </synonym>
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>
   </forms>
-  <forms uuid="6778164b-3f73-44c8-bf33-c6304aa56baa">
-    <name>ФормаВыбораМасштабаОтображения</name>
+  <forms uuid="587ac9e4-9d85-4bb9-8b11-c4f749d6512c">
+    <name>ФормаСвойстваОбъекта</name>
     <synonym>
       <key>ru</key>
-      <value>Форма выбора масштаба отображения</value>
+      <value>Форма свойства объекта</value>
     </synonym>
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>
   </forms>
-  <forms uuid="d1d070ac-e6e8-4877-8a6a-7ba76a2d3333">
-    <name>ФормаВыбораОбъекта</name>
-    <synonym>
-      <key>ru</key>
-      <value>Форма выбора объекта</value>
-    </synonym>
-    <usePurposes>PersonalComputer</usePurposes>
-    <usePurposes>MobileDevice</usePurposes>
-  </forms>
-  <forms uuid="71344901-ba75-4d12-a605-3e030ec7b2ca">
-    <name>ФормаВыбораТипаОбъекта</name>
-    <synonym>
-      <key>ru</key>
-      <value>Форма выбора типа объекта</value>
-    </synonym>
-    <usePurposes>PersonalComputer</usePurposes>
-    <usePurposes>MobileDevice</usePurposes>
-  </forms>
-  <forms uuid="633d14fc-37e5-4058-8375-d3f1675dab5c">
-    <name>ФормаВыполнитьКод1С</name>
-    <synonym>
-      <key>ru</key>
-      <value>Выполнить код 1С</value>
-    </synonym>
-    <usePurposes>PersonalComputer</usePurposes>
-    <usePurposes>MobileDevice</usePurposes>
-  </forms>
-  <forms uuid="26f2b59f-8824-4a3f-92b4-15c2e7ead77f">
-    <name>ФормаЗапуска1С</name>
-    <synonym>
-      <key>ru</key>
-      <value>Форма запуска1 С</value>
-    </synonym>
-    <usePurposes>PersonalComputer</usePurposes>
-    <usePurposes>MobileDevice</usePurposes>
-  </forms>
-  <forms uuid="83dc9696-d906-4523-a75f-1232993cc3ba">
-    <name>ФормаОРазработке</name>
-    <synonym>
-      <key>ru</key>
-      <value>Форма о разработке</value>
-    </synonym>
-    <usePurposes>PersonalComputer</usePurposes>
-    <usePurposes>MobileDevice</usePurposes>
-  </forms>
-  <forms uuid="96156465-37b4-4671-8e36-6d9b3ca76204">
-    <name>ФормаОтбораПоПодсистемам</name>
-    <synonym>
-      <key>ru</key>
-      <value>Форма отбора по подсистемам</value>
-    </synonym>
-    <usePurposes>PersonalComputer</usePurposes>
-    <usePurposes>MobileDevice</usePurposes>
-  </forms>
-  <forms uuid="4c3ea110-00de-4faf-b37c-993c2d29afae">
-    <name>ФормаОтображенияХЗ</name>
-    <synonym>
-      <key>ru</key>
-      <value>Форма отображения ХЗ</value>
-    </synonym>
-    <usePurposes>PersonalComputer</usePurposes>
-    <usePurposes>MobileDevice</usePurposes>
-  </forms>
-  <forms uuid="6dfd2e3e-c3b9-4c72-8194-688cff12e17b">
-    <name>ФормаПользовательИБ</name>
-    <synonym>
-      <key>ru</key>
-      <value>Пользователь информационной базы</value>
-    </synonym>
-    <usePurposes>PersonalComputer</usePurposes>
-    <usePurposes>MobileDevice</usePurposes>
-  </forms>
-  <forms uuid="c1084219-b9ce-45e7-a68d-856d6335aaea">
-    <name>ФормаСвойств</name>
-    <synonym>
-      <key>ru</key>
-      <value>Форма свойств</value>
-    </synonym>
-    <usePurposes>PersonalComputer</usePurposes>
-    <usePurposes>MobileDevice</usePurposes>
-  </forms>
-  <forms uuid="5589fb27-460c-4921-a8a8-80d51cf655a9">
-    <name>ФормаСпецТаблицыСХ</name>
-    <synonym>
-      <key>ru</key>
-      <value>Форма спец таблицы СХ</value>
-    </synonym>
-    <usePurposes>PersonalComputer</usePurposes>
-    <usePurposes>MobileDevice</usePurposes>
-  </forms>
-  <forms uuid="11bd03ed-b593-42f6-9dd7-f7f3ab349159">
-    <name>ФормаСпискаОбъектов</name>
-    <synonym>
-      <key>ru</key>
-      <value>Форма списка объектов</value>
-    </synonym>
-    <usePurposes>PersonalComputer</usePurposes>
-    <usePurposes>MobileDevice</usePurposes>
-  </forms>
-  <templates uuid="900f95f8-81be-4442-affb-5882998bbc1f">
-    <name>МакетСервис</name>
-    <synonym>
-      <key>ru</key>
-      <value>Макет сервис</value>
-    </synonym>
-  </templates>
   <commands uuid="4c2f1c4b-df80-4cd3-9914-bc503a1a0aa0">
     <name>НавигаторПоМетаданным</name>
     <synonym>
