@@ -2036,10 +2036,10 @@
       </edit>
     </columns>
     <columns>
-      <name>ИмяРасширения</name>
+      <name>ИменаРасширений</name>
       <title>
         <key>ru</key>
-        <value>Имя расширения</value>
+        <value>Имена расширений</value>
       </title>
       <id>7</id>
       <valueType>
@@ -2140,6 +2140,75 @@
         <value>Это временная строка</value>
       </title>
       <id>25</id>
+      <valueType>
+        <types>Boolean</types>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>Комментарий</name>
+      <title>
+        <key>ru</key>
+        <value>Комментарий</value>
+      </title>
+      <id>26</id>
+      <valueType>
+        <types>String</types>
+        <stringQualifiers/>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>ДобавленРасширением</name>
+      <title>
+        <key>ru</key>
+        <value>Добавлен расширением</value>
+      </title>
+      <id>27</id>
+      <valueType>
+        <types>Boolean</types>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>ЗаимствованРасширением</name>
+      <title>
+        <key>ru</key>
+        <value>Заимствован расширением</value>
+      </title>
+      <id>28</id>
+      <valueType>
+        <types>Boolean</types>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>ИзмененРасширением</name>
+      <title>
+        <key>ru</key>
+        <value>Изменен расширением</value>
+      </title>
+      <id>29</id>
       <valueType>
         <types>Boolean</types>
       </valueType>
@@ -2479,6 +2548,7 @@
     <id>65</id>
     <valueType>
       <types>String</types>
+      <stringQualifiers/>
     </valueType>
     <view>
       <common>true</common>
