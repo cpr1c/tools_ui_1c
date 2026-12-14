@@ -9,7 +9,6 @@
   <includeInCommandInterface>true</includeInCommandInterface>
   <content>DataProcessor.УИ_ИнформацияОЛицензиях1С</content>
   <content>DataProcessor.УИ_КонсольЗаданий</content>
-  <content>DataProcessor.УИ_МенеджерХранилищНастроек</content>
   <content>DataProcessor.УИ_РедакторПараметровСеанса</content>
   <content>DataProcessor.УИ_ФайловыйМенеджер</content>
   <content>DataProcessor.УИ_СтруктураХраненияБазыДанных</content>
@@ -17,5 +16,6 @@
   <content>DataProcessor.УИ_КоманднаяСтрокаСервера</content>
   <content>DataProcessor.УИ_ПользователиИСеансы</content>
   <content>DataProcessor.УИ_СервисныеФункции</content>
+  <content>DataProcessor.УИ_РедакторХранилищНастроек</content>
   <parentSubsystem>Subsystem.УИ_УниверсальныеИнструменты</parentSubsystem>
 </mdclass:Subsystem>
