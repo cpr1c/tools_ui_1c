@@ -9,7 +9,6 @@
     <key>ru</key>
     <value>Сервисные функции [УИ]</value>
   </synonym>
-  <useStandardCommands>true</useStandardCommands>
   <defaultForm>DataProcessor.УИ_СервисныеФункции.Form.Форма</defaultForm>
   <forms uuid="80c51879-c3c1-4902-b6df-78fbfc357a19">
     <name>Форма</name>
