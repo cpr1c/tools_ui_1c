@@ -2221,156 +2221,6 @@
     </columns>
   </attributes>
   <attributes>
-    <name>ДеревоОтбораПоПодсистемам</name>
-    <title>
-      <key>ru</key>
-      <value>Дерево отбора по подсистемам</value>
-    </title>
-    <id>42</id>
-    <valueType>
-      <types>ValueTree</types>
-    </valueType>
-    <view>
-      <common>true</common>
-    </view>
-    <edit>
-      <common>true</common>
-    </edit>
-    <columns>
-      <name>Имя</name>
-      <title>
-        <key>ru</key>
-        <value>Имя</value>
-      </title>
-      <id>43</id>
-      <valueType>
-        <types>String</types>
-        <stringQualifiers>
-          <length>256</length>
-        </stringQualifiers>
-      </valueType>
-      <view>
-        <common>true</common>
-      </view>
-      <edit>
-        <common>true</common>
-      </edit>
-    </columns>
-    <columns>
-      <name>Синоним</name>
-      <title>
-        <key>ru</key>
-        <value>Представление</value>
-      </title>
-      <id>44</id>
-      <valueType>
-        <types>String</types>
-        <stringQualifiers>
-          <length>512</length>
-        </stringQualifiers>
-      </valueType>
-      <view>
-        <common>true</common>
-      </view>
-      <edit>
-        <common>true</common>
-      </edit>
-    </columns>
-    <columns>
-      <name>ПолноеИмя</name>
-      <title>
-        <key>ru</key>
-        <value>Полное имя</value>
-      </title>
-      <id>45</id>
-      <valueType>
-        <types>String</types>
-        <stringQualifiers>
-          <length>512</length>
-        </stringQualifiers>
-      </valueType>
-      <view>
-        <common>true</common>
-      </view>
-      <edit>
-        <common>true</common>
-      </edit>
-    </columns>
-    <columns>
-      <name>Пометка</name>
-      <title>
-        <key>ru</key>
-        <value>Пометка</value>
-      </title>
-      <id>46</id>
-      <valueType>
-        <types>Number</types>
-        <numberQualifiers>
-          <precision>1</precision>
-          <nonNegative>true</nonNegative>
-        </numberQualifiers>
-      </valueType>
-      <view>
-        <common>true</common>
-      </view>
-      <edit>
-        <common>true</common>
-      </edit>
-    </columns>
-    <columns>
-      <name>Картинка</name>
-      <title>
-        <key>ru</key>
-        <value>Картинка</value>
-      </title>
-      <id>47</id>
-      <valueType>
-        <types>Picture</types>
-      </valueType>
-      <view>
-        <common>true</common>
-      </view>
-      <edit>
-        <common>true</common>
-      </edit>
-    </columns>
-    <columns>
-      <name>ИмяЭлементаСтруктурыКонфигурации</name>
-      <title>
-        <key>ru</key>
-        <value>Имя элемента структуры конфигурации</value>
-      </title>
-      <id>48</id>
-      <valueType>
-        <types>String</types>
-        <stringQualifiers/>
-      </valueType>
-      <view>
-        <common>true</common>
-      </view>
-      <edit>
-        <common>true</common>
-      </edit>
-    </columns>
-    <columns>
-      <name>СлужебноеПоле</name>
-      <title>
-        <key>ru</key>
-        <value>Служебное поле</value>
-      </title>
-      <id>51</id>
-      <valueType>
-        <types>Boolean</types>
-      </valueType>
-      <view>
-        <common>true</common>
-      </view>
-      <edit>
-        <common>true</common>
-      </edit>
-    </columns>
-  </attributes>
-  <attributes>
     <name>ВключатьОбъектыИзПодчиненныхПодсистем</name>
     <title>
       <key>ru</key>
@@ -2477,6 +2327,20 @@
   <attributes>
     <name>АдресКэшаНавигатора</name>
     <id>65</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>АдресДереваОтбораПоПодсистемам</name>
+    <id>67</id>
     <valueType>
       <types>String</types>
       <stringQualifiers/>
