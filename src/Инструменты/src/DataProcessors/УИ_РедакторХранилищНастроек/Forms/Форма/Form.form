@@ -123,7 +123,7 @@
             </dataPath>
             <titleLocation>None</titleLocation>
             <items xsi:type="form:FormField">
-              <name>ТаблицаПользователейТаблицаПользователей</name>
+              <name>ТаблицаПользователейПользователь</name>
               <id>376</id>
               <visible>true</visible>
               <enabled>true</enabled>
@@ -134,7 +134,7 @@
                 <segments>ПользователиИБ.ИмяПользователя</segments>
               </dataPath>
               <extendedTooltip>
-                <name>ТаблицаПользователейТаблицаПользователейРасширеннаяПодсказка</name>
+                <name>ТаблицаПользователейПользовательРасширеннаяПодсказка</name>
                 <id>378</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
@@ -144,7 +144,7 @@
                 </extInfo>
               </extendedTooltip>
               <contextMenu>
-                <name>ТаблицаПользователейТаблицаПользователейКонтекстноеМеню</name>
+                <name>ТаблицаПользователейПользовательКонтекстноеМеню</name>
                 <id>377</id>
                 <autoFill>true</autoFill>
               </contextMenu>
@@ -858,7 +858,7 @@
           </dataPath>
           <titleLocation>None</titleLocation>
           <items xsi:type="form:FormField">
-            <name>ТаблицаОбщихНастроекТаблицаОбщихНастроек</name>
+            <name>ХранилищеОбщихНастроекТаблицаПользователь</name>
             <id>34</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -869,7 +869,7 @@
               <segments>ХранилищеОбщихНастроекТаблица.Пользователь</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаОбщихНастроекТаблицаОбщихНастроекРасширеннаяПодсказка</name>
+              <name>ХранилищеОбщихНастроекТаблицаПользовательРасширеннаяПодсказка</name>
               <id>36</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -879,7 +879,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаОбщихНастроекТаблицаОбщихНастроекКонтекстноеМеню</name>
+              <name>ХранилищеОбщихНастроекТаблицаПользовательКонтекстноеМеню</name>
               <id>35</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -898,7 +898,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаОбщихНастроекТаблицаОбщихНастроек1</name>
+            <name>ХранилищеОбщихНастроекТаблицаКлючОбъекта</name>
             <id>37</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -909,7 +909,7 @@
               <segments>ХранилищеОбщихНастроекТаблица.КлючОбъекта</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаОбщихНастроекТаблицаОбщихНастроек1РасширеннаяПодсказка</name>
+              <name>ХранилищеОбщихНастроекТаблицаКлючОбъектаРасширеннаяПодсказка</name>
               <id>39</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -919,7 +919,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаОбщихНастроекТаблицаОбщихНастроек1КонтекстноеМеню</name>
+              <name>ХранилищеОбщихНастроекТаблицаКлючОбъектаКонтекстноеМеню</name>
               <id>38</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -938,7 +938,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаОбщихНастроекТаблицаОбщихНастроек2</name>
+            <name>ХранилищеОбщихНастроекТаблицаКлючНастроек</name>
             <id>40</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -949,7 +949,7 @@
               <segments>ХранилищеОбщихНастроекТаблица.КлючНастроек</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаОбщихНастроекТаблицаОбщихНастроек2РасширеннаяПодсказка</name>
+              <name>ХранилищеОбщихНастроекТаблицаКлючНастроекРасширеннаяПодсказка</name>
               <id>42</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -959,7 +959,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаОбщихНастроекТаблицаОбщихНастроек2КонтекстноеМеню</name>
+              <name>ХранилищеОбщихНастроекТаблицаКлючНастроекКонтекстноеМеню</name>
               <id>41</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -978,7 +978,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаОбщихНастроекТаблицаОбщихНастроек3</name>
+            <name>ХранилищеОбщихНастроекТаблицаПредставление</name>
             <id>43</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -989,7 +989,7 @@
               <segments>ХранилищеОбщихНастроекТаблица.Представление</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаОбщихНастроекТаблицаОбщихНастроек3РасширеннаяПодсказка</name>
+              <name>ХранилищеОбщихНастроекТаблицаПредставлениеРасширеннаяПодсказка</name>
               <id>45</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -999,7 +999,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаОбщихНастроекТаблицаОбщихНастроек3КонтекстноеМеню</name>
+              <name>ХранилищеОбщихНастроекТаблицаПредставлениеКонтекстноеМеню</name>
               <id>44</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -1018,7 +1018,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаОбщихНастроекТаблицаОбщихНастроек4</name>
+            <name>ХранилищеОбщихНастроекТаблицаТипЗначения</name>
             <id>46</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -1029,7 +1029,7 @@
               <segments>ХранилищеОбщихНастроекТаблица.ТипЗначения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаОбщихНастроекТаблицаОбщихНастроек4РасширеннаяПодсказка</name>
+              <name>ХранилищеОбщихНастроекТаблицаТипЗначенияРасширеннаяПодсказка</name>
               <id>48</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -1039,7 +1039,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаОбщихНастроекТаблицаОбщихНастроек4КонтекстноеМеню</name>
+              <name>ХранилищеОбщихНастроекТаблицаТипЗначенияКонтекстноеМеню</name>
               <id>47</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -1058,7 +1058,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаОбщихНастроекТаблицаОбщихНастроек5</name>
+            <name>ХранилищеОбщихНастроекТаблицаДатаИзменения</name>
             <id>49</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -1069,7 +1069,7 @@
               <segments>ХранилищеОбщихНастроекТаблица.ДатаИзменения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаОбщихНастроекТаблицаОбщихНастроек5РасширеннаяПодсказка</name>
+              <name>ХранилищеОбщихНастроекТаблицаДатаИзмененияРасширеннаяПодсказка</name>
               <id>51</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -1079,7 +1079,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаОбщихНастроекТаблицаОбщихНастроек5КонтекстноеМеню</name>
+              <name>ХранилищеОбщихНастроекТаблицаДатаИзмененияКонтекстноеМеню</name>
               <id>50</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -1098,7 +1098,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаОбщихНастроекТаблицаОбщихНастроек6</name>
+            <name>ХранилищеОбщихНастроекТаблицаОшибкаЧтения</name>
             <id>52</id>
             <enabled>true</enabled>
             <userVisible>
@@ -1108,7 +1108,7 @@
               <segments>ХранилищеОбщихНастроекТаблица.ОшибкаЧтения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаОбщихНастроекТаблицаОбщихНастроек6РасширеннаяПодсказка</name>
+              <name>ХранилищеОбщихНастроекТаблицаОшибкаЧтенияРасширеннаяПодсказка</name>
               <id>54</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -1118,7 +1118,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаОбщихНастроекТаблицаОбщихНастроек6КонтекстноеМеню</name>
+              <name>ХранилищеОбщихНастроекТаблицаОшибкаЧтенияКонтекстноеМеню</name>
               <id>53</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -1212,7 +1212,7 @@
           </autoCommandBar>
           <handlers>
             <event>Selection</event>
-            <name>ТаблицаОбщихНастроекВыбор</name>
+            <name>ХранилищеОбщихНастроекТаблицаВыбор</name>
           </handlers>
           <searchStringAddition>
             <name>ХранилищеОбщихНастроекТаблицаСтрокаПоиска</name>
@@ -1365,7 +1365,7 @@
           </dataPath>
           <titleLocation>None</titleLocation>
           <items xsi:type="form:FormField">
-            <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроек</name>
+            <name>ХранилищеСистемныхНастроекТаблицаПользователь</name>
             <id>68</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -1376,7 +1376,7 @@
               <segments>ХранилищеСистемныхНастроекТаблица.Пользователь</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроекРасширеннаяПодсказка</name>
+              <name>ХранилищеСистемныхНастроекТаблицаПользовательРасширеннаяПодсказка</name>
               <id>70</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -1386,7 +1386,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроекКонтекстноеМеню</name>
+              <name>ХранилищеСистемныхНастроекТаблицаПользовательКонтекстноеМеню</name>
               <id>69</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -1405,7 +1405,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроек1</name>
+            <name>ХранилищеСистемныхНастроекТаблицаКлючОбъекта</name>
             <id>71</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -1416,7 +1416,7 @@
               <segments>ХранилищеСистемныхНастроекТаблица.КлючОбъекта</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроек1РасширеннаяПодсказка</name>
+              <name>ХранилищеСистемныхНастроекТаблицаКлючОбъектаРасширеннаяПодсказка</name>
               <id>73</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -1426,7 +1426,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроек1КонтекстноеМеню</name>
+              <name>ХранилищеСистемныхНастроекТаблицаКлючОбъектаКонтекстноеМеню</name>
               <id>72</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -1445,7 +1445,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроек2</name>
+            <name>ХранилищеСистемныхНастроекТаблицаКлючНастроек</name>
             <id>74</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -1456,7 +1456,7 @@
               <segments>ХранилищеСистемныхНастроекТаблица.КлючНастроек</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроек2РасширеннаяПодсказка</name>
+              <name>ХранилищеСистемныхНастроекТаблицаКлючНастроекРасширеннаяПодсказка</name>
               <id>76</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -1466,7 +1466,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроек2КонтекстноеМеню</name>
+              <name>ХранилищеСистемныхНастроекТаблицаКлючНастроекКонтекстноеМеню</name>
               <id>75</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -1485,7 +1485,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроек3</name>
+            <name>ХранилищеСистемныхНастроекТаблицаПредставление</name>
             <id>77</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -1496,7 +1496,7 @@
               <segments>ХранилищеСистемныхНастроекТаблица.Представление</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроек3РасширеннаяПодсказка</name>
+              <name>ХранилищеСистемныхНастроекТаблицаПредставлениеРасширеннаяПодсказка</name>
               <id>79</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -1506,7 +1506,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроек3КонтекстноеМеню</name>
+              <name>ХранилищеСистемныхНастроекТаблицаПредставлениеКонтекстноеМеню</name>
               <id>78</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -1525,7 +1525,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроек4</name>
+            <name>ХранилищеСистемныхНастроекТаблицаТипЗначения</name>
             <id>80</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -1536,7 +1536,7 @@
               <segments>ХранилищеСистемныхНастроекТаблица.ТипЗначения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроек4РасширеннаяПодсказка</name>
+              <name>ХранилищеСистемныхНастроекТаблицаТипЗначенияРасширеннаяПодсказка</name>
               <id>82</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -1546,7 +1546,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроек4КонтекстноеМеню</name>
+              <name>ХранилищеСистемныхНастроекТаблицаТипЗначенияКонтекстноеМеню</name>
               <id>81</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -1565,7 +1565,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроек5</name>
+            <name>ХранилищеСистемныхНастроекТаблицаДатаИзменения</name>
             <id>83</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -1576,7 +1576,7 @@
               <segments>ХранилищеСистемныхНастроекТаблица.ДатаИзменения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроек5РасширеннаяПодсказка</name>
+              <name>ХранилищеСистемныхНастроекТаблицаДатаИзмененияРасширеннаяПодсказка</name>
               <id>85</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -1586,7 +1586,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроек5КонтекстноеМеню</name>
+              <name>ХранилищеСистемныхНастроекТаблицаДатаИзмененияКонтекстноеМеню</name>
               <id>84</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -1605,7 +1605,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроек6</name>
+            <name>ХранилищеСистемныхНастроекТаблицаОшибкаЧтения</name>
             <id>86</id>
             <enabled>true</enabled>
             <userVisible>
@@ -1615,7 +1615,7 @@
               <segments>ХранилищеСистемныхНастроекТаблица.ОшибкаЧтения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроек6РасширеннаяПодсказка</name>
+              <name>ХранилищеСистемныхНастроекТаблицаОшибкаЧтенияРасширеннаяПодсказка</name>
               <id>88</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -1625,7 +1625,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаСистемныхНастроекТаблицаСистемныхНастроек6КонтекстноеМеню</name>
+              <name>ХранилищеСистемныхНастроекТаблицаОшибкаЧтенияКонтекстноеМеню</name>
               <id>87</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -1719,7 +1719,7 @@
           </autoCommandBar>
           <handlers>
             <event>Selection</event>
-            <name>ТаблицаСистемныхНастроекВыбор</name>
+            <name>ХранилищеСистемныхНастроекТаблицаВыбор</name>
           </handlers>
           <searchStringAddition>
             <name>ХранилищеСистемныхНастроекТаблицаСтрокаПоиска</name>
@@ -1872,7 +1872,7 @@
           </dataPath>
           <titleLocation>None</titleLocation>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетов</name>
+            <name>ХранилищеПользовательскихНастроекОтчетовТаблицаПользователь</name>
             <id>102</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -1883,7 +1883,7 @@
               <segments>ХранилищеПользовательскихНастроекОтчетовТаблица.Пользователь</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетовРасширеннаяПодсказка</name>
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаПользовательРасширеннаяПодсказка</name>
               <id>104</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -1893,7 +1893,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетовКонтекстноеМеню</name>
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаПользовательКонтекстноеМеню</name>
               <id>103</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -1912,7 +1912,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетов1</name>
+            <name>ХранилищеПользовательскихНастроекОтчетовТаблицаКлючОбъекта</name>
             <id>105</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -1923,7 +1923,7 @@
               <segments>ХранилищеПользовательскихНастроекОтчетовТаблица.КлючОбъекта</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетов1РасширеннаяПодсказка</name>
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаКлючОбъектаРасширеннаяПодсказка</name>
               <id>107</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -1933,7 +1933,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетов1КонтекстноеМеню</name>
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаКлючОбъектаКонтекстноеМеню</name>
               <id>106</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -1952,7 +1952,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетов2</name>
+            <name>ХранилищеПользовательскихНастроекОтчетовТаблицаКлючНастроек</name>
             <id>108</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -1963,7 +1963,7 @@
               <segments>ХранилищеПользовательскихНастроекОтчетовТаблица.КлючНастроек</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетов2РасширеннаяПодсказка</name>
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаКлючНастроекРасширеннаяПодсказка</name>
               <id>110</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -1973,7 +1973,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетов2КонтекстноеМеню</name>
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаКлючНастроекКонтекстноеМеню</name>
               <id>109</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -1992,7 +1992,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетов3</name>
+            <name>ХранилищеПользовательскихНастроекОтчетовТаблицаПредставление</name>
             <id>111</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -2003,7 +2003,7 @@
               <segments>ХранилищеПользовательскихНастроекОтчетовТаблица.Представление</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетов3РасширеннаяПодсказка</name>
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаПредставлениеРасширеннаяПодсказка</name>
               <id>113</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -2013,7 +2013,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетов3КонтекстноеМеню</name>
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаПредставлениеКонтекстноеМеню</name>
               <id>112</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -2032,7 +2032,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетов4</name>
+            <name>ХранилищеПользовательскихНастроекОтчетовТаблицаТипЗначения</name>
             <id>114</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -2043,7 +2043,7 @@
               <segments>ХранилищеПользовательскихНастроекОтчетовТаблица.ТипЗначения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетов4РасширеннаяПодсказка</name>
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаТипЗначенияРасширеннаяПодсказка</name>
               <id>116</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -2053,7 +2053,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетов4КонтекстноеМеню</name>
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаТипЗначенияКонтекстноеМеню</name>
               <id>115</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -2072,7 +2072,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетов5</name>
+            <name>ХранилищеПользовательскихНастроекОтчетовТаблицаДатаИзменения</name>
             <id>117</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -2083,7 +2083,7 @@
               <segments>ХранилищеПользовательскихНастроекОтчетовТаблица.ДатаИзменения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетов5РасширеннаяПодсказка</name>
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаДатаИзмененияРасширеннаяПодсказка</name>
               <id>119</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -2093,7 +2093,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетов5КонтекстноеМеню</name>
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаДатаИзмененияКонтекстноеМеню</name>
               <id>118</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -2112,7 +2112,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетов6</name>
+            <name>ХранилищеПользовательскихНастроекОтчетовТаблицаОшибкаЧтения</name>
             <id>120</id>
             <enabled>true</enabled>
             <userVisible>
@@ -2122,7 +2122,7 @@
               <segments>ХранилищеПользовательскихНастроекОтчетовТаблица.ОшибкаЧтения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетов6РасширеннаяПодсказка</name>
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаОшибкаЧтенияРасширеннаяПодсказка</name>
               <id>122</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -2132,7 +2132,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекОтчетовТаблицаНастроекОтчетов6КонтекстноеМеню</name>
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаОшибкаЧтенияКонтекстноеМеню</name>
               <id>121</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -2226,7 +2226,7 @@
           </autoCommandBar>
           <handlers>
             <event>Selection</event>
-            <name>ТаблицаНастроекОтчетовВыбор</name>
+            <name>ХранилищеПользовательскихНастроекОтчетовТаблицаВыбор</name>
           </handlers>
           <searchStringAddition>
             <name>ХранилищеПользовательскихНастроекОтчетовТаблицаСтрокаПоиска</name>
@@ -2379,7 +2379,7 @@
           </dataPath>
           <titleLocation>None</titleLocation>
           <items xsi:type="form:FormField">
-            <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетов</name>
+            <name>ХранилищеВариантовОтчетовТаблицаПользователь</name>
             <id>136</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -2390,7 +2390,7 @@
               <segments>ХранилищеВариантовОтчетовТаблица.Пользователь</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетовРасширеннаяПодсказка</name>
+              <name>ХранилищеВариантовОтчетовТаблицаПользовательРасширеннаяПодсказка</name>
               <id>138</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -2400,7 +2400,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетовКонтекстноеМеню</name>
+              <name>ХранилищеВариантовОтчетовТаблицаПользовательКонтекстноеМеню</name>
               <id>137</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -2419,7 +2419,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетов1</name>
+            <name>ХранилищеВариантовОтчетовТаблицаКлючОбъекта</name>
             <id>139</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -2430,7 +2430,7 @@
               <segments>ХранилищеВариантовОтчетовТаблица.КлючОбъекта</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетов1РасширеннаяПодсказка</name>
+              <name>ХранилищеВариантовОтчетовТаблицаКлючОбъектаРасширеннаяПодсказка</name>
               <id>141</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -2440,7 +2440,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетов1КонтекстноеМеню</name>
+              <name>ХранилищеВариантовОтчетовТаблицаКлючОбъектаКонтекстноеМеню</name>
               <id>140</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -2459,7 +2459,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетов2</name>
+            <name>ХранилищеВариантовОтчетовТаблицаКлючНастроек</name>
             <id>142</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -2470,7 +2470,7 @@
               <segments>ХранилищеВариантовОтчетовТаблица.КлючНастроек</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетов2РасширеннаяПодсказка</name>
+              <name>ХранилищеВариантовОтчетовТаблицаКлючНастроекРасширеннаяПодсказка</name>
               <id>144</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -2480,7 +2480,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетов2КонтекстноеМеню</name>
+              <name>ХранилищеВариантовОтчетовТаблицаКлючНастроекКонтекстноеМеню</name>
               <id>143</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -2499,7 +2499,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетов3</name>
+            <name>ХранилищеВариантовОтчетовТаблицаПредставление</name>
             <id>145</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -2510,7 +2510,7 @@
               <segments>ХранилищеВариантовОтчетовТаблица.Представление</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетов3РасширеннаяПодсказка</name>
+              <name>ХранилищеВариантовОтчетовТаблицаПредставлениеРасширеннаяПодсказка</name>
               <id>147</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -2520,7 +2520,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетов3КонтекстноеМеню</name>
+              <name>ХранилищеВариантовОтчетовТаблицаПредставлениеКонтекстноеМеню</name>
               <id>146</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -2539,7 +2539,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетов4</name>
+            <name>ХранилищеВариантовОтчетовТаблицаТипЗначения</name>
             <id>148</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -2550,7 +2550,7 @@
               <segments>ХранилищеВариантовОтчетовТаблица.ТипЗначения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетов4РасширеннаяПодсказка</name>
+              <name>ХранилищеВариантовОтчетовТаблицаТипЗначенияРасширеннаяПодсказка</name>
               <id>150</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -2560,7 +2560,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетов4КонтекстноеМеню</name>
+              <name>ХранилищеВариантовОтчетовТаблицаТипЗначенияКонтекстноеМеню</name>
               <id>149</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -2579,7 +2579,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетов5</name>
+            <name>ХранилищеВариантовОтчетовТаблицаДатаИзменения</name>
             <id>151</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -2590,7 +2590,7 @@
               <segments>ХранилищеВариантовОтчетовТаблица.ДатаИзменения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетов5РасширеннаяПодсказка</name>
+              <name>ХранилищеВариантовОтчетовТаблицаДатаИзмененияРасширеннаяПодсказка</name>
               <id>153</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -2600,7 +2600,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетов5КонтекстноеМеню</name>
+              <name>ХранилищеВариантовОтчетовТаблицаДатаИзмененияКонтекстноеМеню</name>
               <id>152</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -2619,7 +2619,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетов6</name>
+            <name>ХранилищеВариантовОтчетовТаблицаОшибкаЧтения</name>
             <id>154</id>
             <enabled>true</enabled>
             <userVisible>
@@ -2629,7 +2629,7 @@
               <segments>ХранилищеВариантовОтчетовТаблица.ОшибкаЧтения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетов6РасширеннаяПодсказка</name>
+              <name>ХранилищеВариантовОтчетовТаблицаОшибкаЧтенияРасширеннаяПодсказка</name>
               <id>156</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -2639,7 +2639,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаВариантовОтчетовТаблицаВариантовОтчетов6КонтекстноеМеню</name>
+              <name>ХранилищеВариантовОтчетовТаблицаОшибкаЧтенияКонтекстноеМеню</name>
               <id>155</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -2733,7 +2733,7 @@
           </autoCommandBar>
           <handlers>
             <event>Selection</event>
-            <name>ТаблицаВариантовОтчетовВыбор</name>
+            <name>ХранилищеВариантовОтчетовТаблицаВыбор</name>
           </handlers>
           <searchStringAddition>
             <name>ХранилищеВариантовОтчетовТаблицаСтрокаПоиска</name>
@@ -2886,7 +2886,7 @@
           </dataPath>
           <titleLocation>None</titleLocation>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФорм</name>
+            <name>ХранилищеНастроекДанныхФормТаблицаПользователь</name>
             <id>170</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -2897,7 +2897,7 @@
               <segments>ХранилищеНастроекДанныхФормТаблица.Пользователь</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФормРасширеннаяПодсказка</name>
+              <name>ХранилищеНастроекДанныхФормТаблицаПользовательРасширеннаяПодсказка</name>
               <id>172</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -2907,7 +2907,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФормКонтекстноеМеню</name>
+              <name>ХранилищеНастроекДанныхФормТаблицаПользовательКонтекстноеМеню</name>
               <id>171</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -2926,7 +2926,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФорм1</name>
+            <name>ХранилищеНастроекДанныхФормТаблицаКлючОбъекта</name>
             <id>173</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -2937,7 +2937,7 @@
               <segments>ХранилищеНастроекДанныхФормТаблица.КлючОбъекта</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФорм1РасширеннаяПодсказка</name>
+              <name>ХранилищеНастроекДанныхФормТаблицаКлючОбъектаРасширеннаяПодсказка</name>
               <id>175</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -2947,7 +2947,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФорм1КонтекстноеМеню</name>
+              <name>ХранилищеНастроекДанныхФормТаблицаКлючОбъектаКонтекстноеМеню</name>
               <id>174</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -2966,7 +2966,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФорм2</name>
+            <name>ХранилищеНастроекДанныхФормТаблицаКлючНастроек</name>
             <id>176</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -2977,7 +2977,7 @@
               <segments>ХранилищеНастроекДанныхФормТаблица.КлючНастроек</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФорм2РасширеннаяПодсказка</name>
+              <name>ХранилищеНастроекДанныхФормТаблицаКлючНастроекРасширеннаяПодсказка</name>
               <id>178</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -2987,7 +2987,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФорм2КонтекстноеМеню</name>
+              <name>ХранилищеНастроекДанныхФормТаблицаКлючНастроекКонтекстноеМеню</name>
               <id>177</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -3006,7 +3006,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФорм3</name>
+            <name>ХранилищеНастроекДанныхФормТаблицаПредставление</name>
             <id>179</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -3017,7 +3017,7 @@
               <segments>ХранилищеНастроекДанныхФормТаблица.Представление</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФорм3РасширеннаяПодсказка</name>
+              <name>ХранилищеНастроекДанныхФормТаблицаПредставлениеРасширеннаяПодсказка</name>
               <id>181</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -3027,7 +3027,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФорм3КонтекстноеМеню</name>
+              <name>ХранилищеНастроекДанныхФормТаблицаПредставлениеКонтекстноеМеню</name>
               <id>180</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -3046,7 +3046,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФорм4</name>
+            <name>ХранилищеНастроекДанныхФормТаблицаТипЗначения</name>
             <id>182</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -3057,7 +3057,7 @@
               <segments>ХранилищеНастроекДанныхФормТаблица.ТипЗначения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФорм4РасширеннаяПодсказка</name>
+              <name>ХранилищеНастроекДанныхФормТаблицаТипЗначенияРасширеннаяПодсказка</name>
               <id>184</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -3067,7 +3067,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФорм4КонтекстноеМеню</name>
+              <name>ХранилищеНастроекДанныхФормТаблицаТипЗначенияКонтекстноеМеню</name>
               <id>183</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -3086,7 +3086,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФорм5</name>
+            <name>ХранилищеНастроекДанныхФормТаблицаДатаИзменения</name>
             <id>185</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -3097,7 +3097,7 @@
               <segments>ХранилищеНастроекДанныхФормТаблица.ДатаИзменения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФорм5РасширеннаяПодсказка</name>
+              <name>ХранилищеНастроекДанныхФормТаблицаДатаИзмененияРасширеннаяПодсказка</name>
               <id>187</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -3107,7 +3107,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФорм5КонтекстноеМеню</name>
+              <name>ХранилищеНастроекДанныхФормТаблицаДатаИзмененияКонтекстноеМеню</name>
               <id>186</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -3126,7 +3126,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФорм6</name>
+            <name>ХранилищеНастроекДанныхФормТаблицаОшибкаЧтения</name>
             <id>188</id>
             <enabled>true</enabled>
             <userVisible>
@@ -3136,7 +3136,7 @@
               <segments>ХранилищеНастроекДанныхФормТаблица.ОшибкаЧтения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФорм6РасширеннаяПодсказка</name>
+              <name>ХранилищеНастроекДанныхФормТаблицаОшибкаЧтенияРасширеннаяПодсказка</name>
               <id>190</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -3146,7 +3146,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекДанныхФормТаблицаНастроекДанныхФорм6КонтекстноеМеню</name>
+              <name>ХранилищеНастроекДанныхФормТаблицаОшибкаЧтенияКонтекстноеМеню</name>
               <id>189</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -3240,7 +3240,7 @@
           </autoCommandBar>
           <handlers>
             <event>Selection</event>
-            <name>ТаблицаНастроекДанныхФормВыбор</name>
+            <name>ХранилищеНастроекДанныхФормТаблицаВыбор</name>
           </handlers>
           <searchStringAddition>
             <name>ХранилищеНастроекДанныхФормТаблицаСтрокаПоиска</name>
@@ -3393,7 +3393,7 @@
           </dataPath>
           <titleLocation>None</titleLocation>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписков</name>
+            <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаПользователь</name>
             <id>204</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -3404,7 +3404,7 @@
               <segments>ХранилищеПользовательскихНастроекДинамическихСписковТаблица.Пользователь</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписковРасширеннаяПодсказка</name>
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаПользовательРасширеннаяПодсказка</name>
               <id>206</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -3414,7 +3414,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписковКонтекстноеМеню</name>
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаПользовательКонтекстноеМеню</name>
               <id>205</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -3433,7 +3433,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписков1</name>
+            <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаКлючОбъекта</name>
             <id>207</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -3444,7 +3444,7 @@
               <segments>ХранилищеПользовательскихНастроекДинамическихСписковТаблица.КлючОбъекта</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписков1РасширеннаяПодсказка</name>
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаКлючОбъектаРасширеннаяПодсказка</name>
               <id>209</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -3454,7 +3454,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписков1КонтекстноеМеню</name>
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаКлючОбъектаКонтекстноеМеню</name>
               <id>208</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -3473,7 +3473,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписков2</name>
+            <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаКлючНастроек</name>
             <id>210</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -3484,7 +3484,7 @@
               <segments>ХранилищеПользовательскихНастроекДинамическихСписковТаблица.КлючНастроек</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписков2РасширеннаяПодсказка</name>
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаКлючНастроекРасширеннаяПодсказка</name>
               <id>212</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -3494,7 +3494,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписков2КонтекстноеМеню</name>
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаКлючНастроекКонтекстноеМеню</name>
               <id>211</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -3513,7 +3513,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписков3</name>
+            <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаПредставление</name>
             <id>213</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -3524,7 +3524,7 @@
               <segments>ХранилищеПользовательскихНастроекДинамическихСписковТаблица.Представление</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписков3РасширеннаяПодсказка</name>
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаПредставлениеРасширеннаяПодсказка</name>
               <id>215</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -3534,7 +3534,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписков3КонтекстноеМеню</name>
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаПредставлениеКонтекстноеМеню</name>
               <id>214</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -3553,7 +3553,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписков4</name>
+            <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаТипЗначения</name>
             <id>216</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -3564,7 +3564,7 @@
               <segments>ХранилищеПользовательскихНастроекДинамическихСписковТаблица.ТипЗначения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписков4РасширеннаяПодсказка</name>
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаТипЗначенияРасширеннаяПодсказка</name>
               <id>218</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -3574,7 +3574,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписков4КонтекстноеМеню</name>
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаТипЗначенияКонтекстноеМеню</name>
               <id>217</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -3593,7 +3593,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписков5</name>
+            <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаДатаИзменения</name>
             <id>219</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -3604,7 +3604,7 @@
               <segments>ХранилищеПользовательскихНастроекДинамическихСписковТаблица.ДатаИзменения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписков5РасширеннаяПодсказка</name>
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаДатаИзмененияРасширеннаяПодсказка</name>
               <id>221</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -3614,7 +3614,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписков5КонтекстноеМеню</name>
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаДатаИзмененияКонтекстноеМеню</name>
               <id>220</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -3633,7 +3633,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписков6</name>
+            <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаОшибкаЧтения</name>
             <id>222</id>
             <enabled>true</enabled>
             <userVisible>
@@ -3643,7 +3643,7 @@
               <segments>ХранилищеПользовательскихНастроекДинамическихСписковТаблица.ОшибкаЧтения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписков6РасширеннаяПодсказка</name>
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаОшибкаЧтенияРасширеннаяПодсказка</name>
               <id>224</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -3653,7 +3653,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаНастроекДинамическихСписковТаблицаНастроекДинамическихСписков6КонтекстноеМеню</name>
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаОшибкаЧтенияКонтекстноеМеню</name>
               <id>223</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -3747,7 +3747,7 @@
           </autoCommandBar>
           <handlers>
             <event>Selection</event>
-            <name>ТаблицаНастроекДинамическихСписковВыбор</name>
+            <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаВыбор</name>
           </handlers>
           <searchStringAddition>
             <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаСтрокаПоиска</name>
@@ -3900,7 +3900,7 @@
           </dataPath>
           <titleLocation>None</titleLocation>
           <items xsi:type="form:FormField">
-            <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанных</name>
+            <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаПользователь</name>
             <id>238</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -3911,7 +3911,7 @@
               <segments>ХранилищеВнешнихДанныхНавигационныхСсылокТаблица.Пользователь</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанныхРасширеннаяПодсказка</name>
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаПользовательРасширеннаяПодсказка</name>
               <id>240</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -3921,7 +3921,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанныхКонтекстноеМеню</name>
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаПользовательКонтекстноеМеню</name>
               <id>239</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -3940,7 +3940,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанных1</name>
+            <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаКлючОбъекта</name>
             <id>241</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -3951,7 +3951,7 @@
               <segments>ХранилищеВнешнихДанныхНавигационныхСсылокТаблица.КлючОбъекта</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанных1РасширеннаяПодсказка</name>
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаКлючОбъектаРасширеннаяПодсказка</name>
               <id>243</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -3961,7 +3961,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанных1КонтекстноеМеню</name>
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаКлючОбъектаКонтекстноеМеню</name>
               <id>242</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -3980,7 +3980,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанных2</name>
+            <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаКлючНастроек</name>
             <id>244</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -3991,7 +3991,7 @@
               <segments>ХранилищеВнешнихДанныхНавигационныхСсылокТаблица.КлючНастроек</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанных2РасширеннаяПодсказка</name>
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаКлючНастроекРасширеннаяПодсказка</name>
               <id>246</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -4001,7 +4001,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанных2КонтекстноеМеню</name>
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаКлючНастроекКонтекстноеМеню</name>
               <id>245</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -4020,7 +4020,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанных3</name>
+            <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаПредставление</name>
             <id>247</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -4031,7 +4031,7 @@
               <segments>ХранилищеВнешнихДанныхНавигационныхСсылокТаблица.Представление</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанных3РасширеннаяПодсказка</name>
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаПредставлениеРасширеннаяПодсказка</name>
               <id>249</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -4041,7 +4041,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанных3КонтекстноеМеню</name>
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаПредставлениеКонтекстноеМеню</name>
               <id>248</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -4060,7 +4060,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанных4</name>
+            <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаТипЗначения</name>
             <id>250</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -4071,7 +4071,7 @@
               <segments>ХранилищеВнешнихДанныхНавигационныхСсылокТаблица.ТипЗначения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанных4РасширеннаяПодсказка</name>
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаТипЗначенияРасширеннаяПодсказка</name>
               <id>252</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -4081,7 +4081,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанных4КонтекстноеМеню</name>
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаТипЗначенияКонтекстноеМеню</name>
               <id>251</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -4100,7 +4100,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанных5</name>
+            <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаДатаИзменения</name>
             <id>253</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -4111,7 +4111,7 @@
               <segments>ХранилищеВнешнихДанныхНавигационныхСсылокТаблица.ДатаИзменения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанных5РасширеннаяПодсказка</name>
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаДатаИзмененияРасширеннаяПодсказка</name>
               <id>255</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -4121,7 +4121,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанных5КонтекстноеМеню</name>
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаДатаИзмененияКонтекстноеМеню</name>
               <id>254</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -4140,7 +4140,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
-            <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанных6</name>
+            <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаОшибкаЧтения</name>
             <id>256</id>
             <enabled>true</enabled>
             <userVisible>
@@ -4150,7 +4150,7 @@
               <segments>ХранилищеВнешнихДанныхНавигационныхСсылокТаблица.ОшибкаЧтения</segments>
             </dataPath>
             <extendedTooltip>
-              <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанных6РасширеннаяПодсказка</name>
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаОшибкаЧтенияРасширеннаяПодсказка</name>
               <id>258</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -4160,7 +4160,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ТаблицаВнешнихДанныхТаблицаВнешнихДанных6КонтекстноеМеню</name>
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаОшибкаЧтенияКонтекстноеМеню</name>
               <id>257</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -4254,7 +4254,7 @@
           </autoCommandBar>
           <handlers>
             <event>Selection</event>
-            <name>ТаблицаВнешнихДанныхВыбор</name>
+            <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаВыбор</name>
           </handlers>
           <searchStringAddition>
             <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаСтрокаПоиска</name>
