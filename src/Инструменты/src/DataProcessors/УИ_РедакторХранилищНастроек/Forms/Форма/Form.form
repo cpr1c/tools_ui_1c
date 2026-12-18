@@ -2,7 +2,7 @@
 <form:Form xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:form="http://g5.1c.ru/v8/dt/form">
   <items xsi:type="form:FormGroup">
     <name>ГруппаПанели</name>
-    <id>1</id>
+    <id>441</id>
     <items xsi:type="form:FormGroup">
       <name>ГруппаФильтры</name>
       <id>3</id>
@@ -720,7 +720,6 @@
       <type>UsualGroup</type>
       <extInfo xsi:type="form:UsualGroupExtInfo">
         <group>Vertical</group>
-        <representation>WeakSeparation</representation>
         <showLeftMargin>true</showLeftMargin>
         <united>true</united>
         <showTitle>true</showTitle>
@@ -773,6 +772,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -813,6 +813,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -853,6 +854,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -893,6 +895,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -933,6 +936,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -973,6 +977,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -1012,6 +1017,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>CheckBoxField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -1022,16 +1028,16 @@
             <name>ХранилищеОбщихНастроекТаблицаКоманднаяПанель</name>
             <id>22</id>
             <items xsi:type="form:Button">
-              <name>ТаблицаОбщихНастроекКнопкаОбновить</name>
-              <id>317</id>
+              <name>ХранилищеОбщихНастроекТаблицаОбновить</name>
+              <id>389</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаОбщихНастроекОбновитьРасширеннаяПодсказка</name>
-                <id>318</id>
+                <name>ХранилищеОбщихНастроекТаблицаОбновитьРасширеннаяПодсказка</name>
+                <id>390</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -1047,16 +1053,16 @@
               <representationInContextMenu>Auto</representationInContextMenu>
             </items>
             <items xsi:type="form:Button">
-              <name>ТаблицаОбщихНастроекКнопкаУдалитьНастройку</name>
-              <id>319</id>
+              <name>ХранилищеОбщихНастроекТаблицаУдалитьНастройку</name>
+              <id>391</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаОбщихНастроекУдалитьНастройкуРасширеннаяПодсказка</name>
-                <id>320</id>
+                <name>ХранилищеОбщихНастроекТаблицаУдалитьНастройкуРасширеннаяПодсказка</name>
+                <id>392</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -1072,16 +1078,16 @@
               <representationInContextMenu>Auto</representationInContextMenu>
             </items>
             <items xsi:type="form:Button">
-              <name>ТаблицаОбщихНастроекКнопкаПоказатьЗначение</name>
-              <id>321</id>
+              <name>ХранилищеОбщихНастроекТаблицаСортироватьСписокПоВозрастанию</name>
+              <id>385</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаОбщихНастроекПоказатьЗначениеНастройкиРасширеннаяПодсказка</name>
-                <id>322</id>
+                <name>ХранилищеОбщихНастроекТаблицаСортироватьСписокПоВозрастаниюРасширеннаяПодсказка</name>
+                <id>386</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -1089,8 +1095,35 @@
                   <horizontalAlign>Left</horizontalAlign>
                 </extInfo>
               </extendedTooltip>
-              <commandName>Form.Command.ПоказатьЗначениеНастройки</commandName>
+              <commandName>Form.Item.ХранилищеОбщихНастроекТаблица.StandardCommand.SortListAsc</commandName>
               <representation>Auto</representation>
+              <onlyInAllActions>false</onlyInAllActions>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <placementArea>UserCmds</placementArea>
+              <representationInContextMenu>Auto</representationInContextMenu>
+            </items>
+            <items xsi:type="form:Button">
+              <name>ХранилищеОбщихНастроекТаблицаСортироватьСписокПоУбыванию</name>
+              <id>387</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ХранилищеОбщихНастроекТаблицаСортироватьСписокПоУбываниюРасширеннаяПодсказка</name>
+                <id>388</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <commandName>Form.Item.ХранилищеОбщихНастроекТаблица.StandardCommand.SortListDesc</commandName>
+              <representation>Auto</representation>
+              <onlyInAllActions>false</onlyInAllActions>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
               <placementArea>UserCmds</placementArea>
@@ -1189,7 +1222,6 @@
             <id>23</id>
             <autoFill>true</autoFill>
           </contextMenu>
-          <readOnly>true</readOnly>
           <changeRowOrder>true</changeRowOrder>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -1279,6 +1311,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -1319,6 +1352,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -1359,6 +1393,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -1399,6 +1434,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -1439,6 +1475,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -1479,6 +1516,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -1518,6 +1556,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>CheckBoxField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -1528,16 +1567,16 @@
             <name>ХранилищеСистемныхНастроекТаблицаКоманднаяПанель</name>
             <id>56</id>
             <items xsi:type="form:Button">
-              <name>ТаблицаСистемныхНастроекКнопкаОбновить</name>
-              <id>323</id>
+              <name>ХранилищеСистемныхНастроекТаблицаОбновить</name>
+              <id>393</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаСистемныхНастроекОбновитьРасширеннаяПодсказка</name>
-                <id>324</id>
+                <name>ХранилищеСистемныхНастроекТаблицаОбновитьРасширеннаяПодсказка</name>
+                <id>394</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -1553,16 +1592,16 @@
               <representationInContextMenu>Auto</representationInContextMenu>
             </items>
             <items xsi:type="form:Button">
-              <name>ТаблицаСистемныхНастроекКнопкаУдалитьНастройку</name>
-              <id>325</id>
+              <name>ХранилищеСистемныхНастроекТаблицаУдалитьНастройку</name>
+              <id>395</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаСистемныхНастроекУдалитьНастройкуРасширеннаяПодсказка</name>
-                <id>326</id>
+                <name>ХранилищеСистемныхНастроекТаблицаУдалитьНастройкуРасширеннаяПодсказка</name>
+                <id>396</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -1578,16 +1617,16 @@
               <representationInContextMenu>Auto</representationInContextMenu>
             </items>
             <items xsi:type="form:Button">
-              <name>ТаблицаСистемныхНастроекКнопкаПоказатьЗначение</name>
-              <id>327</id>
+              <name>ХранилищеСистемныхНастроекТаблицаСортироватьСписокПоВозрастанию</name>
+              <id>397</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаСистемныхНастроекПоказатьЗначениеНастройкиРасширеннаяПодсказка</name>
-                <id>328</id>
+                <name>ХранилищеСистемныхНастроекТаблицаСортироватьСписокПоВозрастаниюРасширеннаяПодсказка</name>
+                <id>398</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -1595,8 +1634,35 @@
                   <horizontalAlign>Left</horizontalAlign>
                 </extInfo>
               </extendedTooltip>
-              <commandName>Form.Command.ПоказатьЗначениеНастройки</commandName>
+              <commandName>Form.Item.ХранилищеСистемныхНастроекТаблица.StandardCommand.SortListAsc</commandName>
               <representation>Auto</representation>
+              <onlyInAllActions>false</onlyInAllActions>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <placementArea>UserCmds</placementArea>
+              <representationInContextMenu>Auto</representationInContextMenu>
+            </items>
+            <items xsi:type="form:Button">
+              <name>ХранилищеСистемныхНастроекТаблицаСортироватьСписокПоУбыванию</name>
+              <id>399</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ХранилищеСистемныхНастроекТаблицаСортироватьСписокПоУбываниюРасширеннаяПодсказка</name>
+                <id>400</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <commandName>Form.Item.ХранилищеСистемныхНастроекТаблица.StandardCommand.SortListDesc</commandName>
+              <representation>Auto</representation>
+              <onlyInAllActions>false</onlyInAllActions>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
               <placementArea>UserCmds</placementArea>
@@ -1695,7 +1761,6 @@
             <id>57</id>
             <autoFill>true</autoFill>
           </contextMenu>
-          <readOnly>true</readOnly>
           <changeRowOrder>true</changeRowOrder>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -1785,6 +1850,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -1825,6 +1891,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -1865,6 +1932,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -1905,6 +1973,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -1945,6 +2014,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -1985,6 +2055,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -2024,6 +2095,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>CheckBoxField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -2034,16 +2106,16 @@
             <name>ХранилищеПользовательскихНастроекОтчетовТаблицаКоманднаяПанель</name>
             <id>90</id>
             <items xsi:type="form:Button">
-              <name>ТаблицаНастроекОтчетовКнопкаОбновить</name>
-              <id>329</id>
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаОбновить</name>
+              <id>405</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаНастроекОтчетовОбновитьРасширеннаяПодсказка</name>
-                <id>330</id>
+                <name>ХранилищеПользовательскихНастроекОтчетовТаблицаОбновитьРасширеннаяПодсказка</name>
+                <id>406</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -2059,16 +2131,16 @@
               <representationInContextMenu>Auto</representationInContextMenu>
             </items>
             <items xsi:type="form:Button">
-              <name>ТаблицаНастроекОтчетовКнопкаУдалитьНастройку</name>
-              <id>331</id>
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаУдалитьНастройку</name>
+              <id>407</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаНастроекОтчетовУдалитьНастройкуРасширеннаяПодсказка</name>
-                <id>332</id>
+                <name>ХранилищеПользовательскихНастроекОтчетовТаблицаУдалитьНастройкуРасширеннаяПодсказка</name>
+                <id>408</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -2084,16 +2156,16 @@
               <representationInContextMenu>Auto</representationInContextMenu>
             </items>
             <items xsi:type="form:Button">
-              <name>ТаблицаНастроекОтчетовКнопкаПоказатьЗначение</name>
-              <id>333</id>
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаСортироватьСписокПоВозрастанию</name>
+              <id>401</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаНастроекОтчетовПоказатьЗначениеНастройкиРасширеннаяПодсказка</name>
-                <id>334</id>
+                <name>ХранилищеПользовательскихНастроекОтчетовТаблицаСортироватьСписокПоВозрастаниюРасширеннаяПодсказка</name>
+                <id>402</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -2101,7 +2173,32 @@
                   <horizontalAlign>Left</horizontalAlign>
                 </extInfo>
               </extendedTooltip>
-              <commandName>Form.Command.ПоказатьЗначениеНастройки</commandName>
+              <commandName>Form.Item.ХранилищеПользовательскихНастроекОтчетовТаблица.StandardCommand.SortListAsc</commandName>
+              <representation>Auto</representation>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <placementArea>UserCmds</placementArea>
+              <representationInContextMenu>Auto</representationInContextMenu>
+            </items>
+            <items xsi:type="form:Button">
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаСортироватьСписокПоУбыванию</name>
+              <id>403</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ХранилищеПользовательскихНастроекОтчетовТаблицаСортироватьСписокПоУбываниюРасширеннаяПодсказка</name>
+                <id>404</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <commandName>Form.Item.ХранилищеПользовательскихНастроекОтчетовТаблица.StandardCommand.SortListDesc</commandName>
               <representation>Auto</representation>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -2201,7 +2298,6 @@
             <id>91</id>
             <autoFill>true</autoFill>
           </contextMenu>
-          <readOnly>true</readOnly>
           <changeRowOrder>true</changeRowOrder>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -2291,6 +2387,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -2331,6 +2428,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -2371,6 +2469,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -2411,6 +2510,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -2451,6 +2551,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -2491,6 +2592,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -2530,6 +2632,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>CheckBoxField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -2540,16 +2643,16 @@
             <name>ХранилищеВариантовОтчетовТаблицаКоманднаяПанель</name>
             <id>124</id>
             <items xsi:type="form:Button">
-              <name>ТаблицаВариантовОтчетовКнопкаОбновить</name>
-              <id>335</id>
+              <name>ХранилищеВариантовОтчетовТаблицаОбновить</name>
+              <id>409</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаВариантовОтчетовОбновитьРасширеннаяПодсказка</name>
-                <id>336</id>
+                <name>ХранилищеВариантовОтчетовТаблицаОбновитьРасширеннаяПодсказка</name>
+                <id>410</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -2565,16 +2668,16 @@
               <representationInContextMenu>Auto</representationInContextMenu>
             </items>
             <items xsi:type="form:Button">
-              <name>ТаблицаВариантовОтчетовКнопкаУдалитьНастройку</name>
-              <id>337</id>
+              <name>ХранилищеВариантовОтчетовТаблицаУдалитьНастройку</name>
+              <id>411</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаВариантовОтчетовУдалитьНастройкуРасширеннаяПодсказка</name>
-                <id>338</id>
+                <name>ХранилищеВариантовОтчетовТаблицаУдалитьНастройкуРасширеннаяПодсказка</name>
+                <id>412</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -2590,16 +2693,16 @@
               <representationInContextMenu>Auto</representationInContextMenu>
             </items>
             <items xsi:type="form:Button">
-              <name>ТаблицаВариантовОтчетовКнопкаПоказатьЗначение</name>
-              <id>339</id>
+              <name>ХранилищеВариантовОтчетовТаблицаСортироватьСписокПоВозрастанию</name>
+              <id>413</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаВариантовОтчетовПоказатьЗначениеНастройкиРасширеннаяПодсказка</name>
-                <id>340</id>
+                <name>ХранилищеВариантовОтчетовТаблицаСортироватьСписокПоВозрастаниюРасширеннаяПодсказка</name>
+                <id>414</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -2607,8 +2710,35 @@
                   <horizontalAlign>Left</horizontalAlign>
                 </extInfo>
               </extendedTooltip>
-              <commandName>Form.Command.ПоказатьЗначениеНастройки</commandName>
+              <commandName>Form.Item.ХранилищеВариантовОтчетовТаблица.StandardCommand.SortListAsc</commandName>
               <representation>Auto</representation>
+              <onlyInAllActions>false</onlyInAllActions>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <placementArea>UserCmds</placementArea>
+              <representationInContextMenu>Auto</representationInContextMenu>
+            </items>
+            <items xsi:type="form:Button">
+              <name>ХранилищеВариантовОтчетовТаблицаСортироватьСписокПоУбыванию</name>
+              <id>415</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ХранилищеВариантовОтчетовТаблицаСортироватьСписокПоУбываниюРасширеннаяПодсказка</name>
+                <id>416</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <commandName>Form.Item.ХранилищеВариантовОтчетовТаблица.StandardCommand.SortListDesc</commandName>
+              <representation>Auto</representation>
+              <onlyInAllActions>false</onlyInAllActions>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
               <placementArea>UserCmds</placementArea>
@@ -2707,7 +2837,6 @@
             <id>125</id>
             <autoFill>true</autoFill>
           </contextMenu>
-          <readOnly>true</readOnly>
           <changeRowOrder>true</changeRowOrder>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -2797,6 +2926,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -2837,6 +2967,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -2877,6 +3008,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -2917,6 +3049,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -2957,6 +3090,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -2997,6 +3131,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -3036,6 +3171,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>CheckBoxField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -3046,16 +3182,16 @@
             <name>ХранилищеНастроекДанныхФормТаблицаКоманднаяПанель</name>
             <id>158</id>
             <items xsi:type="form:Button">
-              <name>ТаблицаНастроекДанныхФормКнопкаОбновить</name>
-              <id>341</id>
+              <name>ХранилищеНастроекДанныхФормТаблицаОбновить</name>
+              <id>421</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаНастроекДанныхФормОбновитьРасширеннаяПодсказка</name>
-                <id>342</id>
+                <name>ХранилищеНастроекДанныхФормТаблицаОбновитьРасширеннаяПодсказка</name>
+                <id>422</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -3071,16 +3207,16 @@
               <representationInContextMenu>Auto</representationInContextMenu>
             </items>
             <items xsi:type="form:Button">
-              <name>ТаблицаНастроекДанныхФормКнопкаУдалитьНастройку</name>
-              <id>343</id>
+              <name>ХранилищеНастроекДанныхФормТаблицаУдалитьНастройку</name>
+              <id>423</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаНастроекДанныхФормУдалитьНастройкуРасширеннаяПодсказка</name>
-                <id>344</id>
+                <name>ХранилищеНастроекДанныхФормТаблицаУдалитьНастройкуРасширеннаяПодсказка</name>
+                <id>424</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -3096,16 +3232,16 @@
               <representationInContextMenu>Auto</representationInContextMenu>
             </items>
             <items xsi:type="form:Button">
-              <name>ТаблицаНастроекДанныхФормКнопкаПоказатьЗначение</name>
-              <id>345</id>
+              <name>ХранилищеНастроекДанныхФормТаблицаСортироватьСписокПоВозрастанию</name>
+              <id>417</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаНастроекДанныхФормПоказатьЗначениеНастройкиРасширеннаяПодсказка</name>
-                <id>346</id>
+                <name>ХранилищеНастроекДанныхФормТаблицаСортироватьСписокПоВозрастаниюРасширеннаяПодсказка</name>
+                <id>418</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -3113,7 +3249,32 @@
                   <horizontalAlign>Left</horizontalAlign>
                 </extInfo>
               </extendedTooltip>
-              <commandName>Form.Command.ПоказатьЗначениеНастройки</commandName>
+              <commandName>Form.Item.ХранилищеНастроекДанныхФормТаблица.StandardCommand.SortListAsc</commandName>
+              <representation>Auto</representation>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <placementArea>UserCmds</placementArea>
+              <representationInContextMenu>Auto</representationInContextMenu>
+            </items>
+            <items xsi:type="form:Button">
+              <name>ХранилищеНастроекДанныхФормТаблицаСортироватьСписокПоУбыванию</name>
+              <id>419</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ХранилищеНастроекДанныхФормТаблицаСортироватьСписокПоУбываниюРасширеннаяПодсказка</name>
+                <id>420</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <commandName>Form.Item.ХранилищеНастроекДанныхФормТаблица.StandardCommand.SortListDesc</commandName>
               <representation>Auto</representation>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -3213,7 +3374,6 @@
             <id>159</id>
             <autoFill>true</autoFill>
           </contextMenu>
-          <readOnly>true</readOnly>
           <changeRowOrder>true</changeRowOrder>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -3303,6 +3463,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -3343,6 +3504,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -3383,6 +3545,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -3423,6 +3586,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -3463,6 +3627,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -3503,6 +3668,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -3542,6 +3708,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>CheckBoxField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -3552,16 +3719,16 @@
             <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаКоманднаяПанель</name>
             <id>192</id>
             <items xsi:type="form:Button">
-              <name>ТаблицаНастроекДинамическихСписковКнопкаОбновить</name>
-              <id>347</id>
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаОбновить</name>
+              <id>429</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаНастроекДинамическихСписковОбновитьРасширеннаяПодсказка</name>
-                <id>348</id>
+                <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаОбновитьРасширеннаяПодсказка</name>
+                <id>430</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -3577,16 +3744,16 @@
               <representationInContextMenu>Auto</representationInContextMenu>
             </items>
             <items xsi:type="form:Button">
-              <name>ТаблицаНастроекДинамическихСписковКнопкаУдалитьНастройку</name>
-              <id>349</id>
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаУдалитьНастройку</name>
+              <id>431</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаНастроекДинамическихСписковУдалитьНастройкуРасширеннаяПодсказка</name>
-                <id>350</id>
+                <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаУдалитьНастройкуРасширеннаяПодсказка</name>
+                <id>432</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -3602,16 +3769,16 @@
               <representationInContextMenu>Auto</representationInContextMenu>
             </items>
             <items xsi:type="form:Button">
-              <name>ТаблицаНастроекДинамическихСписковКнопкаПоказатьЗначение</name>
-              <id>351</id>
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаСортироватьСписокПоВозрастанию</name>
+              <id>425</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаНастроекДинамическихСписковПоказатьЗначениеНастройкиРасширеннаяПодсказка</name>
-                <id>352</id>
+                <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаСортироватьСписокПоВозрастаниюРасширеннаяПодсказка</name>
+                <id>426</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -3619,8 +3786,35 @@
                   <horizontalAlign>Left</horizontalAlign>
                 </extInfo>
               </extendedTooltip>
-              <commandName>Form.Command.ПоказатьЗначениеНастройки</commandName>
+              <commandName>Form.Item.ХранилищеПользовательскихНастроекДинамическихСписковТаблица.StandardCommand.SortListAsc</commandName>
               <representation>Auto</representation>
+              <onlyInAllActions>false</onlyInAllActions>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <placementArea>UserCmds</placementArea>
+              <representationInContextMenu>Auto</representationInContextMenu>
+            </items>
+            <items xsi:type="form:Button">
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаСортироватьСписокПоУбыванию</name>
+              <id>427</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаСортироватьСписокПоУбываниюРасширеннаяПодсказка</name>
+                <id>428</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <commandName>Form.Item.ХранилищеПользовательскихНастроекДинамическихСписковТаблица.StandardCommand.SortListDesc</commandName>
+              <representation>Auto</representation>
+              <onlyInAllActions>false</onlyInAllActions>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
               <placementArea>UserCmds</placementArea>
@@ -3719,7 +3913,6 @@
             <id>193</id>
             <autoFill>true</autoFill>
           </contextMenu>
-          <readOnly>true</readOnly>
           <changeRowOrder>true</changeRowOrder>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -3809,6 +4002,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -3849,6 +4043,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -3889,6 +4084,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -3929,6 +4125,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -3969,6 +4166,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -4009,6 +4207,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -4048,6 +4247,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>CheckBoxField</type>
+            <readOnly>true</readOnly>
             <editMode>EnterOnInput</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
@@ -4058,16 +4258,16 @@
             <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаКоманднаяПанель</name>
             <id>226</id>
             <items xsi:type="form:Button">
-              <name>ТаблицаВнешнихДанныхКнопкаОбновить</name>
-              <id>353</id>
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаОбновить</name>
+              <id>433</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаВнешнихДанныхОбновитьРасширеннаяПодсказка</name>
-                <id>354</id>
+                <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаОбновитьРасширеннаяПодсказка</name>
+                <id>434</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -4083,16 +4283,16 @@
               <representationInContextMenu>Auto</representationInContextMenu>
             </items>
             <items xsi:type="form:Button">
-              <name>ТаблицаВнешнихДанныхКнопкаУдалитьНастройку</name>
-              <id>355</id>
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаУдалитьНастройку</name>
+              <id>435</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаВнешнихДанныхУдалитьНастройкуРасширеннаяПодсказка</name>
-                <id>356</id>
+                <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаУдалитьНастройкуРасширеннаяПодсказка</name>
+                <id>436</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -4108,16 +4308,16 @@
               <representationInContextMenu>Auto</representationInContextMenu>
             </items>
             <items xsi:type="form:Button">
-              <name>ТаблицаВнешнихДанныхКнопкаПоказатьЗначение</name>
-              <id>357</id>
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаСортироватьСписокПоВозрастанию</name>
+              <id>437</id>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
               <extendedTooltip>
-                <name>ТаблицаВнешнихДанныхПоказатьЗначениеНастройкиРасширеннаяПодсказка</name>
-                <id>358</id>
+                <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаСортироватьСписокПоВозрастаниюРасширеннаяПодсказка</name>
+                <id>438</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -4125,8 +4325,35 @@
                   <horizontalAlign>Left</horizontalAlign>
                 </extInfo>
               </extendedTooltip>
-              <commandName>Form.Command.ПоказатьЗначениеНастройки</commandName>
+              <commandName>Form.Item.ХранилищеВнешнихДанныхНавигационныхСсылокТаблица.StandardCommand.SortListAsc</commandName>
               <representation>Auto</representation>
+              <onlyInAllActions>false</onlyInAllActions>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <placementArea>UserCmds</placementArea>
+              <representationInContextMenu>Auto</representationInContextMenu>
+            </items>
+            <items xsi:type="form:Button">
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаСортироватьСписокПоУбыванию</name>
+              <id>439</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаСортироватьСписокПоУбываниюРасширеннаяПодсказка</name>
+                <id>440</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <commandName>Form.Item.ХранилищеВнешнихДанныхНавигационныхСсылокТаблица.StandardCommand.SortListDesc</commandName>
+              <representation>Auto</representation>
+              <onlyInAllActions>false</onlyInAllActions>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
               <placementArea>UserCmds</placementArea>
@@ -4225,7 +4452,6 @@
             <id>227</id>
             <autoFill>true</autoFill>
           </contextMenu>
-          <readOnly>true</readOnly>
           <changeRowOrder>true</changeRowOrder>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -4305,11 +4531,13 @@
     <userVisible>
       <common>true</common>
     </userVisible>
-    <horizontalStretch>true</horizontalStretch>
-    <verticalStretch>true</verticalStretch>
+    <title>
+      <key>ru</key>
+      <value>Группа панели</value>
+    </title>
     <extendedTooltip>
       <name>ГруппаПанелиРасширеннаяПодсказка</name>
-      <id>2</id>
+      <id>442</id>
       <type>Label</type>
       <autoMaxWidth>true</autoMaxWidth>
       <autoMaxHeight>true</autoMaxHeight>
@@ -4319,10 +4547,9 @@
     </extendedTooltip>
     <type>UsualGroup</type>
     <extInfo xsi:type="form:UsualGroupExtInfo">
-      <representation>WeakSeparation</representation>
+      <group>AlwaysHorizontal</group>
       <showLeftMargin>true</showLeftMargin>
       <united>true</united>
-      <showTitle>true</showTitle>
       <throughAlign>Auto</throughAlign>
       <currentRowUse>Auto</currentRowUse>
     </extInfo>
@@ -4331,7 +4558,6 @@
     <name>ФормаКоманднаяПанель</name>
     <id>-1</id>
     <horizontalAlign>Left</horizontalAlign>
-    <autoFill>true</autoFill>
   </autoCommandBar>
   <handlers>
     <event>OnCreateAtServer</event>
