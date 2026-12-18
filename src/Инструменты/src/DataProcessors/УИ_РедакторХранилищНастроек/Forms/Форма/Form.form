@@ -162,6 +162,7 @@
                 <textEdit>true</textEdit>
               </extInfo>
             </items>
+            <commandBarLocation>None</commandBarLocation>
             <autoCommandBar>
               <name>ТаблицаПользователейКоманднаяПанель</name>
               <id>364</id>
@@ -283,8 +284,7 @@
               <id>365</id>
               <autoFill>true</autoFill>
             </contextMenu>
-            <changeRowSet>true</changeRowSet>
-            <changeRowOrder>true</changeRowOrder>
+            <readOnly>true</readOnly>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <autoMaxRowsCount>true</autoMaxRowsCount>
@@ -455,6 +455,7 @@
                 <showTitle>true</showTitle>
               </extInfo>
             </items>
+            <commandBarLocation>None</commandBarLocation>
             <autoCommandBar>
               <name>ДеревоОбъектовМетаданныхКоманднаяПанель</name>
               <id>275</id>
@@ -556,8 +557,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <representation>Tree</representation>
-            <changeRowSet>true</changeRowSet>
-            <changeRowOrder>true</changeRowOrder>
+            <readOnly>true</readOnly>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <autoMaxRowsCount>true</autoMaxRowsCount>
