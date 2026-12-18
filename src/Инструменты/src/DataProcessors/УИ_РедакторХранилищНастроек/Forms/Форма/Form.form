@@ -347,20 +347,101 @@
               <segments>ДеревоМетаданных</segments>
             </dataPath>
             <titleLocation>None</titleLocation>
-            <items xsi:type="form:FormField">
-              <name>ДеревоОбъектовМетаданныхДеревоОбъектовМетаданных4</name>
-              <id>299</id>
+            <items xsi:type="form:FormGroup">
+              <name>ДеревоОбъектовМетаданныхГруппаПредставление</name>
+              <id>383</id>
+              <items xsi:type="form:FormField">
+                <name>ДеревоОбъектовМетаданныхКартинка</name>
+                <id>299</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>ДеревоМетаданных.Картинка</segments>
+                </dataPath>
+                <titleLocation>None</titleLocation>
+                <extendedTooltip>
+                  <name>ДеревоОбъектовМетаданныхКартинкаРасширеннаяПодсказка</name>
+                  <id>301</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ДеревоОбъектовМетаданныхКартинкаКонтекстноеМеню</name>
+                  <id>300</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>PictureField</type>
+                <editMode>EnterOnInput</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:ImageFieldExtInfo">
+                  <width>4</width>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <horizontalStretch>true</horizontalStretch>
+                  <verticalStretch>true</verticalStretch>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>ДеревоОбъектовМетаданныхПредставление</name>
+                <id>293</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>ДеревоМетаданных.Представление</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>ДеревоОбъектовМетаданныхПредставлениеРасширеннаяПодсказка</name>
+                  <id>295</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ДеревоОбъектовМетаданныхПредставлениеКонтекстноеМеню</name>
+                  <id>294</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>InputField</type>
+                <editMode>EnterOnInput</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:InputFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <wrap>true</wrap>
+                  <chooseType>true</chooseType>
+                  <typeDomainEnabled>true</typeDomainEnabled>
+                  <textEdit>true</textEdit>
+                </extInfo>
+              </items>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
-              <dataPath xsi:type="form:DataPath">
-                <segments>ДеревоМетаданных.Картинка</segments>
-              </dataPath>
+              <title>
+                <key>ru</key>
+                <value>Дерево объектов метаданных группа представление</value>
+              </title>
               <extendedTooltip>
-                <name>ДеревоОбъектовМетаданныхДеревоОбъектовМетаданных4РасширеннаяПодсказка</name>
-                <id>301</id>
+                <name>ДеревоОбъектовМетаданныхГруппаПредставлениеРасширеннаяПодсказка</name>
+                <id>384</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -368,173 +449,11 @@
                   <horizontalAlign>Left</horizontalAlign>
                 </extInfo>
               </extendedTooltip>
-              <contextMenu>
-                <name>ДеревоОбъектовМетаданныхДеревоОбъектовМетаданных4КонтекстноеМеню</name>
-                <id>300</id>
-                <autoFill>true</autoFill>
-              </contextMenu>
-              <type>PictureField</type>
-              <editMode>EnterOnInput</editMode>
-              <showInHeader>true</showInHeader>
-              <headerHorizontalAlign>Left</headerHorizontalAlign>
-              <showInFooter>true</showInFooter>
-              <extInfo xsi:type="form:ImageFieldExtInfo">
-                <width>4</width>
-                <autoMaxWidth>true</autoMaxWidth>
-                <autoMaxHeight>true</autoMaxHeight>
-                <horizontalStretch>true</horizontalStretch>
-                <verticalStretch>true</verticalStretch>
+              <type>ColumnGroup</type>
+              <extInfo xsi:type="form:ColumnGroupExtInfo">
+                <group>InCell</group>
+                <showTitle>true</showTitle>
               </extInfo>
-            </items>
-            <items xsi:type="form:FormField">
-              <name>ДеревоОбъектовМетаданныхДеревоОбъектовМетаданных</name>
-              <id>287</id>
-              <enabled>true</enabled>
-              <userVisible>
-                <common>true</common>
-              </userVisible>
-              <dataPath xsi:type="form:DataPath">
-                <segments>ДеревоМетаданных.Имя</segments>
-              </dataPath>
-              <extendedTooltip>
-                <name>ДеревоОбъектовМетаданныхДеревоОбъектовМетаданныхРасширеннаяПодсказка</name>
-                <id>289</id>
-                <type>Label</type>
-                <autoMaxWidth>true</autoMaxWidth>
-                <autoMaxHeight>true</autoMaxHeight>
-                <extInfo xsi:type="form:LabelDecorationExtInfo">
-                  <horizontalAlign>Left</horizontalAlign>
-                </extInfo>
-              </extendedTooltip>
-              <contextMenu>
-                <name>ДеревоОбъектовМетаданныхДеревоОбъектовМетаданныхКонтекстноеМеню</name>
-                <id>288</id>
-                <autoFill>true</autoFill>
-              </contextMenu>
-              <type>InputField</type>
-              <editMode>EnterOnInput</editMode>
-              <showInHeader>true</showInHeader>
-              <headerHorizontalAlign>Left</headerHorizontalAlign>
-              <showInFooter>true</showInFooter>
-              <extInfo xsi:type="form:InputFieldExtInfo">
-                <autoMaxWidth>true</autoMaxWidth>
-                <autoMaxHeight>true</autoMaxHeight>
-                <wrap>true</wrap>
-                <chooseType>true</chooseType>
-                <typeDomainEnabled>true</typeDomainEnabled>
-                <textEdit>true</textEdit>
-              </extInfo>
-            </items>
-            <items xsi:type="form:FormField">
-              <name>ДеревоОбъектовМетаданныхДеревоОбъектовМетаданных1</name>
-              <id>290</id>
-              <enabled>true</enabled>
-              <userVisible>
-                <common>true</common>
-              </userVisible>
-              <dataPath xsi:type="form:DataPath">
-                <segments>ДеревоМетаданных.ПолноеИмя</segments>
-              </dataPath>
-              <extendedTooltip>
-                <name>ДеревоОбъектовМетаданныхДеревоОбъектовМетаданных1РасширеннаяПодсказка</name>
-                <id>292</id>
-                <type>Label</type>
-                <autoMaxWidth>true</autoMaxWidth>
-                <autoMaxHeight>true</autoMaxHeight>
-                <extInfo xsi:type="form:LabelDecorationExtInfo">
-                  <horizontalAlign>Left</horizontalAlign>
-                </extInfo>
-              </extendedTooltip>
-              <contextMenu>
-                <name>ДеревоОбъектовМетаданныхДеревоОбъектовМетаданных1КонтекстноеМеню</name>
-                <id>291</id>
-                <autoFill>true</autoFill>
-              </contextMenu>
-              <type>InputField</type>
-              <editMode>EnterOnInput</editMode>
-              <showInHeader>true</showInHeader>
-              <headerHorizontalAlign>Left</headerHorizontalAlign>
-              <showInFooter>true</showInFooter>
-              <extInfo xsi:type="form:InputFieldExtInfo">
-                <autoMaxWidth>true</autoMaxWidth>
-                <autoMaxHeight>true</autoMaxHeight>
-                <wrap>true</wrap>
-                <chooseType>true</chooseType>
-                <typeDomainEnabled>true</typeDomainEnabled>
-                <textEdit>true</textEdit>
-              </extInfo>
-            </items>
-            <items xsi:type="form:FormField">
-              <name>ДеревоОбъектовМетаданныхДеревоОбъектовМетаданных2</name>
-              <id>293</id>
-              <visible>true</visible>
-              <enabled>true</enabled>
-              <userVisible>
-                <common>true</common>
-              </userVisible>
-              <dataPath xsi:type="form:DataPath">
-                <segments>ДеревоМетаданных.Представление</segments>
-              </dataPath>
-              <extendedTooltip>
-                <name>ДеревоОбъектовМетаданныхДеревоОбъектовМетаданных2РасширеннаяПодсказка</name>
-                <id>295</id>
-                <type>Label</type>
-                <autoMaxWidth>true</autoMaxWidth>
-                <autoMaxHeight>true</autoMaxHeight>
-                <extInfo xsi:type="form:LabelDecorationExtInfo">
-                  <horizontalAlign>Left</horizontalAlign>
-                </extInfo>
-              </extendedTooltip>
-              <contextMenu>
-                <name>ДеревоОбъектовМетаданныхДеревоОбъектовМетаданных2КонтекстноеМеню</name>
-                <id>294</id>
-                <autoFill>true</autoFill>
-              </contextMenu>
-              <type>InputField</type>
-              <editMode>EnterOnInput</editMode>
-              <showInHeader>true</showInHeader>
-              <headerHorizontalAlign>Left</headerHorizontalAlign>
-              <showInFooter>true</showInFooter>
-              <extInfo xsi:type="form:InputFieldExtInfo">
-                <autoMaxWidth>true</autoMaxWidth>
-                <autoMaxHeight>true</autoMaxHeight>
-                <wrap>true</wrap>
-                <chooseType>true</chooseType>
-                <typeDomainEnabled>true</typeDomainEnabled>
-                <textEdit>true</textEdit>
-              </extInfo>
-            </items>
-            <items xsi:type="form:FormField">
-              <name>ДеревоОбъектовМетаданныхДеревоОбъектовМетаданных3</name>
-              <id>296</id>
-              <enabled>true</enabled>
-              <userVisible>
-                <common>true</common>
-              </userVisible>
-              <dataPath xsi:type="form:DataPath">
-                <segments>ДеревоМетаданных.Заполнено</segments>
-              </dataPath>
-              <extendedTooltip>
-                <name>ДеревоОбъектовМетаданныхДеревоОбъектовМетаданных3РасширеннаяПодсказка</name>
-                <id>298</id>
-                <type>Label</type>
-                <autoMaxWidth>true</autoMaxWidth>
-                <autoMaxHeight>true</autoMaxHeight>
-                <extInfo xsi:type="form:LabelDecorationExtInfo">
-                  <horizontalAlign>Left</horizontalAlign>
-                </extInfo>
-              </extendedTooltip>
-              <contextMenu>
-                <name>ДеревоОбъектовМетаданныхДеревоОбъектовМетаданных3КонтекстноеМеню</name>
-                <id>297</id>
-                <autoFill>true</autoFill>
-              </contextMenu>
-              <type>CheckBoxField</type>
-              <editMode>EnterOnInput</editMode>
-              <showInHeader>true</showInHeader>
-              <headerHorizontalAlign>Left</headerHorizontalAlign>
-              <showInFooter>true</showInFooter>
-              <extInfo xsi:type="form:CheckBoxFieldExtInfo"/>
             </items>
             <autoCommandBar>
               <name>ДеревоОбъектовМетаданныхКоманднаяПанель</name>
