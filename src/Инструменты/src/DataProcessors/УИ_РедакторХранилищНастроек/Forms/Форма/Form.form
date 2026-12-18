@@ -5763,6 +5763,23 @@
       </edit>
     </columns>
   </attributes>
+  <attributes>
+    <name>ОтборПоУмолчанию</name>
+    <title>
+      <key>ru</key>
+      <value>ОтборПоУмолчанию</value>
+    </title>
+    <id>85</id>
+    <valueType>
+      <types>Boolean</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
   <formCommands>
     <name>СброситьОбъектМетаданных</name>
     <title>
