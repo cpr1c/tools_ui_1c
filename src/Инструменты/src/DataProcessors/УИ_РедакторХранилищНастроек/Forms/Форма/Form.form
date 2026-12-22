@@ -5850,23 +5850,6 @@
     </edit>
   </attributes>
   <attributes>
-    <name>ДоступностьУдаления</name>
-    <title>
-      <key>ru</key>
-      <value>ДоступностьУдаления</value>
-    </title>
-    <id>17</id>
-    <valueType>
-      <types>Boolean</types>
-    </valueType>
-    <view>
-      <common>true</common>
-    </view>
-    <edit>
-      <common>true</common>
-    </edit>
-  </attributes>
-  <attributes>
     <name>ИдентификаторЗаполняемогоУзла</name>
     <title>
       <key>ru</key>
