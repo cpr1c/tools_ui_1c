@@ -214,31 +214,6 @@
             <autoCommandBar>
               <name>ТаблицаПользователейКоманднаяПанель</name>
               <id>364</id>
-              <items xsi:type="form:Button">
-                <name>ТаблицаПользователейКнопкаОчистить</name>
-                <id>381</id>
-                <visible>true</visible>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
-                <extendedTooltip>
-                  <name>ТаблицаПользователейОчиститьПользователейРасширеннаяПодсказка</name>
-                  <id>382</id>
-                  <type>Label</type>
-                  <autoMaxWidth>true</autoMaxWidth>
-                  <autoMaxHeight>true</autoMaxHeight>
-                  <extInfo xsi:type="form:LabelDecorationExtInfo">
-                    <horizontalAlign>Left</horizontalAlign>
-                  </extInfo>
-                </extendedTooltip>
-                <commandName>Form.Command.ОчиститьПользователей</commandName>
-                <representation>Auto</representation>
-                <autoMaxWidth>true</autoMaxWidth>
-                <autoMaxHeight>true</autoMaxHeight>
-                <placementArea>UserCmds</placementArea>
-                <representationInContextMenu>Auto</representationInContextMenu>
-              </items>
               <horizontalAlign>Left</horizontalAlign>
               <autoFill>true</autoFill>
             </autoCommandBar>
@@ -6033,22 +6008,6 @@
     <action xsi:type="form:FormCommandHandlerContainer">
       <handler>
         <name>УдалитьНастройку</name>
-      </handler>
-    </action>
-  </formCommands>
-  <formCommands>
-    <name>ОчиститьПользователей</name>
-    <title>
-      <key>ru</key>
-      <value>Очистить отбор пользователей</value>
-    </title>
-    <id>7</id>
-    <use>
-      <common>true</common>
-    </use>
-    <action xsi:type="form:FormCommandHandlerContainer">
-      <handler>
-        <name>ОчиститьПользователей</name>
       </handler>
     </action>
   </formCommands>
