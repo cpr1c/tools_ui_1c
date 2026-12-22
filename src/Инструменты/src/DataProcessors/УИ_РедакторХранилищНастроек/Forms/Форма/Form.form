@@ -6037,22 +6037,6 @@
     </action>
   </formCommands>
   <formCommands>
-    <name>ПоказатьЗначениеНастройки</name>
-    <title>
-      <key>ru</key>
-      <value>Показать значение</value>
-    </title>
-    <id>6</id>
-    <use>
-      <common>true</common>
-    </use>
-    <action xsi:type="form:FormCommandHandlerContainer">
-      <handler>
-        <name>ПоказатьЗначениеНастройки</name>
-      </handler>
-    </action>
-  </formCommands>
-  <formCommands>
     <name>ОчиститьПользователей</name>
     <title>
       <key>ru</key>
