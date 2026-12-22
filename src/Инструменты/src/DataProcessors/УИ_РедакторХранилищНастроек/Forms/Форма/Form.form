@@ -167,7 +167,7 @@
               <common>true</common>
             </userVisible>
             <dataPath xsi:type="form:DataPath">
-              <segments>ПользователиИБ</segments>
+              <segments>ТаблицаПользователей</segments>
             </dataPath>
             <titleLocation>None</titleLocation>
             <items xsi:type="form:FormField">
@@ -179,7 +179,7 @@
                 <common>true</common>
               </userVisible>
               <dataPath xsi:type="form:DataPath">
-                <segments>ПользователиИБ.ИмяПользователя</segments>
+                <segments>ТаблицаПользователей.ИмяПользователя</segments>
               </dataPath>
               <extendedTooltip>
                 <name>ТаблицаПользователейПользовательРасширеннаяПодсказка</name>
@@ -5850,7 +5850,7 @@
     </edit>
   </attributes>
   <attributes>
-    <name>ПользователиИБ</name>
+    <name>ТаблицаПользователей</name>
     <title>
       <key>ru</key>
       <value>ПользователиИБ</value>
