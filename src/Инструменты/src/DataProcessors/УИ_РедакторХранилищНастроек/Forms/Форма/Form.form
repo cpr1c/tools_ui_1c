@@ -243,8 +243,8 @@
               <autoFill>true</autoFill>
             </autoCommandBar>
             <handlers>
-              <event>Selection</event>
-              <name>ТаблицаПользователейВыбор</name>
+              <event>OnActivateRow</event>
+              <name>ТаблицаПользователейПриАктивизацииСтроки</name>
             </handlers>
             <searchStringAddition>
               <name>ТаблицаПользователейСтрокаПоиска</name>
@@ -515,8 +515,8 @@
               <name>ДеревоОбъектовМетаданныхПередРазворачиванием</name>
             </handlers>
             <handlers>
-              <event>Selection</event>
-              <name>ДеревоОбъектовМетаданныхВыбор</name>
+              <event>OnActivateRow</event>
+              <name>ДеревоОбъектовМетаданныхПриАктивизацииСтроки</name>
             </handlers>
             <searchStringAddition>
               <name>ДеревоОбъектовМетаданныхСтрокаПоиска</name>
