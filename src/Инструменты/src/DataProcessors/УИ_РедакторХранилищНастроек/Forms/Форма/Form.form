@@ -5961,10 +5961,10 @@
     </columns>
   </attributes>
   <attributes>
-    <name>ОтборПоУмолчанию</name>
+    <name>ИспользоватьНастройкиПоУмолчанию</name>
     <title>
       <key>ru</key>
-      <value>ОтборПоУмолчанию</value>
+      <value>ИспользоватьНастройкиПоУмолчанию</value>
     </title>
     <id>85</id>
     <valueType>
