@@ -7,26 +7,22 @@
       <name>ГруппаФильтры</name>
       <id>3</id>
       <items xsi:type="form:FormField">
-        <name>ПолеКлючОбъекта</name>
+        <name>КлючОбъектаФильтр</name>
         <id>265</id>
-        <title>
-          <key>ru</key>
-          <value>Ключ объекта</value>
-        </title>
         <visible>true</visible>
         <enabled>true</enabled>
         <userVisible>
           <common>true</common>
         </userVisible>
         <dataPath xsi:type="form:DataPath">
-          <segments>КлючОбъекта</segments>
+          <segments>КлючОбъектаФильтр</segments>
         </dataPath>
         <handlers>
           <event>OnChange</event>
           <name>ПолеКлючОбъектаПриИзменении</name>
         </handlers>
         <extendedTooltip>
-          <name>ПолеКлючОбъектаРасширеннаяПодсказка</name>
+          <name>КлючОбъектаФильтрРасширеннаяПодсказка</name>
           <id>267</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
@@ -36,7 +32,7 @@
           </extInfo>
         </extendedTooltip>
         <contextMenu>
-          <name>ПолеКлючОбъектаКонтекстноеМеню</name>
+          <name>КлючОбъектаФильтрКонтекстноеМеню</name>
           <id>266</id>
           <autoFill>true</autoFill>
         </contextMenu>
@@ -56,26 +52,22 @@
         </extInfo>
       </items>
       <items xsi:type="form:FormField">
-        <name>ПолеКлючНастроек</name>
+        <name>КлючНастроекФильтр</name>
         <id>268</id>
-        <title>
-          <key>ru</key>
-          <value>Ключ настроек</value>
-        </title>
         <visible>true</visible>
         <enabled>true</enabled>
         <userVisible>
           <common>true</common>
         </userVisible>
         <dataPath xsi:type="form:DataPath">
-          <segments>КлючНастроек</segments>
+          <segments>КлючНастроекФильтр</segments>
         </dataPath>
         <handlers>
           <event>OnChange</event>
-          <name>ПолеКлючНастроекПриИзменении</name>
+          <name>КлючНастроекФильтрПриИзменении</name>
         </handlers>
         <extendedTooltip>
-          <name>ПолеКлючНастроекРасширеннаяПодсказка</name>
+          <name>КлючНастроекФильтрРасширеннаяПодсказка</name>
           <id>270</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
@@ -85,7 +77,7 @@
           </extInfo>
         </extendedTooltip>
         <contextMenu>
-          <name>ПолеКлючНастроекКонтекстноеМеню</name>
+          <name>КлючНастроекФильтрКонтекстноеМеню</name>
           <id>269</id>
           <autoFill>true</autoFill>
         </contextMenu>
@@ -105,7 +97,7 @@
         </extInfo>
       </items>
       <items xsi:type="form:FormField">
-        <name>ПолеПределСтрок</name>
+        <name>ПределСтрок</name>
         <id>443</id>
         <title>
           <key>ru</key>
@@ -124,7 +116,7 @@
           <name>ПределСтрокПриИзменении</name>
         </handlers>
         <extendedTooltip>
-          <name>ПолеПределСтрокРасширеннаяПодсказка</name>
+          <name>ПределСтрокРасширеннаяПодсказка</name>
           <id>445</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
@@ -134,7 +126,7 @@
           </extInfo>
         </extendedTooltip>
         <contextMenu>
-          <name>ПолеПределСтрокКонтекстноеМеню</name>
+          <name>ПределСтрокКонтекстноеМеню</name>
           <id>444</id>
           <autoFill>true</autoFill>
         </contextMenu>
@@ -147,6 +139,7 @@
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
           <wrap>true</wrap>
+          <clearButton>true</clearButton>
           <chooseType>true</chooseType>
           <typeDomainEnabled>true</typeDomainEnabled>
           <textEdit>true</textEdit>
@@ -770,47 +763,6 @@
           </dataPath>
           <titleLocation>None</titleLocation>
           <items xsi:type="form:FormField">
-            <name>ХранилищеОбщихНастроекТаблицаПользователь</name>
-            <id>34</id>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <dataPath xsi:type="form:DataPath">
-              <segments>ХранилищеОбщихНастроекТаблица.Пользователь</segments>
-            </dataPath>
-            <extendedTooltip>
-              <name>ХранилищеОбщихНастроекТаблицаПользовательРасширеннаяПодсказка</name>
-              <id>36</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <contextMenu>
-              <name>ХранилищеОбщихНастроекТаблицаПользовательКонтекстноеМеню</name>
-              <id>35</id>
-              <autoFill>true</autoFill>
-            </contextMenu>
-            <type>InputField</type>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
-            <showInHeader>true</showInHeader>
-            <headerHorizontalAlign>Left</headerHorizontalAlign>
-            <showInFooter>true</showInFooter>
-            <extInfo xsi:type="form:InputFieldExtInfo">
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <wrap>true</wrap>
-              <chooseType>true</chooseType>
-              <typeDomainEnabled>true</typeDomainEnabled>
-              <textEdit>true</textEdit>
-            </extInfo>
-          </items>
-          <items xsi:type="form:FormField">
             <name>ХранилищеОбщихНастроекТаблицаКлючОбъекта</name>
             <id>37</id>
             <visible>true</visible>
@@ -975,6 +927,47 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
+            <name>ХранилищеОбщихНастроекТаблицаПользователь</name>
+            <id>34</id>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>ХранилищеОбщихНастроекТаблица.Пользователь</segments>
+            </dataPath>
+            <extendedTooltip>
+              <name>ХранилищеОбщихНастроекТаблицаПользовательРасширеннаяПодсказка</name>
+              <id>36</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <contextMenu>
+              <name>ХранилищеОбщихНастроекТаблицаПользовательКонтекстноеМеню</name>
+              <id>35</id>
+              <autoFill>true</autoFill>
+            </contextMenu>
+            <type>InputField</type>
+            <readOnly>true</readOnly>
+            <editMode>EnterOnInput</editMode>
+            <showInHeader>true</showInHeader>
+            <headerHorizontalAlign>Left</headerHorizontalAlign>
+            <showInFooter>true</showInFooter>
+            <extInfo xsi:type="form:InputFieldExtInfo">
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <wrap>true</wrap>
+              <chooseType>true</chooseType>
+              <typeDomainEnabled>true</typeDomainEnabled>
+              <textEdit>true</textEdit>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormField">
             <name>ХранилищеОбщихНастроекТаблицаДатаИзменения</name>
             <id>49</id>
             <visible>true</visible>
@@ -1014,39 +1007,6 @@
               <typeDomainEnabled>true</typeDomainEnabled>
               <textEdit>true</textEdit>
             </extInfo>
-          </items>
-          <items xsi:type="form:FormField">
-            <name>ХранилищеОбщихНастроекТаблицаОшибкаЧтения</name>
-            <id>52</id>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <dataPath xsi:type="form:DataPath">
-              <segments>ХранилищеОбщихНастроекТаблица.ОшибкаЧтения</segments>
-            </dataPath>
-            <extendedTooltip>
-              <name>ХранилищеОбщихНастроекТаблицаОшибкаЧтенияРасширеннаяПодсказка</name>
-              <id>54</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <contextMenu>
-              <name>ХранилищеОбщихНастроекТаблицаОшибкаЧтенияКонтекстноеМеню</name>
-              <id>53</id>
-              <autoFill>true</autoFill>
-            </contextMenu>
-            <type>CheckBoxField</type>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
-            <showInHeader>true</showInHeader>
-            <headerHorizontalAlign>Left</headerHorizontalAlign>
-            <showInFooter>true</showInFooter>
-            <extInfo xsi:type="form:CheckBoxFieldExtInfo"/>
           </items>
           <autoCommandBar>
             <name>ХранилищеОбщихНастроекТаблицаКоманднаяПанель</name>
@@ -1309,47 +1269,6 @@
           </dataPath>
           <titleLocation>None</titleLocation>
           <items xsi:type="form:FormField">
-            <name>ХранилищеСистемныхНастроекТаблицаПользователь</name>
-            <id>68</id>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <dataPath xsi:type="form:DataPath">
-              <segments>ХранилищеСистемныхНастроекТаблица.Пользователь</segments>
-            </dataPath>
-            <extendedTooltip>
-              <name>ХранилищеСистемныхНастроекТаблицаПользовательРасширеннаяПодсказка</name>
-              <id>70</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <contextMenu>
-              <name>ХранилищеСистемныхНастроекТаблицаПользовательКонтекстноеМеню</name>
-              <id>69</id>
-              <autoFill>true</autoFill>
-            </contextMenu>
-            <type>InputField</type>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
-            <showInHeader>true</showInHeader>
-            <headerHorizontalAlign>Left</headerHorizontalAlign>
-            <showInFooter>true</showInFooter>
-            <extInfo xsi:type="form:InputFieldExtInfo">
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <wrap>true</wrap>
-              <chooseType>true</chooseType>
-              <typeDomainEnabled>true</typeDomainEnabled>
-              <textEdit>true</textEdit>
-            </extInfo>
-          </items>
-          <items xsi:type="form:FormField">
             <name>ХранилищеСистемныхНастроекТаблицаКлючОбъекта</name>
             <id>71</id>
             <visible>true</visible>
@@ -1514,6 +1433,47 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
+            <name>ХранилищеСистемныхНастроекТаблицаПользователь</name>
+            <id>68</id>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>ХранилищеСистемныхНастроекТаблица.Пользователь</segments>
+            </dataPath>
+            <extendedTooltip>
+              <name>ХранилищеСистемныхНастроекТаблицаПользовательРасширеннаяПодсказка</name>
+              <id>70</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <contextMenu>
+              <name>ХранилищеСистемныхНастроекТаблицаПользовательКонтекстноеМеню</name>
+              <id>69</id>
+              <autoFill>true</autoFill>
+            </contextMenu>
+            <type>InputField</type>
+            <readOnly>true</readOnly>
+            <editMode>EnterOnInput</editMode>
+            <showInHeader>true</showInHeader>
+            <headerHorizontalAlign>Left</headerHorizontalAlign>
+            <showInFooter>true</showInFooter>
+            <extInfo xsi:type="form:InputFieldExtInfo">
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <wrap>true</wrap>
+              <chooseType>true</chooseType>
+              <typeDomainEnabled>true</typeDomainEnabled>
+              <textEdit>true</textEdit>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormField">
             <name>ХранилищеСистемныхНастроекТаблицаДатаИзменения</name>
             <id>83</id>
             <visible>true</visible>
@@ -1553,39 +1513,6 @@
               <typeDomainEnabled>true</typeDomainEnabled>
               <textEdit>true</textEdit>
             </extInfo>
-          </items>
-          <items xsi:type="form:FormField">
-            <name>ХранилищеСистемныхНастроекТаблицаОшибкаЧтения</name>
-            <id>86</id>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <dataPath xsi:type="form:DataPath">
-              <segments>ХранилищеСистемныхНастроекТаблица.ОшибкаЧтения</segments>
-            </dataPath>
-            <extendedTooltip>
-              <name>ХранилищеСистемныхНастроекТаблицаОшибкаЧтенияРасширеннаяПодсказка</name>
-              <id>88</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <contextMenu>
-              <name>ХранилищеСистемныхНастроекТаблицаОшибкаЧтенияКонтекстноеМеню</name>
-              <id>87</id>
-              <autoFill>true</autoFill>
-            </contextMenu>
-            <type>CheckBoxField</type>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
-            <showInHeader>true</showInHeader>
-            <headerHorizontalAlign>Left</headerHorizontalAlign>
-            <showInFooter>true</showInFooter>
-            <extInfo xsi:type="form:CheckBoxFieldExtInfo"/>
           </items>
           <autoCommandBar>
             <name>ХранилищеСистемныхНастроекТаблицаКоманднаяПанель</name>
@@ -1848,47 +1775,6 @@
           </dataPath>
           <titleLocation>None</titleLocation>
           <items xsi:type="form:FormField">
-            <name>ХранилищеПользовательскихНастроекОтчетовТаблицаПользователь</name>
-            <id>102</id>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <dataPath xsi:type="form:DataPath">
-              <segments>ХранилищеПользовательскихНастроекОтчетовТаблица.Пользователь</segments>
-            </dataPath>
-            <extendedTooltip>
-              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаПользовательРасширеннаяПодсказка</name>
-              <id>104</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <contextMenu>
-              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаПользовательКонтекстноеМеню</name>
-              <id>103</id>
-              <autoFill>true</autoFill>
-            </contextMenu>
-            <type>InputField</type>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
-            <showInHeader>true</showInHeader>
-            <headerHorizontalAlign>Left</headerHorizontalAlign>
-            <showInFooter>true</showInFooter>
-            <extInfo xsi:type="form:InputFieldExtInfo">
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <wrap>true</wrap>
-              <chooseType>true</chooseType>
-              <typeDomainEnabled>true</typeDomainEnabled>
-              <textEdit>true</textEdit>
-            </extInfo>
-          </items>
-          <items xsi:type="form:FormField">
             <name>ХранилищеПользовательскихНастроекОтчетовТаблицаКлючОбъекта</name>
             <id>105</id>
             <visible>true</visible>
@@ -2053,6 +1939,47 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
+            <name>ХранилищеПользовательскихНастроекОтчетовТаблицаПользователь</name>
+            <id>102</id>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>ХранилищеПользовательскихНастроекОтчетовТаблица.Пользователь</segments>
+            </dataPath>
+            <extendedTooltip>
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаПользовательРасширеннаяПодсказка</name>
+              <id>104</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <contextMenu>
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаПользовательКонтекстноеМеню</name>
+              <id>103</id>
+              <autoFill>true</autoFill>
+            </contextMenu>
+            <type>InputField</type>
+            <readOnly>true</readOnly>
+            <editMode>EnterOnInput</editMode>
+            <showInHeader>true</showInHeader>
+            <headerHorizontalAlign>Left</headerHorizontalAlign>
+            <showInFooter>true</showInFooter>
+            <extInfo xsi:type="form:InputFieldExtInfo">
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <wrap>true</wrap>
+              <chooseType>true</chooseType>
+              <typeDomainEnabled>true</typeDomainEnabled>
+              <textEdit>true</textEdit>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormField">
             <name>ХранилищеПользовательскихНастроекОтчетовТаблицаДатаИзменения</name>
             <id>117</id>
             <visible>true</visible>
@@ -2092,39 +2019,6 @@
               <typeDomainEnabled>true</typeDomainEnabled>
               <textEdit>true</textEdit>
             </extInfo>
-          </items>
-          <items xsi:type="form:FormField">
-            <name>ХранилищеПользовательскихНастроекОтчетовТаблицаОшибкаЧтения</name>
-            <id>120</id>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <dataPath xsi:type="form:DataPath">
-              <segments>ХранилищеПользовательскихНастроекОтчетовТаблица.ОшибкаЧтения</segments>
-            </dataPath>
-            <extendedTooltip>
-              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаОшибкаЧтенияРасширеннаяПодсказка</name>
-              <id>122</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <contextMenu>
-              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаОшибкаЧтенияКонтекстноеМеню</name>
-              <id>121</id>
-              <autoFill>true</autoFill>
-            </contextMenu>
-            <type>CheckBoxField</type>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
-            <showInHeader>true</showInHeader>
-            <headerHorizontalAlign>Left</headerHorizontalAlign>
-            <showInFooter>true</showInFooter>
-            <extInfo xsi:type="form:CheckBoxFieldExtInfo"/>
           </items>
           <autoCommandBar>
             <name>ХранилищеПользовательскихНастроекОтчетовТаблицаКоманднаяПанель</name>
@@ -2385,47 +2279,6 @@
           </dataPath>
           <titleLocation>None</titleLocation>
           <items xsi:type="form:FormField">
-            <name>ХранилищеВариантовОтчетовТаблицаПользователь</name>
-            <id>136</id>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <dataPath xsi:type="form:DataPath">
-              <segments>ХранилищеВариантовОтчетовТаблица.Пользователь</segments>
-            </dataPath>
-            <extendedTooltip>
-              <name>ХранилищеВариантовОтчетовТаблицаПользовательРасширеннаяПодсказка</name>
-              <id>138</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <contextMenu>
-              <name>ХранилищеВариантовОтчетовТаблицаПользовательКонтекстноеМеню</name>
-              <id>137</id>
-              <autoFill>true</autoFill>
-            </contextMenu>
-            <type>InputField</type>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
-            <showInHeader>true</showInHeader>
-            <headerHorizontalAlign>Left</headerHorizontalAlign>
-            <showInFooter>true</showInFooter>
-            <extInfo xsi:type="form:InputFieldExtInfo">
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <wrap>true</wrap>
-              <chooseType>true</chooseType>
-              <typeDomainEnabled>true</typeDomainEnabled>
-              <textEdit>true</textEdit>
-            </extInfo>
-          </items>
-          <items xsi:type="form:FormField">
             <name>ХранилищеВариантовОтчетовТаблицаКлючОбъекта</name>
             <id>139</id>
             <visible>true</visible>
@@ -2590,6 +2443,47 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
+            <name>ХранилищеВариантовОтчетовТаблицаПользователь</name>
+            <id>136</id>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>ХранилищеВариантовОтчетовТаблица.Пользователь</segments>
+            </dataPath>
+            <extendedTooltip>
+              <name>ХранилищеВариантовОтчетовТаблицаПользовательРасширеннаяПодсказка</name>
+              <id>138</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <contextMenu>
+              <name>ХранилищеВариантовОтчетовТаблицаПользовательКонтекстноеМеню</name>
+              <id>137</id>
+              <autoFill>true</autoFill>
+            </contextMenu>
+            <type>InputField</type>
+            <readOnly>true</readOnly>
+            <editMode>EnterOnInput</editMode>
+            <showInHeader>true</showInHeader>
+            <headerHorizontalAlign>Left</headerHorizontalAlign>
+            <showInFooter>true</showInFooter>
+            <extInfo xsi:type="form:InputFieldExtInfo">
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <wrap>true</wrap>
+              <chooseType>true</chooseType>
+              <typeDomainEnabled>true</typeDomainEnabled>
+              <textEdit>true</textEdit>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormField">
             <name>ХранилищеВариантовОтчетовТаблицаДатаИзменения</name>
             <id>151</id>
             <visible>true</visible>
@@ -2629,39 +2523,6 @@
               <typeDomainEnabled>true</typeDomainEnabled>
               <textEdit>true</textEdit>
             </extInfo>
-          </items>
-          <items xsi:type="form:FormField">
-            <name>ХранилищеВариантовОтчетовТаблицаОшибкаЧтения</name>
-            <id>154</id>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <dataPath xsi:type="form:DataPath">
-              <segments>ХранилищеВариантовОтчетовТаблица.ОшибкаЧтения</segments>
-            </dataPath>
-            <extendedTooltip>
-              <name>ХранилищеВариантовОтчетовТаблицаОшибкаЧтенияРасширеннаяПодсказка</name>
-              <id>156</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <contextMenu>
-              <name>ХранилищеВариантовОтчетовТаблицаОшибкаЧтенияКонтекстноеМеню</name>
-              <id>155</id>
-              <autoFill>true</autoFill>
-            </contextMenu>
-            <type>CheckBoxField</type>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
-            <showInHeader>true</showInHeader>
-            <headerHorizontalAlign>Left</headerHorizontalAlign>
-            <showInFooter>true</showInFooter>
-            <extInfo xsi:type="form:CheckBoxFieldExtInfo"/>
           </items>
           <autoCommandBar>
             <name>ХранилищеВариантовОтчетовТаблицаКоманднаяПанель</name>
@@ -2924,47 +2785,6 @@
           </dataPath>
           <titleLocation>None</titleLocation>
           <items xsi:type="form:FormField">
-            <name>ХранилищеНастроекДанныхФормТаблицаПользователь</name>
-            <id>170</id>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <dataPath xsi:type="form:DataPath">
-              <segments>ХранилищеНастроекДанныхФормТаблица.Пользователь</segments>
-            </dataPath>
-            <extendedTooltip>
-              <name>ХранилищеНастроекДанныхФормТаблицаПользовательРасширеннаяПодсказка</name>
-              <id>172</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <contextMenu>
-              <name>ХранилищеНастроекДанныхФормТаблицаПользовательКонтекстноеМеню</name>
-              <id>171</id>
-              <autoFill>true</autoFill>
-            </contextMenu>
-            <type>InputField</type>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
-            <showInHeader>true</showInHeader>
-            <headerHorizontalAlign>Left</headerHorizontalAlign>
-            <showInFooter>true</showInFooter>
-            <extInfo xsi:type="form:InputFieldExtInfo">
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <wrap>true</wrap>
-              <chooseType>true</chooseType>
-              <typeDomainEnabled>true</typeDomainEnabled>
-              <textEdit>true</textEdit>
-            </extInfo>
-          </items>
-          <items xsi:type="form:FormField">
             <name>ХранилищеНастроекДанныхФормТаблицаКлючОбъекта</name>
             <id>173</id>
             <visible>true</visible>
@@ -3129,6 +2949,47 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
+            <name>ХранилищеНастроекДанныхФормТаблицаПользователь</name>
+            <id>170</id>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>ХранилищеНастроекДанныхФормТаблица.Пользователь</segments>
+            </dataPath>
+            <extendedTooltip>
+              <name>ХранилищеНастроекДанныхФормТаблицаПользовательРасширеннаяПодсказка</name>
+              <id>172</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <contextMenu>
+              <name>ХранилищеНастроекДанныхФормТаблицаПользовательКонтекстноеМеню</name>
+              <id>171</id>
+              <autoFill>true</autoFill>
+            </contextMenu>
+            <type>InputField</type>
+            <readOnly>true</readOnly>
+            <editMode>EnterOnInput</editMode>
+            <showInHeader>true</showInHeader>
+            <headerHorizontalAlign>Left</headerHorizontalAlign>
+            <showInFooter>true</showInFooter>
+            <extInfo xsi:type="form:InputFieldExtInfo">
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <wrap>true</wrap>
+              <chooseType>true</chooseType>
+              <typeDomainEnabled>true</typeDomainEnabled>
+              <textEdit>true</textEdit>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormField">
             <name>ХранилищеНастроекДанныхФормТаблицаДатаИзменения</name>
             <id>185</id>
             <visible>true</visible>
@@ -3168,39 +3029,6 @@
               <typeDomainEnabled>true</typeDomainEnabled>
               <textEdit>true</textEdit>
             </extInfo>
-          </items>
-          <items xsi:type="form:FormField">
-            <name>ХранилищеНастроекДанныхФормТаблицаОшибкаЧтения</name>
-            <id>188</id>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <dataPath xsi:type="form:DataPath">
-              <segments>ХранилищеНастроекДанныхФормТаблица.ОшибкаЧтения</segments>
-            </dataPath>
-            <extendedTooltip>
-              <name>ХранилищеНастроекДанныхФормТаблицаОшибкаЧтенияРасширеннаяПодсказка</name>
-              <id>190</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <contextMenu>
-              <name>ХранилищеНастроекДанныхФормТаблицаОшибкаЧтенияКонтекстноеМеню</name>
-              <id>189</id>
-              <autoFill>true</autoFill>
-            </contextMenu>
-            <type>CheckBoxField</type>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
-            <showInHeader>true</showInHeader>
-            <headerHorizontalAlign>Left</headerHorizontalAlign>
-            <showInFooter>true</showInFooter>
-            <extInfo xsi:type="form:CheckBoxFieldExtInfo"/>
           </items>
           <autoCommandBar>
             <name>ХранилищеНастроекДанныхФормТаблицаКоманднаяПанель</name>
@@ -3461,47 +3289,6 @@
           </dataPath>
           <titleLocation>None</titleLocation>
           <items xsi:type="form:FormField">
-            <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаПользователь</name>
-            <id>204</id>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <dataPath xsi:type="form:DataPath">
-              <segments>ХранилищеПользовательскихНастроекДинамическихСписковТаблица.Пользователь</segments>
-            </dataPath>
-            <extendedTooltip>
-              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаПользовательРасширеннаяПодсказка</name>
-              <id>206</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <contextMenu>
-              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаПользовательКонтекстноеМеню</name>
-              <id>205</id>
-              <autoFill>true</autoFill>
-            </contextMenu>
-            <type>InputField</type>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
-            <showInHeader>true</showInHeader>
-            <headerHorizontalAlign>Left</headerHorizontalAlign>
-            <showInFooter>true</showInFooter>
-            <extInfo xsi:type="form:InputFieldExtInfo">
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <wrap>true</wrap>
-              <chooseType>true</chooseType>
-              <typeDomainEnabled>true</typeDomainEnabled>
-              <textEdit>true</textEdit>
-            </extInfo>
-          </items>
-          <items xsi:type="form:FormField">
             <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаКлючОбъекта</name>
             <id>207</id>
             <visible>true</visible>
@@ -3666,6 +3453,47 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
+            <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаПользователь</name>
+            <id>204</id>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>ХранилищеПользовательскихНастроекДинамическихСписковТаблица.Пользователь</segments>
+            </dataPath>
+            <extendedTooltip>
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаПользовательРасширеннаяПодсказка</name>
+              <id>206</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <contextMenu>
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаПользовательКонтекстноеМеню</name>
+              <id>205</id>
+              <autoFill>true</autoFill>
+            </contextMenu>
+            <type>InputField</type>
+            <readOnly>true</readOnly>
+            <editMode>EnterOnInput</editMode>
+            <showInHeader>true</showInHeader>
+            <headerHorizontalAlign>Left</headerHorizontalAlign>
+            <showInFooter>true</showInFooter>
+            <extInfo xsi:type="form:InputFieldExtInfo">
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <wrap>true</wrap>
+              <chooseType>true</chooseType>
+              <typeDomainEnabled>true</typeDomainEnabled>
+              <textEdit>true</textEdit>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormField">
             <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаДатаИзменения</name>
             <id>219</id>
             <visible>true</visible>
@@ -3705,39 +3533,6 @@
               <typeDomainEnabled>true</typeDomainEnabled>
               <textEdit>true</textEdit>
             </extInfo>
-          </items>
-          <items xsi:type="form:FormField">
-            <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаОшибкаЧтения</name>
-            <id>222</id>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <dataPath xsi:type="form:DataPath">
-              <segments>ХранилищеПользовательскихНастроекДинамическихСписковТаблица.ОшибкаЧтения</segments>
-            </dataPath>
-            <extendedTooltip>
-              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаОшибкаЧтенияРасширеннаяПодсказка</name>
-              <id>224</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <contextMenu>
-              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаОшибкаЧтенияКонтекстноеМеню</name>
-              <id>223</id>
-              <autoFill>true</autoFill>
-            </contextMenu>
-            <type>CheckBoxField</type>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
-            <showInHeader>true</showInHeader>
-            <headerHorizontalAlign>Left</headerHorizontalAlign>
-            <showInFooter>true</showInFooter>
-            <extInfo xsi:type="form:CheckBoxFieldExtInfo"/>
           </items>
           <autoCommandBar>
             <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаКоманднаяПанель</name>
@@ -4000,47 +3795,6 @@
           </dataPath>
           <titleLocation>None</titleLocation>
           <items xsi:type="form:FormField">
-            <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаПользователь</name>
-            <id>238</id>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <dataPath xsi:type="form:DataPath">
-              <segments>ХранилищеВнешнихДанныхНавигационныхСсылокТаблица.Пользователь</segments>
-            </dataPath>
-            <extendedTooltip>
-              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаПользовательРасширеннаяПодсказка</name>
-              <id>240</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <contextMenu>
-              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаПользовательКонтекстноеМеню</name>
-              <id>239</id>
-              <autoFill>true</autoFill>
-            </contextMenu>
-            <type>InputField</type>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
-            <showInHeader>true</showInHeader>
-            <headerHorizontalAlign>Left</headerHorizontalAlign>
-            <showInFooter>true</showInFooter>
-            <extInfo xsi:type="form:InputFieldExtInfo">
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <wrap>true</wrap>
-              <chooseType>true</chooseType>
-              <typeDomainEnabled>true</typeDomainEnabled>
-              <textEdit>true</textEdit>
-            </extInfo>
-          </items>
-          <items xsi:type="form:FormField">
             <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаКлючОбъекта</name>
             <id>241</id>
             <visible>true</visible>
@@ -4205,6 +3959,47 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
+            <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаПользователь</name>
+            <id>238</id>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>ХранилищеВнешнихДанныхНавигационныхСсылокТаблица.Пользователь</segments>
+            </dataPath>
+            <extendedTooltip>
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаПользовательРасширеннаяПодсказка</name>
+              <id>240</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <contextMenu>
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаПользовательКонтекстноеМеню</name>
+              <id>239</id>
+              <autoFill>true</autoFill>
+            </contextMenu>
+            <type>InputField</type>
+            <readOnly>true</readOnly>
+            <editMode>EnterOnInput</editMode>
+            <showInHeader>true</showInHeader>
+            <headerHorizontalAlign>Left</headerHorizontalAlign>
+            <showInFooter>true</showInFooter>
+            <extInfo xsi:type="form:InputFieldExtInfo">
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <wrap>true</wrap>
+              <chooseType>true</chooseType>
+              <typeDomainEnabled>true</typeDomainEnabled>
+              <textEdit>true</textEdit>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormField">
             <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаДатаИзменения</name>
             <id>253</id>
             <visible>true</visible>
@@ -4244,39 +4039,6 @@
               <typeDomainEnabled>true</typeDomainEnabled>
               <textEdit>true</textEdit>
             </extInfo>
-          </items>
-          <items xsi:type="form:FormField">
-            <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаОшибкаЧтения</name>
-            <id>256</id>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <dataPath xsi:type="form:DataPath">
-              <segments>ХранилищеВнешнихДанныхНавигационныхСсылокТаблица.ОшибкаЧтения</segments>
-            </dataPath>
-            <extendedTooltip>
-              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаОшибкаЧтенияРасширеннаяПодсказка</name>
-              <id>258</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <contextMenu>
-              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаОшибкаЧтенияКонтекстноеМеню</name>
-              <id>257</id>
-              <autoFill>true</autoFill>
-            </contextMenu>
-            <type>CheckBoxField</type>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
-            <showInHeader>true</showInHeader>
-            <headerHorizontalAlign>Left</headerHorizontalAlign>
-            <showInFooter>true</showInFooter>
-            <extInfo xsi:type="form:CheckBoxFieldExtInfo"/>
           </items>
           <autoCommandBar>
             <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаКоманднаяПанель</name>
@@ -4743,23 +4505,6 @@
         <common>true</common>
       </edit>
     </columns>
-    <columns>
-      <name>ОшибкаЧтения</name>
-      <title>
-        <key>ru</key>
-        <value>ОшибкаЧтения</value>
-      </title>
-      <id>24</id>
-      <valueType>
-        <types>Boolean</types>
-      </valueType>
-      <view>
-        <common>true</common>
-      </view>
-      <edit>
-        <common>true</common>
-      </edit>
-    </columns>
   </attributes>
   <attributes>
     <name>ХранилищеСистемныхНастроекТаблица</name>
@@ -4887,23 +4632,6 @@
       <valueType>
         <types>Date</types>
         <dateQualifiers/>
-      </valueType>
-      <view>
-        <common>true</common>
-      </view>
-      <edit>
-        <common>true</common>
-      </edit>
-    </columns>
-    <columns>
-      <name>ОшибкаЧтения</name>
-      <title>
-        <key>ru</key>
-        <value>ОшибкаЧтения</value>
-      </title>
-      <id>31</id>
-      <valueType>
-        <types>Boolean</types>
       </valueType>
       <view>
         <common>true</common>
@@ -5047,23 +4775,6 @@
         <common>true</common>
       </edit>
     </columns>
-    <columns>
-      <name>ОшибкаЧтения</name>
-      <title>
-        <key>ru</key>
-        <value>ОшибкаЧтения</value>
-      </title>
-      <id>44</id>
-      <valueType>
-        <types>Boolean</types>
-      </valueType>
-      <view>
-        <common>true</common>
-      </view>
-      <edit>
-        <common>true</common>
-      </edit>
-    </columns>
   </attributes>
   <attributes>
     <name>ХранилищеВариантовОтчетовТаблица</name>
@@ -5191,23 +4902,6 @@
       <valueType>
         <types>Date</types>
         <dateQualifiers/>
-      </valueType>
-      <view>
-        <common>true</common>
-      </view>
-      <edit>
-        <common>true</common>
-      </edit>
-    </columns>
-    <columns>
-      <name>ОшибкаЧтения</name>
-      <title>
-        <key>ru</key>
-        <value>ОшибкаЧтения</value>
-      </title>
-      <id>51</id>
-      <valueType>
-        <types>Boolean</types>
       </valueType>
       <view>
         <common>true</common>
@@ -5351,23 +5045,6 @@
         <common>true</common>
       </edit>
     </columns>
-    <columns>
-      <name>ОшибкаЧтения</name>
-      <title>
-        <key>ru</key>
-        <value>ОшибкаЧтения</value>
-      </title>
-      <id>62</id>
-      <valueType>
-        <types>Boolean</types>
-      </valueType>
-      <view>
-        <common>true</common>
-      </view>
-      <edit>
-        <common>true</common>
-      </edit>
-    </columns>
   </attributes>
   <attributes>
     <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблица</name>
@@ -5495,23 +5172,6 @@
       <valueType>
         <types>Date</types>
         <dateQualifiers/>
-      </valueType>
-      <view>
-        <common>true</common>
-      </view>
-      <edit>
-        <common>true</common>
-      </edit>
-    </columns>
-    <columns>
-      <name>ОшибкаЧтения</name>
-      <title>
-        <key>ru</key>
-        <value>ОшибкаЧтения</value>
-      </title>
-      <id>69</id>
-      <valueType>
-        <types>Boolean</types>
       </valueType>
       <view>
         <common>true</common>
@@ -5655,23 +5315,6 @@
         <common>true</common>
       </edit>
     </columns>
-    <columns>
-      <name>ОшибкаЧтения</name>
-      <title>
-        <key>ru</key>
-        <value>ОшибкаЧтения</value>
-      </title>
-      <id>76</id>
-      <valueType>
-        <types>Boolean</types>
-      </valueType>
-      <view>
-        <common>true</common>
-      </view>
-      <edit>
-        <common>true</common>
-      </edit>
-    </columns>
   </attributes>
   <attributes>
     <name>ДеревоМетаданных</name>
@@ -5785,10 +5428,10 @@
     </columns>
   </attributes>
   <attributes>
-    <name>КлючОбъекта</name>
+    <name>КлючОбъектаФильтр</name>
     <title>
       <key>ru</key>
-      <value>КлючОбъекта</value>
+      <value>Ключ объекта</value>
     </title>
     <id>14</id>
     <valueType>
@@ -5805,10 +5448,10 @@
     </edit>
   </attributes>
   <attributes>
-    <name>КлючНастроек</name>
+    <name>КлючНастроекФильтр</name>
     <title>
       <key>ru</key>
-      <value>КлючНастроек</value>
+      <value>Ключ настроек</value>
     </title>
     <id>15</id>
     <valueType>
@@ -5965,6 +5608,23 @@
         <precision>6</precision>
         <nonNegative>true</nonNegative>
       </numberQualifiers>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ЕстьДатаИзменения</name>
+    <title>
+      <key>ru</key>
+      <value>Есть дата изменения</value>
+    </title>
+    <id>87</id>
+    <valueType>
+      <types>Boolean</types>
     </valueType>
     <view>
       <common>true</common>

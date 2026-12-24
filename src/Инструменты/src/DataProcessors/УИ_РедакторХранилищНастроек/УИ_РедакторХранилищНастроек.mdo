@@ -24,6 +24,15 @@
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>
   </forms>
+  <forms uuid="65d26150-b045-4e2a-950e-a4df9b1e7b4c">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
   <commands uuid="0bb27423-f825-4370-ab90-4e119672e730">
     <name>РедакторХранилищНастроек</name>
     <synonym>
