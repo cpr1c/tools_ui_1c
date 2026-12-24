@@ -1012,6 +1012,31 @@
             <name>ХранилищеОбщихНастроекТаблицаКоманднаяПанель</name>
             <id>22</id>
             <items xsi:type="form:Button">
+              <name>ХранилищеОбщихНастроекТаблицаДобавитьНастройку</name>
+              <id>449</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ХранилищеОбщихНастроекТаблицаДобавитьНастройкуРасширеннаяПодсказка</name>
+                <id>450</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <commandName>Form.Command.ДобавитьНастройку</commandName>
+              <representation>Auto</representation>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <placementArea>UserCmds</placementArea>
+              <representationInContextMenu>Auto</representationInContextMenu>
+            </items>
+            <items xsi:type="form:Button">
               <name>ХранилищеОбщихНастроекТаблицаОбновить</name>
               <id>389</id>
               <visible>true</visible>
@@ -1517,6 +1542,31 @@
           <autoCommandBar>
             <name>ХранилищеСистемныхНастроекТаблицаКоманднаяПанель</name>
             <id>56</id>
+            <items xsi:type="form:Button">
+              <name>ХранилищеСистемныхНастроекТаблицаДобавитьНастройку</name>
+              <id>451</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ХранилищеСистемныхНастроекТаблицаДобавитьНастройкуРасширеннаяПодсказка</name>
+                <id>452</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <commandName>Form.Command.ДобавитьНастройку</commandName>
+              <representation>Auto</representation>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <placementArea>UserCmds</placementArea>
+              <representationInContextMenu>Auto</representationInContextMenu>
+            </items>
             <items xsi:type="form:Button">
               <name>ХранилищеСистемныхНастроекТаблицаОбновить</name>
               <id>393</id>
@@ -2024,6 +2074,31 @@
             <name>ХранилищеПользовательскихНастроекОтчетовТаблицаКоманднаяПанель</name>
             <id>90</id>
             <items xsi:type="form:Button">
+              <name>ХранилищеПользовательскихНастроекОтчетовТаблицаДобавитьНастройку</name>
+              <id>453</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ХранилищеПользовательскихНастроекОтчетовТаблицаДобавитьНастройкуРасширеннаяПодсказка</name>
+                <id>454</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <commandName>Form.Command.ДобавитьНастройку</commandName>
+              <representation>Auto</representation>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <placementArea>UserCmds</placementArea>
+              <representationInContextMenu>Auto</representationInContextMenu>
+            </items>
+            <items xsi:type="form:Button">
               <name>ХранилищеПользовательскихНастроекОтчетовТаблицаОбновить</name>
               <id>405</id>
               <visible>true</visible>
@@ -2527,6 +2602,31 @@
           <autoCommandBar>
             <name>ХранилищеВариантовОтчетовТаблицаКоманднаяПанель</name>
             <id>124</id>
+            <items xsi:type="form:Button">
+              <name>ХранилищеВариантовОтчетовТаблицаДобавитьНастройку</name>
+              <id>455</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ХранилищеВариантовОтчетовТаблицаДобавитьНастройкуРасширеннаяПодсказка</name>
+                <id>456</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <commandName>Form.Command.ДобавитьНастройку</commandName>
+              <representation>Auto</representation>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <placementArea>UserCmds</placementArea>
+              <representationInContextMenu>Auto</representationInContextMenu>
+            </items>
             <items xsi:type="form:Button">
               <name>ХранилищеВариантовОтчетовТаблицаОбновить</name>
               <id>409</id>
@@ -3034,6 +3134,31 @@
             <name>ХранилищеНастроекДанныхФормТаблицаКоманднаяПанель</name>
             <id>158</id>
             <items xsi:type="form:Button">
+              <name>ХранилищеНастроекДанныхФормТаблицаДобавитьНастройку</name>
+              <id>457</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ХранилищеНастроекДанныхФормТаблицаДобавитьНастройкуРасширеннаяПодсказка</name>
+                <id>458</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <commandName>Form.Command.ДобавитьНастройку</commandName>
+              <representation>Auto</representation>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <placementArea>UserCmds</placementArea>
+              <representationInContextMenu>Auto</representationInContextMenu>
+            </items>
+            <items xsi:type="form:Button">
               <name>ХранилищеНастроекДанныхФормТаблицаОбновить</name>
               <id>421</id>
               <visible>true</visible>
@@ -3537,6 +3662,31 @@
           <autoCommandBar>
             <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаКоманднаяПанель</name>
             <id>192</id>
+            <items xsi:type="form:Button">
+              <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаДобавитьНастройку</name>
+              <id>459</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаДобавитьНастройкуРасширеннаяПодсказка</name>
+                <id>460</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <commandName>Form.Command.ДобавитьНастройку</commandName>
+              <representation>Auto</representation>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <placementArea>UserCmds</placementArea>
+              <representationInContextMenu>Auto</representationInContextMenu>
+            </items>
             <items xsi:type="form:Button">
               <name>ХранилищеПользовательскихНастроекДинамическихСписковТаблицаОбновить</name>
               <id>429</id>
@@ -4043,6 +4193,31 @@
           <autoCommandBar>
             <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаКоманднаяПанель</name>
             <id>226</id>
+            <items xsi:type="form:Button">
+              <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаДобавитьНастройку</name>
+              <id>461</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаДобавитьНастройкуРасширеннаяПодсказка</name>
+                <id>462</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <commandName>Form.Command.ДобавитьНастройку</commandName>
+              <representation>Auto</representation>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <placementArea>UserCmds</placementArea>
+              <representationInContextMenu>Auto</representationInContextMenu>
+            </items>
             <items xsi:type="form:Button">
               <name>ХранилищеВнешнихДанныхНавигационныхСсылокТаблицаОбновить</name>
               <id>433</id>
@@ -5670,6 +5845,27 @@
         <name>УдалитьНастройку</name>
       </handler>
     </action>
+  </formCommands>
+  <formCommands>
+    <name>ДобавитьНастройку</name>
+    <title>
+      <key>ru</key>
+      <value>Добавить</value>
+    </title>
+    <id>5</id>
+    <use>
+      <common>true</common>
+    </use>
+    <picture xsi:type="core:PictureRef">
+      <picture>StdPicture.CreateListItem</picture>
+    </picture>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>ДобавитьНастройку</name>
+      </handler>
+    </action>
+    <representation>TextPicture</representation>
+    <currentRowUse>Auto</currentRowUse>
   </formCommands>
   <commandInterface>
     <navigationPanel/>
