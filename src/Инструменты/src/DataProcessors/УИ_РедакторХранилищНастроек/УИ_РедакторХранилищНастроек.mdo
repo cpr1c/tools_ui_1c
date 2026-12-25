@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3d42b684-d251-465c-9834-513f2c21645a">
+  <producedTypes>
+    <objectType typeId="a2fda6da-51b7-408f-ba7b-f60ba871dbb2" valueTypeId="d548970a-07b8-4265-9494-97e024dc0258"/>
+    <managerType typeId="11ac5ee5-c14d-42bc-aa1d-feeb0a74a1a4" valueTypeId="c559d96a-002b-44f0-ac70-b62f9dc0e712"/>
+  </producedTypes>
+  <name>УИ_РедакторХранилищНастроек</name>
+  <synonym>
+    <key>ru</key>
+    <value>Редактор хранилищ настроек [УИ]</value>
+  </synonym>
+  <defaultForm>DataProcessor.УИ_РедакторХранилищНастроек.Form.Форма</defaultForm>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="49fb2865-63ef-4c88-8b3b-e0664d0590fe">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="65d26150-b045-4e2a-950e-a4df9b1e7b4c">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="0bb27423-f825-4370-ab90-4e119672e730">
+    <name>РедакторХранилищНастроек</name>
+    <synonym>
+      <key>ru</key>
+      <value>Редактор хранилищ настроек [УИ]</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:DataProcessor>

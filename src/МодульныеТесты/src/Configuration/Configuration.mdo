@@ -28,6 +28,7 @@
   <commonTemplates>CommonTemplate.УИТ_ТестоваяКартинка</commonTemplates>
   <commonModules>CommonModule.УИТ_ТестГенераторКода</commonModules>
   <commonModules>CommonModule.УИТ_ТестОтчеты</commonModules>
+  <commonModules>CommonModule.УИТ_ТестУниверсальныеКоллекции</commonModules>
   <exchangePlans>ExchangePlan.УИТ_ТестПланОбмена</exchangePlans>
   <catalogs>Catalog.УИТ_ТестСправочник</catalogs>
   <documents>Document.УИТ_ТестДокумент</documents>
