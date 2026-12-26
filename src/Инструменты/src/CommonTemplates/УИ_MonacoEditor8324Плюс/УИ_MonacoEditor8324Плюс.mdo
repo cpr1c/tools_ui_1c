@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d4a1623a-e7d9-4f49-ac8e-97786d1d93a8">
+  <name>УИ_MonacoEditor8324Плюс</name>
+  <synonym>
+    <key>ru</key>
+    <value>Monaco editor 8.3.24+</value>
+  </synonym>
+  <templateType>BinaryData</templateType>
+</mdclass:CommonTemplate>
