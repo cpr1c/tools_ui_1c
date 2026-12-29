@@ -43,7 +43,9 @@ param(
 
     [Nullable[int]]$DelayMs = $null,
     [switch]$ResizeOnly,
-    [switch]$Calibrate
+    [switch]$Calibrate,
+    [switch]$Dialog,
+    [switch]$SendEnter
 )
 
 $ErrorActionPreference = "Stop"
@@ -82,10 +84,18 @@ if ($ConfigPath -and (Test-Path $ConfigPath)) {
 
 $targetWidth  = if ($null -ne $Width)      { [int]$Width }      else { [int]$cfg.width }
 $targetHeight = if ($null -ne $Height)     { [int]$Height }     else { [int]$cfg.height }
-$cTop         = if ($null -ne $CropTop)    { [int]$CropTop }    else { [int]$cfg.cropTop }
-$cLeft        = if ($null -ne $CropLeft)   { [int]$CropLeft }   else { [int]$cfg.cropLeft }
-$cRight       = if ($null -ne $CropRight)  { [int]$CropRight }  else { [int]$cfg.cropRight }
-$cBottom      = if ($null -ne $CropBottom) { [int]$CropBottom } else { [int]$cfg.cropBottom }
+if ($Dialog) {
+    $cTop    = if ($null -ne $CropTop)    { [int]$CropTop }    else { 0 }
+    $cLeft   = if ($null -ne $CropLeft)   { [int]$CropLeft }   else { 0 }
+    $cRight  = if ($null -ne $CropRight)  { [int]$CropRight }  else { 0 }
+    $cBottom = if ($null -ne $CropBottom) { [int]$CropBottom } else { 0 }
+}
+else {
+    $cTop    = if ($null -ne $CropTop)    { [int]$CropTop }    else { [int]$cfg.cropTop }
+    $cLeft   = if ($null -ne $CropLeft)   { [int]$CropLeft }   else { [int]$cfg.cropLeft }
+    $cRight  = if ($null -ne $CropRight)  { [int]$CropRight }  else { [int]$cfg.cropRight }
+    $cBottom = if ($null -ne $CropBottom) { [int]$CropBottom } else { [int]$cfg.cropBottom }
+}
 $procName     = if (-not [string]::IsNullOrWhiteSpace($ProcessName)) { $ProcessName } else { [string]$cfg.processName }
 $waitMs       = if ($null -ne $DelayMs)    { [int]$DelayMs }    else { [int]$cfg.delayMs }
 
@@ -240,6 +250,14 @@ if ($targetHwnd -eq [IntPtr]::Zero) {
 }
 if ($targetHwnd -eq [IntPtr]::Zero) {
     $targetHwnd = $windows[0]
+}
+
+if ($SendEnter) {
+    [void][Win32Capture]::SetForegroundWindow($targetHwnd)
+    Start-Sleep -Milliseconds 150
+    [System.Windows.Forms.SendKeys]::SendWait("{ENTER}")
+    Start-Sleep -Milliseconds $waitMs
+    exit 0
 }
 
 # Выводим окно из свернутого/развернутого состояния и активируем
