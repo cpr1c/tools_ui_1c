@@ -50,7 +50,9 @@ $ErrorActionPreference = "Stop"
 
 if ([string]::IsNullOrWhiteSpace($ConfigPath)) {
     $scriptDir = if ($PSScriptRoot) { $PSScriptRoot } else { Split-Path -Parent $MyInvocation.MyCommand.Path }
-    $ConfigPath = Join-Path $scriptDir "capture-config.json"
+    $localConfig = Join-Path $scriptDir "capture-config.json"
+    $exampleConfig = Join-Path $scriptDir "capture-config.example.json"
+    $ConfigPath = if (Test-Path $localConfig) { $localConfig } else { $exampleConfig }
 }
 
 if (-not [System.IO.Path]::IsPathRooted($OutputPath)) {

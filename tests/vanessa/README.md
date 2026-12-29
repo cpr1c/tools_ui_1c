@@ -6,8 +6,8 @@
 
 - `features/metadata-navigator-screenshots.feature` — сценарий прохода по всему функционалу `УИ_НавигаторПоМетаданным`
 - `scripts/capture-window.ps1` — PowerShell-утилита для Windows: автоматически подбирает размер окна `1cv8c` с запасом под панели/вкладки 1С (`1280 + CropLeft + CropRight` × `720 + CropTop + CropBottom`) и обрезает итоговый PNG ровно до **1280 × 720**
-- `scripts/capture-config.json` — единый конфиг разрешения (`width`, `height`) и отступов обрезки (`cropTop`, `cropLeft`, `cropRight`, `cropBottom`)
-- `vanessa-params.json` — шаблон параметров запуска Vanessa Automation (`VBParams.json`)
+- `scripts/capture-config.example.json` — пример конфига разрешения (`width`, `height`) и отступов обрезки (`cropTop`, `cropLeft`, `cropRight`, `cropBottom`); для локальной настройки скопируйте в `capture-config.json` (в `.gitignore`)
+- `vanessa-params.example.json` — пример параметров запуска Vanessa Automation (`VBParams.json`); для локальной настройки скопируйте в `vanessa-params.json` (в `.gitignore`)
 
 ## Калибровка обрезки панелей 1С под 1280 × 720
 
@@ -24,7 +24,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File tests/vanessa/scripts/captur
 3. Откройте два созданных файла:
    - `build/calibrate-preview-calibrate.png` — полное окно 1С с красной рамкой области обрезки и пиксельной линейкой по краям;
    - `build/calibrate-preview.png` — итоговый обрезанный кадр ровно `1280×720`.
-4. Подправьте `cropTop`, `cropLeft`, `cropRight`, `cropBottom` в `tests/vanessa/scripts/capture-config.json` и повторите шаг 2 до идеального попадания. Все шаги `.feature`-сценария автоматически используют эти значения.
+4. Скопируйте `tests/vanessa/scripts/capture-config.example.json` в `tests/vanessa/scripts/capture-config.json` (файл в `.gitignore`), подправьте `cropTop`, `cropLeft`, `cropRight`, `cropBottom` по линейке и повторите шаг 2 до идеального попадания. Если `capture-config.json` не создан, скрипт использует значения по умолчанию из `capture-config.example.json`.
 
 ## Требования
 
@@ -34,7 +34,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File tests/vanessa/scripts/captur
 
 ## Настройка перед запуском
 
-1. В `vanessa-params.json` укажите путь к вашей базе (`ПутьКИнфобазе`) и учётные данные (`ДопПараметры`).
+1. Скопируйте `tests/vanessa/vanessa-params.example.json` в `tests/vanessa/vanessa-params.json` (файл в `.gitignore`) и укажите путь к вашей базе (`ПутьКИнфобазе`) и учётные данные (`ДопПараметры`).
 2. В секции `Контекст` файла `features/metadata-navigator-screenshots.feature` подставьте имена показательных объектов из вашей базы:
    - `ИмяСправочника`
    - `ИмяДокумента`

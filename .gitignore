@@ -6,3 +6,5 @@ build/
 .code-index/
 plans/
 /.project
+tests/vanessa/vanessa-params.json
+tests/vanessa/scripts/capture-config.json
