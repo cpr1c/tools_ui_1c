@@ -194,17 +194,24 @@ if ($windowVisibleWidth -gt $screenBounds.Width -or $windowVisibleHeight -gt $sc
         $windowVisibleWidth, $windowVisibleHeight, $screenBounds.Width, $screenBounds.Height)
 }
 
-$processes = Get-Process -Name $procName -ErrorAction SilentlyContinue
-if (-not $processes -and $procName -eq "1cv8c") {
-    $processes = Get-Process -Name "1cv8" -ErrorAction SilentlyContinue
-}
-if (-not $processes) {
+$cimProcs = Get-CimInstance Win32_Process -Filter "Name='1cv8c.exe' OR Name='1cv8.exe'" -ErrorAction SilentlyContinue
+if (-not $cimProcs) {
     throw "Не найден процесс клиента 1С ('$procName' или '1cv8')."
 }
 
+# Если запущен TestClient (Vanessa Automation), выбираем именно его окно, чтобы не путать с TestManager или другими сеансами 1С
+$testClientProcs = @($cimProcs | Where-Object { $_.CommandLine -match '(/|-)TestClient\b' })
+if ($testClientProcs.Count -gt 0) {
+    $selectedProcs = $testClientProcs
+}
+else {
+    $nonManagerProcs = @($cimProcs | Where-Object { $_.CommandLine -notmatch '(/|-)TestManager\b' -and $_.CommandLine -notmatch '\bDESIGNER\b' })
+    $selectedProcs = if ($nonManagerProcs.Count -gt 0) { $nonManagerProcs } else { $cimProcs }
+}
+
 $pids = New-Object 'System.Collections.Generic.HashSet[uint32]'
-foreach ($p in $processes) {
-    [void]$pids.Add([uint32]$p.Id)
+foreach ($p in $selectedProcs) {
+    [void]$pids.Add([uint32]$p.ProcessId)
 }
 
 $windows = [Win32Capture]::FindWindowsByProcessIds($pids)
