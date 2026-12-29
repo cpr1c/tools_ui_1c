@@ -29,7 +29,7 @@ param(
     [Parameter(Mandatory = $true)]
     [string]$OutputPath,
 
-    [string]$ConfigPath = (Join-Path $PSScriptRoot "capture-config.json"),
+    [string]$ConfigPath = "",
 
     [Nullable[int]]$Width = $null,
     [Nullable[int]]$Height = $null,
@@ -47,6 +47,15 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
+
+if ([string]::IsNullOrWhiteSpace($ConfigPath)) {
+    $scriptDir = if ($PSScriptRoot) { $PSScriptRoot } else { Split-Path -Parent $MyInvocation.MyCommand.Path }
+    $ConfigPath = Join-Path $scriptDir "capture-config.json"
+}
+
+if (-not [System.IO.Path]::IsPathRooted($OutputPath)) {
+    $OutputPath = [System.IO.Path]::GetFullPath((Join-Path (Get-Location).Path $OutputPath))
+}
 
 # Загружаем значения по умолчанию из capture-config.json
 $cfg = @{
