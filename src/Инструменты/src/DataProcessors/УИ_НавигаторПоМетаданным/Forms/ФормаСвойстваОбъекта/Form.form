@@ -584,7 +584,7 @@
       </contextMenu>
       <representation>Tree</representation>
       <readOnly>true</readOnly>
-      <width>30</width>
+      <width>36</width>
       <autoMaxHeight>true</autoMaxHeight>
       <autoMaxRowsCount>true</autoMaxRowsCount>
       <header>true</header>
@@ -909,6 +909,7 @@
           </contextMenu>
           <representation>Tree</representation>
           <readOnly>true</readOnly>
+          <width>70</width>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
           <autoMaxRowsCount>true</autoMaxRowsCount>
@@ -1667,6 +1668,7 @@
             <autoFill>true</autoFill>
           </contextMenu>
           <readOnly>true</readOnly>
+          <width>70</width>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
           <autoMaxRowsCount>true</autoMaxRowsCount>
@@ -2874,6 +2876,7 @@
           </contextMenu>
           <representation>Tree</representation>
           <readOnly>true</readOnly>
+          <width>70</width>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
           <autoMaxRowsCount>true</autoMaxRowsCount>
@@ -3467,6 +3470,7 @@
             <autoFill>true</autoFill>
           </contextMenu>
           <readOnly>true</readOnly>
+          <width>70</width>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
           <autoMaxRowsCount>true</autoMaxRowsCount>
@@ -3813,6 +3817,7 @@
             <autoFill>true</autoFill>
           </contextMenu>
           <readOnly>true</readOnly>
+          <width>70</width>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
           <autoMaxRowsCount>true</autoMaxRowsCount>
@@ -4189,6 +4194,7 @@
           </contextMenu>
           <representation>Tree</representation>
           <readOnly>true</readOnly>
+          <width>70</width>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
           <autoMaxRowsCount>true</autoMaxRowsCount>
@@ -6348,6 +6354,7 @@
           </contextMenu>
           <representation>Tree</representation>
           <readOnly>true</readOnly>
+          <width>70</width>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
           <autoMaxRowsCount>true</autoMaxRowsCount>
