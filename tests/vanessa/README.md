@@ -34,15 +34,10 @@ powershell -NoProfile -ExecutionPolicy Bypass -File tests/vanessa/scripts/captur
 
 ## Настройка перед запуском
 
-1. Скопируйте `tests/vanessa/vanessa-params.example.json` в `tests/vanessa/vanessa-params.json` (файл в `.gitignore`) и укажите путь к вашей базе (`ПутьКИнфобазе`) и учётные данные (`ДопПараметры`).
-2. В секции `Контекст` файла `features/metadata-navigator-screenshots.feature` подставьте имена показательных объектов из вашей базы:
-   - `ИмяСправочника`
-   - `ИмяДокумента`
-   - `ИмяКонстанты`
-   - `ИмяРегистраНакопления`
-   - `ИмяРоли`
-   - `ИмяПодсистемы`
-3. Убедитесь, что в `conf.cfg` отключена защита от опасных действий для тестовой базы (`DisableUnsafeActionProtection=.*`), иначе модальный диалог остановит сценарий.
+1. Скопируйте `tests/vanessa/vanessa-params.example.json` в `tests/vanessa/vanessa-params.json` (файл в `.gitignore`):
+   - в `КлиентыТестирования` укажите путь к вашей базе (`ПутьКИнфобазе`) и учётные данные (`ДопПараметры`);
+   - в секции `GlobalVars` подставьте имена показательных объектов вашей конфигурации (`ИмяСправочника`, `ИмяДокумента`, `ИмяКонстанты`, `ИмяРегистраНакопления`, `ИмяРоли`, `ИмяПодсистемы`). Сам `.feature`-файл править не нужно.
+2. Убедитесь, что в `conf.cfg` отключена защита от опасных действий для тестовой базы (`DisableUnsafeActionProtection=.*`), иначе модальный диалог остановит сценарий.
 
 ## Запуск на Windows (локально)
 
@@ -53,8 +48,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File tests/vanessa/scripts/captur
   /F"./build/demo-db" `
   /N"Администратор" `
   /TestManager `
-  /Execute "C:\tools\vanessa-automation\vanessa-automation-single.epf" `
-  /C"StartFeaturePlayer;VBParams=./tests/vanessa/vanessa-params.json" `
+  /Execute "./build/vanessa/vanessa-automation-single.epf" `
+  /C"StartFeaturePlayer;VAParams=./tests/vanessa/vanessa-params.json" `
   /DisableStartupDialogs /DisableStartupMessages
 ```
 
