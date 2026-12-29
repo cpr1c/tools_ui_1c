@@ -1,0 +1,10 @@
+{
+  "width": 1280,
+  "height": 720,
+  "cropTop": 96,
+  "cropLeft": 2,
+  "cropRight": 2,
+  "cropBottom": 2,
+  "processName": "1cv8c",
+  "delayMs": 400
+}

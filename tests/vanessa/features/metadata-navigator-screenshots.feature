@@ -26,9 +26,9 @@
 
 Сценарий: Проход по всему функционалу УИ_НавигаторПоМетаданным и сохранение скриншотов
 
-	# 1. Подключение к TestClient и фиксация размера окна 1280x720
+	# 1. Подключение к TestClient и фиксация размера окна (размер и обрезка задаются в scripts/capture-config.json)
 	Дано Я открываю новый TestClient "ЭтотКлиент"
-	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "tmp.png" -Width 1280 -Height 720 -ResizeOnly'
+	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "tmp.png" -ResizeOnly'
 
 	# 2. Открытие Навигатора по метаданным и общий вид (overview)
 	Когда Я перехожу по навигационной ссылке "e1cib/app/Обработка.УИ_НавигаторПоМетаданным"
@@ -42,7 +42,7 @@
 		| 'Документы' |
 	И в таблице "ДеревоОбъектовМетаданных" я разворачиваю текущую строку
 	И пауза 1
-	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-overview.png" -Width 1280 -Height 720'
+	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-overview.png"'
 
 	# 3. Добавление в избранное и поиск по дереву метаданных
 	Когда в таблице "ДеревоОбъектовМетаданных" я перехожу к строке:
@@ -52,7 +52,7 @@
 	И в поле с именем "СтрокаПоискаОбъектов" я ввожу текст "$ИмяДокумента$"
 	И я нажимаю на клавишу "Enter"
 	И пауза 1
-	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-search.png" -Width 1280 -Height 720'
+	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-search.png"'
 
 	# Сбрасываем поиск
 	Когда в поле с именем "СтрокаПоискаОбъектов" я ввожу текст ""
@@ -62,7 +62,7 @@
 	Когда я нажимаю на кнопку с именем "ОткрытьОтборКонфигураций"
 	Тогда открылось окно "Отбор конфигураций*"
 	И пауза 1
-	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-configurations.png" -Width 1280 -Height 720'
+	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-configurations.png"'
 	И я нажимаю на кнопку с именем "Закрыть"
 
 	# 5. Отбор по подсистемам (ФормаОтборПоПодсистемам)
@@ -70,7 +70,7 @@
 	Когда я нажимаю на кнопку с именем "ОткрытьОтборПоПодсистемам"
 	Тогда открылось окно "Отбор по подсистемам*"
 	И пауза 1
-	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-subsystems.png" -Width 1280 -Height 720'
+	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-subsystems.png"'
 	И я нажимаю на кнопку с именем "Закрыть"
 
 	# 6. Карточка свойств объекта метаданных — на примере справочника/документа
@@ -86,32 +86,32 @@
 	# 6.1. Вкладка «Свойства» (СтраницаСвойства)
 	Когда я перехожу к закладке с именем "СтраницаСвойства"
 	И пауза 1
-	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties.png" -Width 1280 -Height 720'
+	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties.png"'
 
 	# 6.2. Вкладка «Используется в» (СтраницаОбратныеСвязи)
 	Когда я перехожу к закладке с именем "СтраницаОбратныеСвязи"
 	И пауза 1
-	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties-usage.png" -Width 1280 -Height 720'
+	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties-usage.png"'
 
 	# 6.3. Вкладка «Роли» (СтраницаРоли)
 	Когда я перехожу к закладке с именем "СтраницаРоли"
 	И пауза 1
-	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties-roles.png" -Width 1280 -Height 720'
+	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties-roles.png"'
 
 	# 6.4. Вкладка «Пользователи» (СтраницаПользователи)
 	Когда я перехожу к закладке с именем "СтраницаПользователи"
 	И пауза 1
-	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties-users.png" -Width 1280 -Height 720'
+	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties-users.png"'
 
 	# 6.5. Вкладка «Данные базы» (СтраницаДанныеБазы)
 	Когда я перехожу к закладке с именем "СтраницаДанныеБазы"
 	И пауза 1
-	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties-db.png" -Width 1280 -Height 720'
+	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties-db.png"'
 
 	# 6.6. Вкладка «Расширения» (СтраницаРасширения)
 	Когда я перехожу к закладке с именем "СтраницаРасширения"
 	И пауза 1
-	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties-extensions.png" -Width 1280 -Height 720'
+	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties-extensions.png"'
 
 	И я закрываю текущее окно
 
@@ -128,7 +128,7 @@
 	Тогда открылось окно "Свойства:*"
 	Когда я перехожу к закладке с именем "СтраницаЗначение"
 	И пауза 1
-	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties-constant.png" -Width 1280 -Height 720'
+	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties-constant.png"'
 	И я закрываю текущее окно
 
 	# 7.2. Роль — вкладка «Права» (СтраницаПраваРоли)
@@ -142,7 +142,7 @@
 	Тогда открылось окно "Свойства:*"
 	Когда я перехожу к закладке с именем "СтраницаПраваРоли"
 	И пауза 1
-	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties-role-rights.png" -Width 1280 -Height 720'
+	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties-role-rights.png"'
 	И я закрываю текущее окно
 
 	# 7.3. Подсистема — вкладка «Состав» (СтраницаЭлементыСостава)
@@ -156,7 +156,7 @@
 	Тогда открылось окно "Свойства:*"
 	Когда я перехожу к закладке с именем "СтраницаЭлементыСостава"
 	И пауза 1
-	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties-composition.png" -Width 1280 -Height 720'
+	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties-composition.png"'
 	И я закрываю текущее окно
 
 	# 7.4. Регистр накопления — вкладка «Управление итогами» (СтраницаУправлениеИтогами)
@@ -170,5 +170,5 @@
 	Тогда открылось окно "Свойства:*"
 	Когда я перехожу к закладке с именем "СтраницаУправлениеИтогами"
 	И пауза 1
-	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties-totals.png" -Width 1280 -Height 720'
+	И Я выполняю команду ОС 'powershell -NoProfile -ExecutionPolicy Bypass -File "$СкриптСкриншота$" -OutputPath "$КаталогСкриншотов$/metadata-navigator-properties-totals.png"'
 	И я закрываю текущее окно

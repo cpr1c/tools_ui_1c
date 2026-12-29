@@ -1,11 +1,23 @@
 <#
 .SYNOPSIS
-    Устанавливает размер окна клиента 1С (1cv8c / 1cv8) ровно в 1280x720 и сохраняет скриншот в PNG.
+    Устанавливает размер окна клиента 1С так, чтобы рабочая область инструмента после обрезки
+    панелей/вкладок имела точное разрешение Width x Height (по умолчанию 1280x720), и сохраняет PNG.
 
 .DESCRIPTION
-    Скрипт предназначен для вызова из сценариев Vanessa Automation (или вручную) на Windows.
-    Учитывает DPI-масштабирование (Per-Monitor V2) и невидимые тени/рамки DWM Windows 10/11,
-    чтобы итоговый PNG имел точное разрешение Width x Height (по умолчанию 1280x720).
+    Размер видимой части окна 1С рассчитывается автоматически:
+      WindowWidth  = Width  + CropLeft + CropRight
+      WindowHeight = Height + CropTop  + CropBottom
+
+    Значения по умолчанию читаются из scripts/capture-config.json и могут быть переопределены
+    параметрами командной строки.
+
+    Для быстрого подбора отступов используйте -Calibrate: скрипт сохранит полный снимок окна 1С
+    с красной рамкой области обрезки и координатной шкалой (рядом с OutputPath с суффиксом -calibrate.png)
+    и итоговый обрезанный PNG.
+
+.EXAMPLE
+    powershell -NoProfile -ExecutionPolicy Bypass -File tests/vanessa/scripts/capture-window.ps1 `
+        -OutputPath "build/test-crop.png" -Calibrate
 
 .EXAMPLE
     powershell -NoProfile -ExecutionPolicy Bypass -File tests/vanessa/scripts/capture-window.ps1 `
@@ -17,19 +29,60 @@ param(
     [Parameter(Mandatory = $true)]
     [string]$OutputPath,
 
-    [int]$Width = 1280,
-    [int]$Height = 720,
+    [string]$ConfigPath = (Join-Path $PSScriptRoot "capture-config.json"),
 
-    [string]$ProcessName = "1cv8c",
+    [Nullable[int]]$Width = $null,
+    [Nullable[int]]$Height = $null,
+    [Nullable[int]]$CropTop = $null,
+    [Nullable[int]]$CropLeft = $null,
+    [Nullable[int]]$CropRight = $null,
+    [Nullable[int]]$CropBottom = $null,
+
+    [string]$ProcessName = "",
     [string]$TitlePattern = "",
 
-    [int]$DelayMs = 400,
-    [switch]$ResizeOnly
+    [Nullable[int]]$DelayMs = $null,
+    [switch]$ResizeOnly,
+    [switch]$Calibrate
 )
 
 $ErrorActionPreference = "Stop"
 
+# Загружаем значения по умолчанию из capture-config.json
+$cfg = @{
+    width       = 1280
+    height      = 720
+    cropTop     = 96
+    cropLeft    = 2
+    cropRight   = 2
+    cropBottom  = 2
+    processName = "1cv8c"
+    delayMs     = 400
+}
+
+if ($ConfigPath -and (Test-Path $ConfigPath)) {
+    $jsonCfg = Get-Content -Path $ConfigPath -Encoding UTF8 -Raw | ConvertFrom-Json
+    foreach ($key in @("width", "height", "cropTop", "cropLeft", "cropRight", "cropBottom", "processName", "delayMs")) {
+        if ($null -ne $jsonCfg.$key) {
+            $cfg[$key] = $jsonCfg.$key
+        }
+    }
+}
+
+$targetWidth  = if ($null -ne $Width)      { [int]$Width }      else { [int]$cfg.width }
+$targetHeight = if ($null -ne $Height)     { [int]$Height }     else { [int]$cfg.height }
+$cTop         = if ($null -ne $CropTop)    { [int]$CropTop }    else { [int]$cfg.cropTop }
+$cLeft        = if ($null -ne $CropLeft)   { [int]$CropLeft }   else { [int]$cfg.cropLeft }
+$cRight       = if ($null -ne $CropRight)  { [int]$CropRight }  else { [int]$cfg.cropRight }
+$cBottom      = if ($null -ne $CropBottom) { [int]$CropBottom } else { [int]$cfg.cropBottom }
+$procName     = if (-not [string]::IsNullOrWhiteSpace($ProcessName)) { $ProcessName } else { [string]$cfg.processName }
+$waitMs       = if ($null -ne $DelayMs)    { [int]$DelayMs }    else { [int]$cfg.delayMs }
+
+$windowVisibleWidth  = $targetWidth + $cLeft + $cRight
+$windowVisibleHeight = $targetHeight + $cTop + $cBottom
+
 Add-Type -AssemblyName System.Drawing
+Add-Type -AssemblyName System.Windows.Forms
 
 Add-Type -TypeDefinition @"
 using System;
@@ -65,7 +118,7 @@ public static class Win32Capture
     [DllImport("user32.dll", CharSet = CharSet.Unicode)]
     public static extern int GetWindowText(IntPtr hWnd, StringBuilder lpString, int nMaxCount);
 
-    [DllImport("user32.dll", CharSet = CharSet.Unicode)]
+    [DllImport("user32.dll")]
     public static extern int GetWindowTextLength(IntPtr hWnd);
 
     [DllImport("user32.dll")]
@@ -123,12 +176,19 @@ public static class Win32Capture
 # DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2 = -4
 [void][Win32Capture]::SetProcessDpiAwarenessContext([IntPtr](-4))
 
-$processes = Get-Process -Name $ProcessName -ErrorAction SilentlyContinue
-if (-not $processes -and $ProcessName -eq "1cv8c") {
+$screenBounds = [System.Windows.Forms.Screen]::PrimaryScreen.WorkingArea
+if ($windowVisibleWidth -gt $screenBounds.Width -or $windowVisibleHeight -gt $screenBounds.Height) {
+    Write-Warning ("Расчетный размер окна 1С ({0}x{1}) превышает рабочую область экрана ({2}x{3}). " +
+        "Скройте лишние панели в 1С или уменьшите отступы в capture-config.json." -f
+        $windowVisibleWidth, $windowVisibleHeight, $screenBounds.Width, $screenBounds.Height)
+}
+
+$processes = Get-Process -Name $procName -ErrorAction SilentlyContinue
+if (-not $processes -and $procName -eq "1cv8c") {
     $processes = Get-Process -Name "1cv8" -ErrorAction SilentlyContinue
 }
 if (-not $processes) {
-    throw "Не найден процесс клиента 1С ('$ProcessName' или '1cv8')."
+    throw "Не найден процесс клиента 1С ('$procName' или '1cv8')."
 }
 
 $pids = New-Object 'System.Collections.Generic.HashSet[uint32]'
@@ -152,7 +212,6 @@ if (-not [string]::IsNullOrWhiteSpace($TitlePattern)) {
     }
 }
 if ($targetHwnd -eq [IntPtr]::Zero) {
-    # Исключаем окно TestManager/Vanessa, если их несколько
     foreach ($w in $windows) {
         $title = [Win32Capture]::GetTitle($w)
         if ($title -notlike "*Vanessa*") {
@@ -169,7 +228,7 @@ if ($targetHwnd -eq [IntPtr]::Zero) {
 [void][Win32Capture]::ShowWindow($targetHwnd, [Win32Capture]::SW_RESTORE)
 [void][Win32Capture]::SetForegroundWindow($targetHwnd)
 
-# Компенсируем невидимые рамки DWM, чтобы видимая часть окна была ровно Width x Height
+# Компенсируем невидимые рамки DWM, чтобы видимая часть окна была ровно windowVisibleWidth x windowVisibleHeight
 $winRect = New-Object Win32Capture+RECT
 $dwmRect = New-Object Win32Capture+RECT
 [void][Win32Capture]::GetWindowRect($targetHwnd, [ref]$winRect)
@@ -182,24 +241,34 @@ $hr = [Win32Capture]::DwmGetWindowAttribute(
 
 $extraW = 0
 $extraH = 0
+$leftPad = 0
+$topPad = 0
 if ($hr -eq 0) {
     $extraW = ($winRect.Right - $winRect.Left) - ($dwmRect.Right - $dwmRect.Left)
     $extraH = ($winRect.Bottom - $winRect.Top) - ($dwmRect.Bottom - $dwmRect.Top)
+    $leftPad = $dwmRect.Left - $winRect.Left
+    $topPad = $dwmRect.Top - $winRect.Top
 }
+
+# Позиционируем окно в верхний левый угол экрана (с компенсацией невидимой рамки), чтобы оно поместилось целиком
+$posX = [Math]::Max(0, $screenBounds.Left) - $leftPad
+$posY = [Math]::Max(0, $screenBounds.Top) - $topPad
 
 [void][Win32Capture]::SetWindowPos(
     $targetHwnd,
     [IntPtr]::Zero,
-    40,
-    40,
-    $Width + $extraW,
-    $Height + $extraH,
+    $posX,
+    $posY,
+    $windowVisibleWidth + $extraW,
+    $windowVisibleHeight + $extraH,
     [Win32Capture]::SWP_NOZORDER -bor [Win32Capture]::SWP_SHOWWINDOW
 )
 
-Start-Sleep -Milliseconds $DelayMs
+Start-Sleep -Milliseconds $waitMs
 
 if ($ResizeOnly) {
+    Write-Host ("Окно 1С выставлено в {0}x{1} (область обрезки {2}x{3}, отступы T={4} L={5} R={6} B={7})" -f `
+        $windowVisibleWidth, $windowVisibleHeight, $targetWidth, $targetHeight, $cTop, $cLeft, $cRight, $cBottom)
     exit 0
 }
 
@@ -215,19 +284,83 @@ if ($hr -ne 0) {
     [void][Win32Capture]::GetWindowRect($targetHwnd, [ref]$captureRect)
 }
 
-$capW = $captureRect.Right - $captureRect.Left
-$capH = $captureRect.Bottom - $captureRect.Top
+$actualW = $captureRect.Right - $captureRect.Left
+$actualH = $captureRect.Bottom - $captureRect.Top
 
 $outDir = Split-Path -Parent $OutputPath
 if ($outDir -and -not (Test-Path $outDir)) {
     New-Item -ItemType Directory -Force -Path $outDir | Out-Null
 }
 
-$bmp = New-Object System.Drawing.Bitmap($capW, $capH)
+# В режиме калибровки сохраняем полный снимок окна с красной рамкой области обрезки и метками
+if ($Calibrate) {
+    $calPath = [System.IO.Path]::Combine(
+        (Split-Path -Parent $OutputPath),
+        ([System.IO.Path]::GetFileNameWithoutExtension($OutputPath) + "-calibrate.png")
+    )
+    $fullBmp = New-Object System.Drawing.Bitmap($actualW, $actualH)
+    try {
+        $gfx = [System.Drawing.Graphics]::FromImage($fullBmp)
+        try {
+            $gfx.CopyFromScreen($captureRect.Left, $captureRect.Top, 0, 0, (New-Object System.Drawing.Size($actualW, $actualH)))
+
+            $pen = New-Object System.Drawing.Pen([System.Drawing.Color]::Red, 2)
+            $gridPen = New-Object System.Drawing.Pen([System.Drawing.Color]::FromArgb(140, 0, 120, 215), 1)
+            $font = New-Object System.Drawing.Font("Consolas", 10, [System.Drawing.FontStyle]::Bold)
+            $brush = New-Object System.Drawing.SolidBrush([System.Drawing.Color]::Red)
+            $bgBrush = New-Object System.Drawing.SolidBrush([System.Drawing.Color]::FromArgb(200, 255, 255, 255))
+
+            try {
+                # Линейка каждые 20px по верхнему и левому краю для точного подбора CropTop / CropLeft
+                for ($y = 20; $y -lt [Math]::Min($actualH, 260); $y += 20) {
+                    $gfx.DrawLine($gridPen, 0, $y, 35, $y)
+                    if ($y % 40 -eq 0) {
+                        $gfx.FillRectangle($bgBrush, 36, $y - 8, 34, 15)
+                        $gfx.DrawString("$y", $font, $brush, 37, $y - 8)
+                    }
+                }
+                for ($x = 20; $x -lt [Math]::Min($actualW, 320); $x += 20) {
+                    $gfx.DrawLine($gridPen, $x, 0, $x, 24)
+                    if ($x % 40 -eq 0) {
+                        $gfx.FillRectangle($bgBrush, $x - 12, 25, 34, 15)
+                        $gfx.DrawString("$x", $font, $brush, $x - 12, 25)
+                    }
+                }
+
+                # Красная рамка области обрезки
+                $gfx.DrawRectangle($pen, $cLeft, $cTop, $targetWidth - 1, $targetHeight - 1)
+                $info = "Window: ${actualW}x${actualH} | Crop: ${targetWidth}x${targetHeight} | T=$cTop L=$cLeft R=$cRight B=$cBottom"
+                $gfx.FillRectangle($bgBrush, $cLeft + 8, $cTop + 8, 560, 22)
+                $gfx.DrawString($info, $font, $brush, $cLeft + 12, $cTop + 11)
+            }
+            finally {
+                $pen.Dispose()
+                $gridPen.Dispose()
+                $font.Dispose()
+                $brush.Dispose()
+                $bgBrush.Dispose()
+            }
+        }
+        finally {
+            $gfx.Dispose()
+        }
+        $fullBmp.Save($calPath, [System.Drawing.Imaging.ImageFormat]::Png)
+        Write-Host "Сохранен калибровочный снимок ($($actualW)x$($actualH)): $calPath"
+    }
+    finally {
+        $fullBmp.Dispose()
+    }
+}
+
+# Снимаем ровно целевую область Width x Height с учетом отступов
+$cropX = $captureRect.Left + $cLeft
+$cropY = $captureRect.Top + $cTop
+
+$bmp = New-Object System.Drawing.Bitmap($targetWidth, $targetHeight)
 try {
     $gfx = [System.Drawing.Graphics]::FromImage($bmp)
     try {
-        $gfx.CopyFromScreen($captureRect.Left, $captureRect.Top, 0, 0, (New-Object System.Drawing.Size($capW, $capH)))
+        $gfx.CopyFromScreen($cropX, $cropY, 0, 0, (New-Object System.Drawing.Size($targetWidth, $targetHeight)))
     }
     finally {
         $gfx.Dispose()
@@ -238,4 +371,5 @@ finally {
     $bmp.Dispose()
 }
 
-Write-Host "Сохранен скриншот ($($capW)x$($capH)): $OutputPath"
+Write-Host ("Сохранен скриншот ({0}x{1}, окно {2}x{3}, отступы T={4} L={5} R={6} B={7}): {8}" -f `
+    $targetWidth, $targetHeight, $actualW, $actualH, $cTop, $cLeft, $cRight, $cBottom, $OutputPath)

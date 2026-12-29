@@ -5,8 +5,26 @@
 ## Структура
 
 - `features/metadata-navigator-screenshots.feature` — сценарий прохода по всему функционалу `УИ_НавигаторПоМетаданным`
-- `scripts/capture-window.ps1` — PowerShell-утилита для Windows: выставляет окну `1cv8c` точный размер `1280×720` (с учётом DPI и рамок DWM) и сохраняет PNG
+- `scripts/capture-window.ps1` — PowerShell-утилита для Windows: автоматически подбирает размер окна `1cv8c` с запасом под панели/вкладки 1С (`1280 + CropLeft + CropRight` × `720 + CropTop + CropBottom`) и обрезает итоговый PNG ровно до **1280 × 720**
+- `scripts/capture-config.json` — единый конфиг разрешения (`width`, `height`) и отступов обрезки (`cropTop`, `cropLeft`, `cropRight`, `cropBottom`)
 - `vanessa-params.json` — шаблон параметров запуска Vanessa Automation (`VBParams.json`)
+
+## Калибровка обрезки панелей 1С под 1280 × 720
+
+Чтобы на скриншотах осталась только рабочая область инструмента без заголовка окна, вкладок и боковых панелей 1С:
+
+1. Откройте `УИ_НавигаторПоМетаданным` в тонком клиенте `1cv8c` (рекомендуется скрыть панель разделов в настройках интерфейса тестового пользователя, чтобы окно помещалось на экране `1920×1080`).
+2. Запустите скрипт в режиме калибровки:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File tests/vanessa/scripts/capture-window.ps1 `
+  -OutputPath "build/calibrate-preview.png" -Calibrate
+```
+
+3. Откройте два созданных файла:
+   - `build/calibrate-preview-calibrate.png` — полное окно 1С с красной рамкой области обрезки и пиксельной линейкой по краям;
+   - `build/calibrate-preview.png` — итоговый обрезанный кадр ровно `1280×720`.
+4. Подправьте `cropTop`, `cropLeft`, `cropRight`, `cropBottom` в `tests/vanessa/scripts/capture-config.json` и повторите шаг 2 до идеального попадания. Все шаги `.feature`-сценария автоматически используют эти значения.
 
 ## Требования
 
