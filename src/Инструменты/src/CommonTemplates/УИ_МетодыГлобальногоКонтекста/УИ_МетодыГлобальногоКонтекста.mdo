@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d5c20cf4-c51f-45da-abc7-f5bf6a94f70f">
+  <name>УИ_МетодыГлобальногоКонтекста</name>
+  <synonym>
+    <key>ru</key>
+    <value>Методы глобального контекста</value>
+  </synonym>
+  <comment>JSON-словарь имён методов глобального контекста и их флагов (&quot;ВнешняяФункция&quot;/&quot;ВнешняяПроцедура&quot;). Загружается в конс_КомпиляцияКлиентСервер.</comment>
+  <templateType>TextDocument</templateType>
+</mdclass:CommonTemplate>

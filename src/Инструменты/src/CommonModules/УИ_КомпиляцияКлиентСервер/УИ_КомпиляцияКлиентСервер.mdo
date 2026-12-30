@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c55ec6d4-66f7-4689-b184-48161a170e0b">
+  <name>УИ_КомпиляцияКлиентСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Компиляция клиент сервер</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <server>true</server>
+</mdclass:CommonModule>

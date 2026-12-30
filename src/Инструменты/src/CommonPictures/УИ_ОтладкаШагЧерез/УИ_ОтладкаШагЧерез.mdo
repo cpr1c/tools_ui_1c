@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bbd84d64-61ff-4191-8604-ba32ccf84710">
+  <name>УИ_ОтладкаШагЧерез</name>
+  <synonym>
+    <key>ru</key>
+    <value>Шаг через</value>
+  </synonym>
+</mdclass:CommonPicture>

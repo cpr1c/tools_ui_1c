@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2ba45df0-27f6-4cd3-a2db-3a7baac33fb2">
+  <name>УИ_ТаблицаПереходовЛексера</name>
+  <synonym>
+    <key>ru</key>
+    <value>Таблица переходов лексера</value>
+  </synonym>
+  <comment>JSON с данными DFA лексера: токены, группы символов, переходы, финальные состояния</comment>
+  <templateType>TextDocument</templateType>
+</mdclass:CommonTemplate>

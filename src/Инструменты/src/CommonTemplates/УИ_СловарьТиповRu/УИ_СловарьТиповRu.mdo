@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="94f3db6a-ecb8-4e15-9987-9171e76443ff">
+  <name>УИ_СловарьТиповRu</name>
+  <synonym>
+    <key>ru</key>
+    <value>Словарь типов (Ru)</value>
+  </synonym>
+  <comment>JSON-словарь описания типов для русской локализации. Загружается в конс_СистемаТиповКлиентСервер.</comment>
+  <templateType>TextDocument</templateType>
+</mdclass:CommonTemplate>

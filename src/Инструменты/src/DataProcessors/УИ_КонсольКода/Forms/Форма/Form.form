@@ -1531,6 +1531,26 @@
         <common>true</common>
       </edit>
     </columns>
+    <columns>
+      <name>РежимВыполненияКода</name>
+      <title>
+        <key>ru</key>
+        <value>Режим выполнения кода</value>
+      </title>
+      <id>40</id>
+      <valueType>
+        <types>String</types>
+        <stringQualifiers>
+          <length>50</length>
+        </stringQualifiers>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
     <additionalColumns>
       <tablePath xsi:type="form:DataPath">
         <segments>Алгоритмы.Переменные</segments>

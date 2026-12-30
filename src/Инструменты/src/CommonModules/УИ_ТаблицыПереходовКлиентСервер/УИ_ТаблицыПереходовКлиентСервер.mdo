@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fd506d92-2dcf-40f9-870e-d3f510b55669">
+  <name>УИ_ТаблицыПереходовКлиентСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Таблицы переходов клиент сервер</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <server>true</server>
+</mdclass:CommonModule>

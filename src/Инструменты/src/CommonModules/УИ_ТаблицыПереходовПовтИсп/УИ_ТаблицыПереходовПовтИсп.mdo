@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d85a5bbd-17a9-4616-822d-138b683ef920">
+  <name>УИ_ТаблицыПереходовПовтИсп</name>
+  <synonym>
+    <key>ru</key>
+    <value>Таблицы переходов повторное использование</value>
+  </synonym>
+  <server>true</server>
+  <returnValuesReuse>DuringSession</returnValuesReuse>
+</mdclass:CommonModule>

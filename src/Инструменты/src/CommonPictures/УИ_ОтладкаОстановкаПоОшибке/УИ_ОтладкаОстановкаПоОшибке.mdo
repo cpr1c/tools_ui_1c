@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="147e1de1-6979-4958-a1a4-aec7a580dc3e">
+  <name>УИ_ОтладкаОстановкаПоОшибке</name>
+  <synonym>
+    <key>ru</key>
+    <value>Остановка по ошибке</value>
+  </synonym>
+</mdclass:CommonPicture>

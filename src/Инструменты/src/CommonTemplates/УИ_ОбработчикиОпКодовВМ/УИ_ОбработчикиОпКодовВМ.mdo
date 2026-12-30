@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9e77d377-1bf6-4651-9bb8-ad56b29e901a">
+  <name>УИ_ОбработчикиОпКодовВМ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обработчики опкодов ВМ</value>
+  </synonym>
+  <comment>JSON-словарь обработчиков опкодов виртуальной машины. Ключ — имя опкода, значение — строка BSL-кода для Выполнить. Загружается в конс_ВМ_КлиентСервер.</comment>
+  <templateType>TextDocument</templateType>
+</mdclass:CommonTemplate>

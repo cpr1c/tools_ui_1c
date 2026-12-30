@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a8de4c87-506f-47c6-a4a3-0b52adf095c7">
+  <name>УИ_ОтладкаПродолжить</name>
+  <synonym>
+    <key>ru</key>
+    <value>Продолжить отладку</value>
+  </synonym>
+</mdclass:CommonPicture>

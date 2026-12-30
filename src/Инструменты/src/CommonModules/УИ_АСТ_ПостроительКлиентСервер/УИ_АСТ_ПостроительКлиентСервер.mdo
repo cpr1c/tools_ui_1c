@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7eb676ed-1b89-4b99-8e73-9b497a59e24a">
+  <name>УИ_АСТ_ПостроительКлиентСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Построитель AST клиент сервер</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <server>true</server>
+</mdclass:CommonModule>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4fd444d7-fa45-479c-af58-924fd457be4e">
+  <name>УИ_ПросмотрЗначенийКлиентСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Просмотр значений клиент сервер</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <server>true</server>
+</mdclass:CommonModule>
