@@ -15,7 +15,7 @@
     "Ignore"
   ],
   "GlobalVars": {
-    "КаталогСкриншотов": "website/docs/tools/development-tools/metadata-navigator/img",
+    "КаталогДокументацииИнструментов": "website/docs/tools",
     "СкриптСкриншота": "tests/vanessa/scripts/capture-window.ps1",
     "ИмяСправочника": "Контрагенты",
     "ИмяДокумента": "РеализацияТоваровУслуг",
