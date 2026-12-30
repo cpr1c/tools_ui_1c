@@ -254,9 +254,9 @@ if ($targetHwnd -eq [IntPtr]::Zero) {
 
 if ($SendEnter) {
     [void][Win32Capture]::SetForegroundWindow($targetHwnd)
-    Start-Sleep -Milliseconds 150
+    Start-Sleep -Milliseconds 300
     [System.Windows.Forms.SendKeys]::SendWait("{TAB}")
-    Start-Sleep -Milliseconds $waitMs
+    Start-Sleep -Milliseconds ([Math]::Max(900, $waitMs))
     exit 0
 }
 
