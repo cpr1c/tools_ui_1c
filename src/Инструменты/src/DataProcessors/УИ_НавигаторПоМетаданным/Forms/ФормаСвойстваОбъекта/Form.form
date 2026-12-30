@@ -134,7 +134,7 @@
             <id>297</id>
             <title>
               <key>ru</key>
-              <value>Добавлен</value>
+              <value>Доб.</value>
             </title>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -179,7 +179,7 @@
             <key>ru</key>
             <value>Добавлен расширением</value>
           </title>
-          <width>9</width>
+          <width>5</width>
           <horizontalStretch>false</horizontalStretch>
           <extendedTooltip>
             <name>СоставГруппаДобавленРасширениемРасширеннаяПодсказка</name>
@@ -202,7 +202,7 @@
             <id>302</id>
             <title>
               <key>ru</key>
-              <value>Заимствован</value>
+              <value>Заим.</value>
             </title>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -247,7 +247,7 @@
             <key>ru</key>
             <value>Заимствован расширением</value>
           </title>
-          <width>12</width>
+          <width>6</width>
           <horizontalStretch>false</horizontalStretch>
           <extendedTooltip>
             <name>СоставГруппаЗаимствованРасширениемРасширеннаяПодсказка</name>
@@ -270,7 +270,7 @@
             <id>307</id>
             <title>
               <key>ru</key>
-              <value>Изменен</value>
+              <value>Изм.</value>
             </title>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -315,7 +315,7 @@
             <key>ru</key>
             <value>Изменен расширением</value>
           </title>
-          <width>9</width>
+          <width>5</width>
           <horizontalStretch>false</horizontalStretch>
           <extendedTooltip>
             <name>СоставГруппаИзмененРасширениемРасширеннаяПодсказка</name>
@@ -909,6 +909,7 @@
           </contextMenu>
           <representation>Tree</representation>
           <readOnly>true</readOnly>
+          <width>64</width>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
           <autoMaxRowsCount>true</autoMaxRowsCount>
@@ -1667,6 +1668,7 @@
             <autoFill>true</autoFill>
           </contextMenu>
           <readOnly>true</readOnly>
+          <width>64</width>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
           <autoMaxRowsCount>true</autoMaxRowsCount>
@@ -2052,7 +2054,7 @@
                   <id>331</id>
                   <title>
                     <key>ru</key>
-                    <value>Добавлен</value>
+                    <value>Доб.</value>
                   </title>
                   <visible>true</visible>
                   <enabled>true</enabled>
@@ -2097,7 +2099,7 @@
                   <key>ru</key>
                   <value>Добавлен расширением</value>
                 </title>
-                <width>9</width>
+                <width>5</width>
                 <horizontalStretch>false</horizontalStretch>
                 <extendedTooltip>
                   <name>ПраваРолиГруппаДобавленРасширениемРасширеннаяПодсказка</name>
@@ -2120,7 +2122,7 @@
                   <id>336</id>
                   <title>
                     <key>ru</key>
-                    <value>Заимствован</value>
+                    <value>Заим.</value>
                   </title>
                   <visible>true</visible>
                   <enabled>true</enabled>
@@ -2165,7 +2167,7 @@
                   <key>ru</key>
                   <value>Заимствован расширением</value>
                 </title>
-                <width>12</width>
+                <width>6</width>
                 <horizontalStretch>false</horizontalStretch>
                 <extendedTooltip>
                   <name>ПраваРолиГруппаЗаимствованРасширениемРасширеннаяПодсказка</name>
@@ -2188,7 +2190,7 @@
                   <id>341</id>
                   <title>
                     <key>ru</key>
-                    <value>Изменен</value>
+                    <value>Изм.</value>
                   </title>
                   <visible>true</visible>
                   <enabled>true</enabled>
@@ -2233,7 +2235,7 @@
                   <key>ru</key>
                   <value>Изменен расширением</value>
                 </title>
-                <width>9</width>
+                <width>5</width>
                 <horizontalStretch>false</horizontalStretch>
                 <extendedTooltip>
                   <name>ПраваРолиГруппаИзмененРасширениемРасширеннаяПодсказка</name>
@@ -2874,6 +2876,7 @@
           </contextMenu>
           <representation>Tree</representation>
           <readOnly>true</readOnly>
+          <width>64</width>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
           <autoMaxRowsCount>true</autoMaxRowsCount>
@@ -3084,7 +3087,7 @@
                 <id>314</id>
                 <title>
                   <key>ru</key>
-                  <value>Добавлен</value>
+                  <value>Доб.</value>
                 </title>
                 <visible>true</visible>
                 <enabled>true</enabled>
@@ -3129,7 +3132,7 @@
                 <key>ru</key>
                 <value>Добавлен расширением</value>
               </title>
-              <width>9</width>
+              <width>5</width>
               <horizontalStretch>false</horizontalStretch>
               <extendedTooltip>
                 <name>ПраваРолейГруппаДобавленРасширениемРасширеннаяПодсказка</name>
@@ -3152,7 +3155,7 @@
                 <id>319</id>
                 <title>
                   <key>ru</key>
-                  <value>Заимствован</value>
+                  <value>Заим.</value>
                 </title>
                 <visible>true</visible>
                 <enabled>true</enabled>
@@ -3197,7 +3200,7 @@
                 <key>ru</key>
                 <value>Заимствован расширением</value>
               </title>
-              <width>12</width>
+              <width>6</width>
               <horizontalStretch>false</horizontalStretch>
               <extendedTooltip>
                 <name>ПраваРолейГруппаЗаимствованРасширениемРасширеннаяПодсказка</name>
@@ -3220,7 +3223,7 @@
                 <id>324</id>
                 <title>
                   <key>ru</key>
-                  <value>Изменен</value>
+                  <value>Изм.</value>
                 </title>
                 <visible>true</visible>
                 <enabled>true</enabled>
@@ -3265,7 +3268,7 @@
                 <key>ru</key>
                 <value>Изменен расширением</value>
               </title>
-              <width>9</width>
+              <width>5</width>
               <horizontalStretch>false</horizontalStretch>
               <extendedTooltip>
                 <name>ПраваРолейГруппаИзмененРасширениемРасширеннаяПодсказка</name>
@@ -3467,6 +3470,7 @@
             <autoFill>true</autoFill>
           </contextMenu>
           <readOnly>true</readOnly>
+          <width>64</width>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
           <autoMaxRowsCount>true</autoMaxRowsCount>
@@ -3813,6 +3817,7 @@
             <autoFill>true</autoFill>
           </contextMenu>
           <readOnly>true</readOnly>
+          <width>64</width>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
           <autoMaxRowsCount>true</autoMaxRowsCount>
@@ -4189,6 +4194,7 @@
           </contextMenu>
           <representation>Tree</representation>
           <readOnly>true</readOnly>
+          <width>64</width>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
           <autoMaxRowsCount>true</autoMaxRowsCount>
@@ -6348,6 +6354,7 @@
           </contextMenu>
           <representation>Tree</representation>
           <readOnly>true</readOnly>
+          <width>64</width>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
           <autoMaxRowsCount>true</autoMaxRowsCount>

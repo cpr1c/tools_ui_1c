@@ -711,7 +711,7 @@
           <id>114</id>
           <title>
             <key>ru</key>
-            <value>Добавлен</value>
+            <value>Доб.</value>
           </title>
           <visible>true</visible>
           <enabled>true</enabled>
@@ -756,7 +756,7 @@
           <key>ru</key>
           <value>Добавлен расширением</value>
         </title>
-        <width>9</width>
+        <width>5</width>
         <horizontalStretch>false</horizontalStretch>
         <extendedTooltip>
           <name>ДеревоОбъектовМетаданныхГруппаДобавленРасширениемРасширеннаяПодсказка</name>
@@ -779,7 +779,7 @@
           <id>119</id>
           <title>
             <key>ru</key>
-            <value>Заимствован</value>
+            <value>Заим.</value>
           </title>
           <visible>true</visible>
           <enabled>true</enabled>
@@ -824,7 +824,7 @@
           <key>ru</key>
           <value>Заимствован расширением</value>
         </title>
-        <width>12</width>
+        <width>6</width>
         <horizontalStretch>false</horizontalStretch>
         <extendedTooltip>
           <name>ДеревоОбъектовМетаданныхГруппаЗаимствованРасширениемРасширеннаяПодсказка</name>
@@ -847,7 +847,7 @@
           <id>124</id>
           <title>
             <key>ru</key>
-            <value>Изменен</value>
+            <value>Изм.</value>
           </title>
           <visible>true</visible>
           <enabled>true</enabled>
@@ -892,7 +892,7 @@
           <key>ru</key>
           <value>Изменен расширением</value>
         </title>
-        <width>9</width>
+        <width>5</width>
         <horizontalStretch>false</horizontalStretch>
         <extendedTooltip>
           <name>ДеревоОбъектовМетаданныхГруппаИзмененРасширениемРасширеннаяПодсказка</name>
