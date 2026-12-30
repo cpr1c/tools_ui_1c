@@ -188,8 +188,6 @@
   <commonTemplates>CommonTemplate.УИ_КомпонентаРаботыСРегулярнымиВыражениямиRegExБраузеры</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_МетодыГлобальногоКонтекста</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_ОбработчикиОпКодовВМ</commonTemplates>
-  <commonTemplates>CommonTemplate.УИ_СловарьТиповEn</commonTemplates>
-  <commonTemplates>CommonTemplate.УИ_СловарьТиповRu</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_ТаблицаПереходовЛексера</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_ТаблицаПереходовПарсера</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_ШаблонОбработки</commonTemplates>
@@ -251,7 +249,6 @@
   <commonModules>CommonModule.УИ_РедакторКодаСервер</commonModules>
   <commonModules>CommonModule.УИ_РедакторКонстант</commonModules>
   <commonModules>CommonModule.УИ_СервисныеФункции</commonModules>
-  <commonModules>CommonModule.УИ_СистемаТиповКлиентСервер</commonModules>
   <commonModules>CommonModule.УИ_СтроковыеФункцииКлиентСервер</commonModules>
   <commonModules>CommonModule.УИ_ТаблицыПереходовКлиентСервер</commonModules>
   <commonModules>CommonModule.УИ_ТаблицыПереходовПовтИсп</commonModules>
