@@ -65,10 +65,10 @@ if (-not [System.IO.Path]::IsPathRooted($OutputPath)) {
 $cfg = @{
     width       = 1280
     height      = 720
-    cropTop     = 96
-    cropLeft    = 2
-    cropRight   = 2
-    cropBottom  = 2
+    cropTop     = 0
+    cropLeft    = 0
+    cropRight   = 0
+    cropBottom  = 0
     processName = "1cv8c"
     delayMs     = 400
 }

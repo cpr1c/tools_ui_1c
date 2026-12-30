@@ -29,7 +29,7 @@
       "Имя": "ЭтотКлиент",
       "ПутьКИнфобазе": "/F\"./build/demo-db\"",
       "ПортЗапускаТестКлиента": 1538,
-      "ДопПараметры": "/N\"Администратор\" /WA - /DisableStartupDialogs /DisableStartupMessages",
+      "ДопПараметры": "/N\"ТестСкриншотов\" /WA - /DisableStartupDialogs /DisableStartupMessages",
       "ТипКлиента": "Тонкий",
       "ИмяКомпьютера": "localhost"
     }
