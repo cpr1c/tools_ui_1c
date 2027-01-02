@@ -876,6 +876,32 @@
           <name>ДеревоОставшихсяОбъектовКоманднаяПанель</name>
           <id>42</id>
           <items xsi:type="form:Button">
+            <name>ДеревоУдалитьЗаписьРегистра</name>
+            <id>901</id>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible><common>true</common></userVisible>
+            <commandName>Form.Command.УдалитьВыбраннуюЗаписьРегистра</commandName>
+            <representation>Text</representation>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <placementArea>UserCmds</placementArea>
+            <representationInContextMenu>Auto</representationInContextMenu>
+          </items>
+          <items xsi:type="form:Button">
+            <name>ДеревоПометитьДокумент</name>
+            <id>902</id>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible><common>true</common></userVisible>
+            <commandName>Form.Command.ПометитьВыбранныйДокумент</commandName>
+            <representation>Text</representation>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <placementArea>UserCmds</placementArea>
+            <representationInContextMenu>Auto</representationInContextMenu>
+          </items>
+          <items xsi:type="form:Button">
             <name>ДеревоОставшихсяОбъектовИзменитьОбъект</name>
             <id>69</id>
             <visible>true</visible>
@@ -2154,6 +2180,22 @@
       </handler>
     </action>
     <representation>TextPicture</representation>
+    <currentRowUse>Auto</currentRowUse>
+  </formCommands>
+  <formCommands>
+    <name>УдалитьВыбраннуюЗаписьРегистра</name>
+    <title><key>ru</key><value>Удалить запись регистра</value></title>
+    <id>903</id>
+    <use><common>true</common></use>
+    <action xsi:type="form:FormCommandHandlerContainer"><handler><name>УдалитьВыбраннуюЗаписьРегистра</name></handler></action>
+    <currentRowUse>Auto</currentRowUse>
+  </formCommands>
+  <formCommands>
+    <name>ПометитьВыбранныйДокумент</name>
+    <title><key>ru</key><value>Пометить документ</value></title>
+    <id>904</id>
+    <use><common>true</common></use>
+    <action xsi:type="form:FormCommandHandlerContainer"><handler><name>ПометитьВыбранныйДокумент</name></handler></action>
     <currentRowUse>Auto</currentRowUse>
   </formCommands>
   <commandInterface>
