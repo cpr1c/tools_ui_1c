@@ -186,7 +186,6 @@
   <commonTemplates>CommonTemplate.УИ_КомпонентаПоискаСтрок</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_КомпонентаРаботыСРегулярнымиВыражениямиRegEx</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_КомпонентаРаботыСРегулярнымиВыражениямиRegExБраузеры</commonTemplates>
-  <commonTemplates>CommonTemplate.УИ_МетодыГлобальногоКонтекста</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_ОбработчикиОпКодовВМ</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_ТаблицаПереходовЛексера</commonTemplates>
   <commonTemplates>CommonTemplate.УИ_ТаблицаПереходовПарсера</commonTemplates>
